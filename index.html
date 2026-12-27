@@ -10,6 +10,17 @@
       content="具知 Embodied Wiki，面向初学者的具身智能通识百科。通过分类、搜索和生活化解释，快速理解机器人技术概念。"
     />
     <title>具知 Embodied Wiki · 具身智能通识百科</title>
+    <script>
+      const redirectPath = sessionStorage.getItem('embodied-wiki-pages-redirect')
+      const baseUrl = '%BASE_URL%'
+      if (
+        redirectPath &&
+        (window.location.pathname === baseUrl || window.location.pathname === baseUrl.slice(0, -1))
+      ) {
+        sessionStorage.removeItem('embodied-wiki-pages-redirect')
+        history.replaceState(null, '', `${baseUrl}${redirectPath.replace(/^\/+/, '')}`)
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>

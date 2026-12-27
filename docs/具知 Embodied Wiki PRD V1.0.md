@@ -1323,7 +1323,7 @@ PID：
 
 ### 深层路由与缓存
 
-- SPA 回退：`scripts/create-404.mjs` 在构建后将 `dist/index.html` 复制为 `dist/404.html`。GitHub Pages 返回该入口后由 BrowserRouter 根据当前路径渲染 `/knowledge/:id`、`/category/:categoryId` 等路由；无效 ID 由应用渲染 404 页面（4.7）。
+- SPA 回退：`scripts/create-404.mjs` 从构建产物生成 `dist/404.html`，注入脚本把深层路径暂存到 `sessionStorage` 并重定向到站点根；`index.html` 在 React 启动前恢复原路径，保证 `/knowledge/:id`、`/category/:categoryId` 等路由可直接访问与刷新，无效 ID 由应用渲染 404 页面（4.7）。
 - 资源缓存：Vite 输出带内容 hash 的资源文件；当前未配置自定义 HTTP 缓存头，具体缓存行为由 GitHub Pages 托管层决定。
 - 页面返回语义：不存在路径返回 HTTP 404（GitHub Pages 自定义 `404.html` 默认行为），应用内无效 ID 展示友好 404 并附返回首页入口；站内跳转使用前端 History 路由，不触发整页重载。
 
@@ -1370,7 +1370,7 @@ PID：
 | 内容 | 60 个知识点使用 Markdown/YAML Frontmatter 维护，12 篇已发布、48 篇草稿；已发布文章已补充可追溯参考资料。发布状态不代表无需再做人工技术审核。 |
 | 内容构建 | `scripts/build-content.mjs` 校验条目数、领域分配、元数据、日期、关联/推荐 ID、参考资料 URL 与已发布文章必需章节，并为已发布条目强制至少一条参考资料；构建生成搜索目录，正文按需加载。URL 格式校验不等同于持续的在线可用性监控。 |
 | UI 与文章渲染 | 复用设计 Token；详情支持 Markdown、GFM、数学公式/KaTeX、延伸阅读及参考资料；已验证窄屏文章不产生页面横向溢出。 |
-| 本地验证 | `npm run content:check`、`npm run typecheck`、`npm run lint`、`npm run build` 已通过；浏览器验证了搜索、文章公式、待发布占位和深层路由刷新。 |
+| 本地验证 | `npm run content:check`、`npm run typecheck`、`npm run lint`、`npm run build` 已通过；浏览器验证了搜索、文章公式、待发布占位和移动端布局。深层路由通过 GitHub Pages 的 404 回退脚本恢复。 |
 | 发布 | `.github/workflows/deploy.yml` 已配置为推送 `main` 后构建并部署 GitHub Pages；是否首次部署成功以 GitHub Actions 运行状态为准。当前没有独立 PR 校验工作流。 |
 | 待完成 | GitHub Pages 首次部署验收、剩余 48 篇内容撰写与审核、全站 SEO 元数据/站点地图/robots、Lighthouse 与性能预算自动化，以及完整的人工技术复核。 |
 
