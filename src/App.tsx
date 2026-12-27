@@ -1,0 +1,1260 @@
+import {
+  createContext,
+  lazy,
+  useCallback,
+  useContext,
+  useEffect,
+  useMemo,
+  useState,
+  Suspense,
+  type FormEvent,
+  type KeyboardEvent,
+  type ReactNode,
+} from 'react'
+import Fuse from 'fuse.js'
+const ArticlePage = lazy(() => import('./components/ArticlePage'))
+import {
+  ArrowRight,
+  BookOpen,
+  Bot,
+  Brain,
+  ChevronRight,
+  CodeXml,
+  Cpu,
+  Eye,
+  Fan,
+  Heart,
+  MapPin,
+  Menu,
+  MonitorPlay,
+  Radio,
+  Search,
+  Sigma,
+  SlidersHorizontal,
+  Sparkles,
+  X,
+  type LucideIcon,
+} from 'lucide-react'
+import {
+  BrowserRouter,
+  Link,
+  NavLink,
+  Outlet,
+  Route,
+  Routes,
+  useLocation,
+  useNavigate,
+  useOutletContext,
+  useSearchParams,
+} from 'react-router-dom'
+import { getCatalog, loadArticle } from './data/catalog'
+import {
+  readFavorites,
+  readRecent,
+  saveFavorites,
+  saveRecent,
+  type RecentKnowledge,
+} from './lib/storage'
+import type {
+  Catalog,
+  Category,
+  KnowledgeItem,
+} from './types/catalog'
+
+const CatalogContext = createContext<Catalog | null>(null)
+const CATEGORY_ICONS: Record<string, LucideIcon> = {
+  mathematics: Sigma,
+  mechanics: Bot,
+  embedded: Cpu,
+  motors: Fan,
+  sensors: Radio,
+  perception: Eye,
+  navigation: MapPin,
+  control: SlidersHorizontal,
+  ai: Brain,
+  'foundation-models': Sparkles,
+  'robot-development': CodeXml,
+  simulation: MonitorPlay,
+}
+const TYPE_LABELS: Record<string, string> = {
+  'basic-concept': '基础概念',
+  algorithm: '算法',
+  technology: '技术',
+  hardware: '硬件',
+  framework: '开发框架',
+  platform: '软件平台',
+}
+const DIFFICULTY_LABELS: Record<string, string> = {
+  beginner: '入门',
+  intermediate: '进阶',
+  advanced: '高级',
+}
+
+function useCatalog(): Catalog {
+  const catalog = useContext(CatalogContext)
+  if (!catalog) throw new Error('知识目录上下文未初始化。')
+  return catalog
+}
+
+function usePublishedIds(): Set<string> {
+  const { items } = useCatalog()
+  return useMemo(
+    () => new Set(items.filter((item) => item.published).map((item) => item.id)),
+    [items],
+  )
+}
+
+export default function App() {
+  const catalog = useMemo(() => getCatalog(), [])
+
+  return (
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
+      <CatalogContext.Provider value={catalog}>
+        <Routes>
+          <Route element={<SiteLayout />}>
+            <Route index element={<HomePage />} />
+            <Route path="categories" element={<CategoriesPage />} />
+            <Route path="category/:categoryId" element={<CategoryPage />} />
+            <Route path="all" element={<AllKnowledgePage />} />
+            <Route path="knowledge/:id" element={<KnowledgePage />} />
+            <Route path="search" element={<SearchPage />} />
+            <Route path="favorites" element={<FavoritesPage />} />
+            <Route path="planned" element={<PlannedIndexPage />} />
+            <Route path="404" element={<NotFoundPage />} />
+            <Route path="*" element={<NotFoundPage />} />
+          </Route>
+        </Routes>
+      </CatalogContext.Provider>
+    </BrowserRouter>
+  )
+}
+
+function SiteLayout() {
+  const { items } = useCatalog()
+  const publishedIds = usePublishedIds()
+  const favorites = useFavorites(publishedIds)
+  const location = useLocation()
+  const [menuOpen, setMenuOpen] = useState(false)
+
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }, [location.pathname])
+
+  const activePage = location.pathname.startsWith('/knowledge/')
+    ? 'all'
+    : location.pathname.startsWith('/category/')
+      ? 'categories'
+      : location.pathname.replace(/^\/|\/$/g, '') || 'home'
+
+  return (
+    <div
+      className="site-shell"
+      onClickCapture={(event) => {
+        if (event.target instanceof Element && event.target.closest('a')) {
+          setMenuOpen(false)
+        }
+      }}
+    >
+      <header className="nav">
+        <div className="nav-inner">
+          <Link className="brand" to="/" aria-label="具知首页">
+            <span className="brand-mark">知</span>
+            <span className="brand-cn nowrap">具知</span>
+            <span className="brand-en nowrap">EMBODIED WIKI</span>
+          </Link>
+          <nav className={`nav-links ${menuOpen ? 'open' : ''}`} aria-label="主导航">
+            <NavLink to="/" end className={activePage === 'home' ? 'on' : ''}>
+              首页
+            </NavLink>
+            <NavLink
+              to="/categories"
+              className={activePage === 'categories' ? 'on' : ''}
+            >
+              知识分类
+            </NavLink>
+            <NavLink to="/all" className={activePage === 'all' ? 'on' : ''}>
+              全部知识
+            </NavLink>
+            <NavLink
+              to="/favorites"
+              className={activePage === 'favorites' ? 'on' : ''}
+            >
+              我的收藏
+              {favorites.length > 0 && (
+                <span className="nav-fav-count">{favorites.length}</span>
+              )}
+            </NavLink>
+          </nav>
+          <NavSearch />
+          <button
+            className="mobile-menu-btn"
+            type="button"
+            aria-label={menuOpen ? '关闭导航菜单' : '打开导航菜单'}
+            aria-expanded={menuOpen}
+            onClick={() => setMenuOpen((open) => !open)}
+          >
+            {menuOpen ? <X size={18} /> : <Menu size={18} />}
+          </button>
+        </div>
+      </header>
+      <main>
+        <Outlet context={{ favorites, items }} />
+      </main>
+      <footer className="footer">
+        <div className="wrap footer-inner">
+          <strong>具知 Embodied Wiki</strong>
+          <span>具身智能通识百科 · 让复杂的知识变得简单易懂</span>
+          <span className="spacer" />
+          <span>12 个领域 · 60 个知识点 · 12 篇样板文章</span>
+          <span>V1.0</span>
+        </div>
+      </footer>
+    </div>
+  )
+}
+
+function NavSearch() {
+  const { items, categories } = useCatalog()
+  const navigate = useNavigate()
+  const [query, setQuery] = useState('')
+  const [debouncedQuery, setDebouncedQuery] = useState('')
+  const [activeIndex, setActiveIndex] = useState(-1)
+  const [open, setOpen] = useState(false)
+  const published = useMemo(() => items.filter((item) => item.published), [items])
+  const categoryNames = useMemo(
+    () => new Map(categories.map((category) => [category.id, category.name])),
+    [categories],
+  )
+  const fuse = useMemo(
+    () =>
+      new Fuse(published, {
+        ignoreLocation: true,
+        threshold: 0.36,
+        keys: [
+          { name: 'title', weight: 0.35 },
+          { name: 'english', weight: 0.25 },
+          { name: 'abbreviation', weight: 0.2 },
+          { name: 'keywords', weight: 0.15 },
+          { name: 'summary', weight: 0.05 },
+        ],
+      }),
+    [published],
+  )
+
+  useEffect(() => {
+    const timeout = window.setTimeout(() => setDebouncedQuery(query.trim()), 200)
+    return () => window.clearTimeout(timeout)
+  }, [query])
+
+  const matches = debouncedQuery
+    ? fuse.search(debouncedQuery, { limit: 8 }).map((result) => result.item)
+    : []
+
+  function submitSearch(searchQuery = query) {
+    setOpen(false)
+    navigate(`/search?q=${encodeURIComponent(searchQuery.trim())}`)
+  }
+
+  function onKeyDown(event: KeyboardEvent<HTMLInputElement>) {
+    if (event.key === 'ArrowDown' && matches.length > 0) {
+      event.preventDefault()
+      setActiveIndex((index) => Math.min(index + 1, matches.length - 1))
+    } else if (event.key === 'ArrowUp' && matches.length > 0) {
+      event.preventDefault()
+      setActiveIndex((index) => Math.max(index - 1, 0))
+    } else if (event.key === 'Escape') {
+      setOpen(false)
+      setActiveIndex(-1)
+    } else if (event.key === 'Enter') {
+      event.preventDefault()
+      const selected = matches[activeIndex]
+      if (selected) {
+        setOpen(false)
+        navigate(`/knowledge/${selected.id}`)
+      } else {
+        submitSearch()
+      }
+    }
+  }
+
+  return (
+    <div className="nav-search">
+      <Search className="search-ico" size={16} aria-hidden="true" />
+      <input
+        type="search"
+        value={query}
+        placeholder="搜索知识点…"
+        aria-label="搜索知识点"
+        aria-autocomplete="list"
+        aria-expanded={open && query.trim().length > 0}
+        aria-controls="search-suggestions"
+        onFocus={() => setOpen(true)}
+        onBlur={() => window.setTimeout(() => setOpen(false), 150)}
+        onChange={(event) => {
+          setQuery(event.target.value)
+          setActiveIndex(-1)
+          setOpen(true)
+        }}
+        onKeyDown={onKeyDown}
+      />
+      {query && (
+        <button
+          className="search-clear"
+          type="button"
+          aria-label="清空搜索"
+          onMouseDown={(event) => event.preventDefault()}
+          onClick={() => {
+            setQuery('')
+            setDebouncedQuery('')
+            setActiveIndex(-1)
+          }}
+        >
+          <X size={15} />
+        </button>
+      )}
+      {open && query.trim() && (
+        <div className="dropdown" id="search-suggestions" role="listbox">
+          <div className="dropdown-head">
+            搜索建议 · {matches.length} 条匹配
+          </div>
+          {matches.length > 0 ? (
+            matches.map((item, index) => (
+              <Link
+                className={`dropdown-item ${index === activeIndex ? 'active' : ''}`}
+                key={item.id}
+                role="option"
+                aria-selected={index === activeIndex}
+                to={`/knowledge/${item.id}`}
+                onMouseDown={(event) => event.preventDefault()}
+                onClick={() => setOpen(false)}
+              >
+                <span className="di-title nowrap">{item.title}</span>
+                <span className="di-cat">
+                  {categoryNames.get(item.category)}
+                </span>
+              </Link>
+            ))
+          ) : (
+            <div className="dropdown-item dropdown-empty">
+              没有匹配的已发布知识
+            </div>
+          )}
+          <button
+            className="dropdown-foot"
+            type="button"
+            onMouseDown={(event) => event.preventDefault()}
+            onClick={() => submitSearch()}
+          >
+            查看全部结果 →
+          </button>
+        </div>
+      )}
+    </div>
+  )
+}
+
+function HomePage() {
+  const { categories, items, recommended } = useCatalog()
+  const recent = useRecent()
+  const recentItems = recent
+    .map((entry) => items.find((item) => item.id === entry.id))
+    .filter((item): item is KnowledgeItem => Boolean(item?.published))
+    .slice(0, 6)
+  const recommendedItems = recommended
+    .map((id) => items.find((item) => item.id === id))
+    .filter((item): item is KnowledgeItem => Boolean(item?.published))
+  const publishedCount = items.filter((item) => item.published).length
+  const navigate = useNavigate()
+  const [query, setQuery] = useState('')
+
+  function submit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault()
+    navigate(`/search?q=${encodeURIComponent(query.trim())}`)
+  }
+
+  return (
+    <div className="wrap">
+      <section className="hero">
+        <div className="hero-eyebrow">
+          <span className="dot" />
+          具身智能通识百科 · V1.0
+        </div>
+        <h1 className="nowrap">让复杂的具身智能知识变得简单易懂</h1>
+        <p className="hero-sub">
+          通过<strong>一句话认识、通俗解释、生活实例</strong>，快速理解技术概念及其在
+          <strong>真实机器人</strong>中的用途。无需登录，打开即查。
+        </p>
+        <form className="search-lg" onSubmit={submit} role="search">
+          <Search className="search-ico" size={19} aria-hidden="true" />
+          <input
+            type="search"
+            value={query}
+            onChange={(event) => setQuery(event.target.value)}
+            placeholder="搜索你想了解的知识，例如：PID、VLA、SLAM、ROS 2……"
+            aria-label="搜索知识"
+          />
+          <button className="btn btn-primary" type="submit">
+            搜索
+          </button>
+        </form>
+        <div className="hero-quick">
+          <strong>热门搜索：</strong>
+          {['PID', 'VLA', 'SLAM', 'ROS 2', '相机距离'].map((term) => (
+            <button
+              key={term}
+              type="button"
+              onClick={() =>
+                navigate(`/search?q=${encodeURIComponent(term)}`)
+              }
+            >
+              {term}
+            </button>
+          ))}
+        </div>
+        <div className="hero-stats">
+          <Stat value={categories.length} label="一级知识领域" />
+          <Stat value={items.length} label="核心知识点目录" />
+          <Stat value={publishedCount} label="已发布样板文章" />
+        </div>
+      </section>
+
+      <section className="section">
+        <SectionHeading
+          number="01"
+          title="知识领域"
+          english="Domains"
+          more={<Link className="sec-more" to="/categories">浏览全部领域 →</Link>}
+        />
+        <div className="grid-4">
+          {categories.map((category) => (
+            <DomainCard
+              category={category}
+              key={category.id}
+              publishedCount={
+                items.filter(
+                  (item) => item.category === category.id && item.published,
+                ).length
+              }
+            />
+          ))}
+        </div>
+      </section>
+
+      <section className="section">
+        <SectionHeading
+          number="02"
+          title="编辑推荐"
+          english="Start Here"
+          more={<Link className="sec-more" to="/all">查看全部知识 →</Link>}
+        />
+        <div className="grid-3">
+          {recommendedItems.map((item) => (
+            <KnowledgeCard item={item} key={item.id} showCategory />
+          ))}
+        </div>
+      </section>
+
+      <section className="section">
+        <SectionHeading number="03" title="最近浏览" english="Recently Viewed" />
+        {recentItems.length > 0 ? (
+          <div className="grid-3">
+            {recentItems.map((item) => (
+              <KnowledgeCard item={item} key={item.id} showCategory />
+            ))}
+          </div>
+        ) : (
+          <EmptyState
+            icon="0"
+            title="还没有浏览记录"
+            description="打开任意一篇知识详情，这里会按访问时间记录最近 10 条。"
+            action={
+              <Link className="btn btn-primary" to="/knowledge/pid">
+                从「PID 控制」开始阅读
+              </Link>
+            }
+          />
+        )}
+      </section>
+    </div>
+  )
+}
+
+function CategoriesPage() {
+  const { categories, items } = useCatalog()
+  return (
+    <div className="wrap">
+      <PageHeader
+        title="知识分类"
+        description="按 12 个一级领域组织具身智能知识体系；每个领域收录 5 个核心知识点。"
+        tags={[
+          ['12 个领域', 'tag-brand'],
+          ['60 个知识点目录', 'tag-green'],
+          [`${items.filter((item) => item.published).length} 篇已发布样板`, 'tag-warm'],
+        ]}
+      />
+      <div className="grid-4">
+        {categories.map((category) => (
+          <DomainCard
+            category={category}
+            key={category.id}
+            publishedCount={
+              items.filter(
+                (item) => item.category === category.id && item.published,
+              ).length
+            }
+            showOrder
+          />
+        ))}
+      </div>
+    </div>
+  )
+}
+
+function CategoryPage() {
+  const { categoryId = '' } = useParamsSafe()
+  const { categories, items } = useCatalog()
+  const category = categories.find((entry) => entry.id === categoryId)
+  if (!category) return <NotFoundPage />
+  const categoryItems = items.filter((item) => item.category === category.id)
+  const published = categoryItems.filter((item) => item.published).length
+
+  return (
+    <div className="wrap">
+      <Breadcrumbs current={category.name} />
+      <PageHeader
+        className={category.grad}
+        title={`${String(category.order).padStart(2, '0')} · ${category.name}`}
+        description={category.desc}
+        tags={[
+          [category.en, 'tag-brand'],
+          [`已发布 ${published} / 目录 ${categoryItems.length}`, 'tag-green'],
+          [`待发布 ${categoryItems.length - published}`, 'tag-slate'],
+        ]}
+      />
+      <section className="section section-tight">
+        <SectionHeading number="01" title="领域知识点" english="Knowledge Points" />
+        <div className="grid-3">
+          {categoryItems.map((item) => (
+            <KnowledgeCard item={item} key={item.id} />
+          ))}
+        </div>
+      </section>
+    </div>
+  )
+}
+
+function AllKnowledgePage() {
+  const { categories, items } = useCatalog()
+  const [searchParams, setSearchParams] = useSearchParams()
+  const filter = searchParams.get('category') || 'all'
+  const list = items.filter(
+    (item) => filter === 'all' || item.category === filter,
+  )
+  const publishedCount = items.filter((item) => item.published).length
+
+  function selectFilter(id: string) {
+    if (id === 'all') setSearchParams({})
+    else setSearchParams({ category: id })
+  }
+
+  return (
+    <div className="wrap">
+      <Breadcrumbs current="全部知识" />
+      <PageHeader
+        title="全部知识"
+        description="跨领域浏览全部 60 个知识点目录。已发布文章可直接阅读，待发布条目可进入内容占位页。"
+        tags={[
+          [`已发布 ${publishedCount}`, 'tag-green'],
+          [`待发布 ${items.length - publishedCount}`, 'tag-slate'],
+        ]}
+        action={
+          <Link className="btn btn-soft" to="/planned">
+            浏览全部待发布占位页 →
+          </Link>
+        }
+      />
+      <div className="filter-bar" aria-label="按知识领域筛选">
+        <button
+          className={`filter-pill ${filter === 'all' ? 'on' : ''}`}
+          type="button"
+          onClick={() => selectFilter('all')}
+        >
+          全部 {items.length}
+        </button>
+        {categories.map((category) => (
+          <button
+            className={`filter-pill ${filter === category.id ? 'on' : ''}`}
+            key={category.id}
+            type="button"
+            onClick={() => selectFilter(category.id)}
+          >
+            {category.name} · 5
+          </button>
+        ))}
+      </div>
+      <div className="grid-4">
+        {list.map((item) => (
+          <KnowledgeCard
+            item={item}
+            key={item.id}
+            categoryName={categories.find((entry) => entry.id === item.category)?.name}
+            showCategory
+          />
+        ))}
+      </div>
+    </div>
+  )
+}
+
+function KnowledgePage() {
+  const { id = '' } = useParamsSafe()
+  const { categories, items } = useCatalog()
+  const item = items.find((entry) => entry.id === id)
+  const publishedIds = usePublishedIds()
+  const recordRecent = useRecordRecent(publishedIds)
+  const category = categories.find((entry) => entry.id === item?.category)
+  const [loadedArticle, setLoadedArticle] = useState<{
+    id: string
+    body: string
+  } | null>(null)
+  const [articleFailure, setArticleFailure] = useState<{
+    id: string
+    message: string
+  } | null>(null)
+  const { favorites } = useOutletContext<{
+    favorites: string[]
+    items: KnowledgeItem[]
+  }>()
+  const toggleFavorite = useToggleFavorite(publishedIds)
+
+  useEffect(() => {
+    if (!item?.published) return
+    let active = true
+    loadArticle(item.id)
+      .then((body) => {
+        if (active) setLoadedArticle({ id: item.id, body })
+      })
+      .catch((error: unknown) => {
+        if (active) {
+          setArticleFailure({
+            id: item.id,
+            message: error instanceof Error ? error.message : '文章加载失败。',
+          })
+        }
+      })
+    recordRecent(item.id)
+    return () => {
+      active = false
+    }
+  }, [item, recordRecent])
+
+  if (!item || !category) return <NotFoundPage />
+  if (!item.published) return <PlannedPage item={item} category={category} />
+  const articleError = articleFailure?.id === item.id ? articleFailure.message : null
+  const articleBody = loadedArticle?.id === item.id ? loadedArticle.body : null
+  if (articleError) {
+    return (
+      <div className="wrap">
+        <Breadcrumbs current={item.title} category={category} />
+        <div className="empty-box article-load-error" role="alert">
+          <h1>文章暂时无法加载</h1>
+          <p>{articleError}</p>
+          <Link className="btn btn-primary" to="/all">返回全部知识</Link>
+        </div>
+      </div>
+    )
+  }
+  if (!articleBody) {
+    return (
+      <div className="wrap">
+        <Breadcrumbs current={item.title} category={category} />
+        <div className="empty-box article-loading" role="status">
+          正在加载知识内容…
+        </div>
+      </div>
+    )
+  }
+  return (
+    <Suspense
+      fallback={
+        <div className="wrap">
+          <Breadcrumbs current={item.title} category={category} />
+          <div className="empty-box article-loading" role="status">
+            正在加载文章阅读器…
+          </div>
+        </div>
+      }
+    >
+      <ArticlePage
+        item={item}
+        category={category}
+        articleBody={articleBody}
+        items={items}
+        categories={categories}
+        favorites={favorites}
+        onToggleFavorite={toggleFavorite}
+      />
+    </Suspense>
+  )
+}
+
+function SearchPage() {
+  const { items, categories } = useCatalog()
+  const [searchParams, setSearchParams] = useSearchParams()
+  const query = searchParams.get('q') || ''
+  const published = useMemo(() => items.filter((item) => item.published), [items])
+  const fuse = useMemo(
+    () =>
+      new Fuse(published, {
+        ignoreLocation: true,
+        threshold: 0.38,
+        keys: [
+          { name: 'title', weight: 0.35 },
+          { name: 'english', weight: 0.25 },
+          { name: 'abbreviation', weight: 0.2 },
+          { name: 'keywords', weight: 0.15 },
+          { name: 'summary', weight: 0.05 },
+        ],
+      }),
+    [published],
+  )
+  const results = query ? fuse.search(query).map((result) => result.item) : []
+
+  function submit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault()
+    const formData = new FormData(event.currentTarget)
+    const input = String(formData.get('q') || '').trim()
+    setSearchParams(input ? { q: input } : {})
+  }
+
+  return (
+    <div className="wrap">
+      <Breadcrumbs current="搜索结果" />
+      <PageHeader
+        title="知识搜索"
+        description="支持中文名称、英文名称、缩写、关键词与简介的本地模糊搜索。"
+      >
+        <form className="inline-search" onSubmit={submit} role="search">
+          <Search className="search-ico" size={17} aria-hidden="true" />
+          <input
+            type="search"
+            key={query}
+            name="q"
+            defaultValue={query}
+            placeholder="输入关键词…"
+            aria-label="搜索知识"
+          />
+        </form>
+      </PageHeader>
+      {query && (
+        <p className="result-meta">
+          关键词 <strong>「{query}」</strong> · 匹配{' '}
+          <strong>{results.length}</strong> 篇已发布文章
+        </p>
+      )}
+      {results.length > 0 ? (
+        <div className="result-list">
+          {results.map((item) => (
+            <Link
+              className={`card result-card ${itemGrad(item.id)}`}
+              key={item.id}
+              to={`/knowledge/${item.id}`}
+            >
+              <h2 className="result-title nowrap">
+                {highlightText(item.title, query)}
+                <span className="r-en">
+                  {highlightText(item.english, query)}
+                </span>
+              </h2>
+              <p>{highlightText(item.summary, query)}</p>
+              <div className="r-foot">
+                <span className="tag tag-brand">
+                  {categories.find((category) => category.id === item.category)?.name}
+                </span>
+                {item.abbreviation && (
+                  <span className="tag tag-warm">{item.abbreviation}</span>
+                )}
+                <span className="tag tag-green">已发布</span>
+              </div>
+            </Link>
+          ))}
+        </div>
+      ) : (
+        <EmptyState
+          icon="∅"
+          title={query ? '没有找到匹配的知识' : '输入关键词开始搜索'}
+          description={
+            query
+              ? '试试英文名称或常用缩写（如 FOC、SLAM、VLA），也可以浏览知识分类。'
+              : '可搜索名称、英文名、缩写和关键词。'
+          }
+          action={
+            <>
+              <Link className="btn btn-primary" to="/categories">
+                浏览 12 个领域
+              </Link>
+              <Link className="btn btn-soft" to="/">
+                返回首页
+              </Link>
+            </>
+          }
+        />
+      )}
+    </div>
+  )
+}
+
+function FavoritesPage() {
+  const { items } = useCatalog()
+  const publishedIds = usePublishedIds()
+  const favorites = useFavorites(publishedIds)
+  const toggleFavorite = useToggleFavorite(publishedIds)
+  const favoriteItems = favorites
+    .map((id) => items.find((item) => item.id === id))
+    .filter((item): item is KnowledgeItem => Boolean(item?.published))
+
+  return (
+    <div className="wrap">
+      <Breadcrumbs current="我的收藏" />
+      <PageHeader
+        title="我的收藏"
+        description="收藏状态保存在当前浏览器中，无需登录，刷新后仍然保留。"
+        tags={[[`已收藏 ${favoriteItems.length} 篇`, 'tag-red']]}
+      />
+      {favoriteItems.length ? (
+        <div className="grid-3">
+          {favoriteItems.map((item) => (
+            <div className="favorite-wrap" key={item.id}>
+              <KnowledgeCard item={item} showCategory />
+              <button
+                className="btn btn-fav active favorite-remove"
+                type="button"
+                aria-label={`取消收藏${item.title}`}
+                onClick={() => toggleFavorite(item.id)}
+              >
+                <Heart size={15} fill="currentColor" />
+                取消
+              </button>
+            </div>
+          ))}
+        </div>
+      ) : (
+        <EmptyState
+          icon="☆"
+          title="还没有收藏任何知识"
+          description="在知识详情页点击「收藏」，即可把内容保存到这里。"
+          action={
+            <Link className="btn btn-primary" to="/knowledge/pid">
+              去看看 PID 控制
+            </Link>
+          }
+        />
+      )}
+    </div>
+  )
+}
+
+function PlannedIndexPage() {
+  const { categories, items } = useCatalog()
+  const pendingItems = items.filter((item) => !item.published)
+  return (
+    <div className="wrap">
+      <Breadcrumbs current="待发布目录" />
+      <PageHeader
+        title={`待发布目录 · ${pendingItems.length} 个占位页`}
+        description="这些知识点已收录于目录，文章正在编写与审核中；正式发布后会自动开放阅读。"
+        tags={[
+          [`${pendingItems.length} 个占位页`, 'tag-slate'],
+          ['12 个知识领域', 'tag-brand'],
+        ]}
+      />
+      <div className="grid-3">
+        {categories.map((category) => {
+          const pending = pendingItems.filter(
+            (item) => item.category === category.id,
+          )
+          return (
+            <section className={`card planned-group ${category.grad}`} key={category.id}>
+              <div className="domain-top">
+                <DomainIcon category={category} />
+                <div className="domain-heading">
+                  <h2 className="nowrap">{category.name}</h2>
+                  <div className="domain-en nowrap">{category.en}</div>
+                </div>
+              </div>
+              <div className="planned-links">
+                {pending.map((item) => (
+                  <Link className="planned-link" key={item.id} to={`/knowledge/${item.id}`}>
+                    <span className="nowrap">{item.title}</span>
+                    <span className="planned-arrow">占位页 →</span>
+                  </Link>
+                ))}
+              </div>
+              <div className="domain-foot">
+                <span>待发布 <strong>{pending.length}</strong> / 目录 5</span>
+                <Link to={`/category/${category.id}`}>查看领域 →</Link>
+              </div>
+            </section>
+          )
+        })}
+      </div>
+    </div>
+  )
+}
+
+function PlannedPage({
+  item,
+  category,
+}: {
+  item: KnowledgeItem
+  category: Category
+}) {
+  const { items } = useCatalog()
+  const pendingItems = items.filter((entry) => !entry.published)
+  const currentIndex = pendingItems.findIndex((entry) => entry.id === item.id)
+  const previous = pendingItems[currentIndex - 1]
+  const next = pendingItems[currentIndex + 1]
+  return (
+    <div className="wrap">
+      <Breadcrumbs current={item.title} category={category} />
+      <section className="state-box">
+        <div className="state-icon">
+          <BookOpen size={30} />
+        </div>
+        <h1 className="nowrap">{item.title}</h1>
+        <p className="article-en">{item.english}</p>
+        <div className="planned-tags">
+          <span className="tag tag-slate">待发布</span>
+          <span className="tag tag-brand">{category.name}</span>
+          <span className="tag tag-slate">
+            占位页 {String(currentIndex + 1).padStart(2, '0')} / {pendingItems.length}
+          </span>
+        </div>
+        <p>
+          <strong>内容整理中。</strong>
+          该知识点已收录于目录，完整百科文章正在编写与审核中。
+        </p>
+        <p className="pending-summary">简介：{item.summary}</p>
+        <div className="state-actions">
+          <Link className="btn btn-primary" to={`/category/${category.id}`}>
+            返回「{category.name}」
+          </Link>
+          <Link className="btn btn-soft" to="/planned">
+            全部待发布目录
+          </Link>
+        </div>
+        <div className="planned-pager">
+          {previous ? (
+            <Link className="btn btn-soft" to={`/knowledge/${previous.id}`}>
+              ← 上一个：{previous.title}
+            </Link>
+          ) : <span />}
+          {next && (
+            <Link className="btn btn-soft" to={`/knowledge/${next.id}`}>
+              下一个：{next.title} →
+            </Link>
+          )}
+        </div>
+      </section>
+    </div>
+  )
+}
+
+function NotFoundPage() {
+  return (
+    <div className="wrap">
+      <section className="state-box">
+        <div className="state-code">404</div>
+        <h1 className="nowrap">这个页面不存在</h1>
+        <p>链接可能有误，或知识点不在当前目录中。可以回到首页重新查找。</p>
+        <div className="state-actions">
+          <Link className="btn btn-primary" to="/">返回首页</Link>
+          <Link className="btn btn-soft" to="/search?q=PID">搜索知识</Link>
+        </div>
+      </section>
+    </div>
+  )
+}
+
+function KnowledgeCard({
+  item,
+  showCategory = false,
+  categoryName,
+}: {
+  item: KnowledgeItem
+  showCategory?: boolean
+  categoryName?: string
+}) {
+  const { categories } = useCatalog()
+  const category = categories.find((entry) => entry.id === item.category)
+  return (
+    <Link
+      className={`card item-card ${itemGrad(item.id)} click ${item.published ? '' : 'pending-card'}`}
+      to={`/knowledge/${item.id}`}
+    >
+      <div className="item-head">
+        <span className="item-title nowrap">{item.title}</span>
+        {item.abbreviation && <span className="tag tag-brand">{item.abbreviation}</span>}
+        <span className={`tag ${item.published ? 'tag-green' : 'tag-slate'}`}>
+          {item.published ? '已发布' : '待发布'}
+        </span>
+      </div>
+      <div className="item-en nowrap">{item.english}</div>
+      <div className="item-sum">{item.summary}</div>
+      {!item.published && (
+        <div className="pending-cue">内容整理中 · 查看占位页 →</div>
+      )}
+      <div className="item-foot">
+        <span className={`tag ${item.type === 'hardware' ? 'tag-warm' : 'tag-brand'}`}>
+          {TYPE_LABELS[item.type] || item.type}
+        </span>
+        <span className={`tag ${item.difficulty === 'beginner' ? 'tag-green' : 'tag-warm'}`}>
+          {DIFFICULTY_LABELS[item.difficulty] || item.difficulty}
+        </span>
+        {showCategory && (
+          <span className="cat-name">{categoryName || category?.name}</span>
+        )}
+      </div>
+    </Link>
+  )
+}
+
+function DomainCard({
+  category,
+  publishedCount,
+  showOrder = false,
+}: {
+  category: Category
+  publishedCount: number
+  showOrder?: boolean
+}) {
+  const { items } = useCatalog()
+  const total = items.filter((item) => item.category === category.id).length
+  return (
+    <Link
+      className={`card domain-card ${category.grad} click`}
+      to={`/category/${category.id}`}
+    >
+      <div className="domain-top">
+        <DomainIcon category={category} />
+        <div className="domain-heading">
+          <h2 className="nowrap">
+            {showOrder ? `${String(category.order).padStart(2, '0')} · ` : ''}
+            {category.name}
+          </h2>
+          <div className="domain-en nowrap">{category.en}</div>
+        </div>
+      </div>
+      <div className="domain-desc">{category.desc}</div>
+      <div className="domain-foot">
+        <span>
+          {total} 个知识点 · <strong>{publishedCount} 篇已发布</strong>
+        </span>
+        <ArrowRight size={15} aria-hidden="true" />
+      </div>
+    </Link>
+  )
+}
+
+function DomainIcon({ category }: { category: Category }) {
+  const Icon = CATEGORY_ICONS[category.id] || BookOpen
+  return (
+    <span className="domain-icon">
+      <Icon size={22} strokeWidth={2} aria-hidden="true" />
+    </span>
+  )
+}
+
+function SectionHeading({
+  number,
+  title,
+  english,
+  more,
+}: {
+  number: string
+  title: string
+  english?: string
+  more?: ReactNode
+}) {
+  return (
+    <div className="section-head">
+      <span className="sec-num">{number}</span>
+      <h2 className="sec-title nowrap">{title}</h2>
+      {english && <span className="sec-en nowrap">{english}</span>}
+      {more}
+    </div>
+  )
+}
+
+function PageHeader({
+  title,
+  description,
+  tags = [],
+  action,
+  className = '',
+  children,
+}: {
+  title: string
+  description: string
+  tags?: [string, string][]
+  action?: ReactNode
+  className?: string
+  children?: ReactNode
+}) {
+  return (
+    <section className={`page-head ${className}`}>
+      <h1 className="nowrap">{title}</h1>
+      <p>{description}</p>
+      {tags.length > 0 && (
+        <div className="head-tags">
+          {tags.map(([label, color]) => (
+            <span className={`tag ${color}`} key={label}>{label}</span>
+          ))}
+        </div>
+      )}
+      {children}
+      {action && <div className="head-action">{action}</div>}
+    </section>
+  )
+}
+
+function Breadcrumbs({
+  current,
+  category,
+}: {
+  current: string
+  category?: Category
+}) {
+  return (
+    <nav className="crumb" aria-label="面包屑">
+      <Link to="/">首页</Link>
+      <ChevronRight className="crumb-chevron" size={13} aria-hidden="true" />
+      {category ? (
+        <>
+          <Link to="/categories">知识分类</Link>
+          <ChevronRight className="crumb-chevron" size={13} aria-hidden="true" />
+          <Link to={`/category/${category.id}`}>{category.name}</Link>
+          <ChevronRight className="crumb-chevron" size={13} aria-hidden="true" />
+        </>
+      ) : null}
+      <span className="cur">{current}</span>
+    </nav>
+  )
+}
+
+function EmptyState({
+  icon,
+  title,
+  description,
+  action,
+}: {
+  icon: string
+  title: string
+  description: string
+  action: ReactNode
+}) {
+  return (
+    <div className="empty-box">
+      <div className="big">{icon}</div>
+      <h2 className="nowrap">{title}</h2>
+      <p>{description}</p>
+      <div className="empty-actions">{action}</div>
+    </div>
+  )
+}
+
+function Stat({ value, label }: { value: number; label: string }) {
+  return (
+    <div className="stat">
+      <strong>{value}</strong>
+      <span>{label}</span>
+    </div>
+  )
+}
+
+function useFavorites(publishedIds: Set<string>): string[] {
+  const [favorites, setFavorites] = useState(() => readFavorites(publishedIds))
+  useEffect(() => {
+    const update = () => setFavorites(readFavorites(publishedIds))
+    window.addEventListener('favorites-change', update)
+    return () => window.removeEventListener('favorites-change', update)
+  }, [publishedIds])
+  return favorites
+}
+
+function useToggleFavorite(publishedIds: Set<string>) {
+  return useCallback(
+    (id: string) => {
+      if (!publishedIds.has(id)) return
+      const current = readFavorites(publishedIds)
+      const next = current.includes(id)
+        ? current.filter((favoriteId) => favoriteId !== id)
+        : [id, ...current]
+      saveFavorites(next)
+      window.dispatchEvent(new Event('favorites-change'))
+    },
+    [publishedIds],
+  )
+}
+
+function useRecent(): RecentKnowledge[] {
+  const publishedIds = usePublishedIds()
+  const [recent, setRecent] = useState(() => readRecent(publishedIds))
+  useEffect(() => {
+    const update = () => setRecent(readRecent(publishedIds))
+    window.addEventListener('recent-change', update)
+    return () => window.removeEventListener('recent-change', update)
+  }, [publishedIds])
+  return recent
+}
+
+function useRecordRecent(publishedIds: Set<string>) {
+  return useCallback(
+    (id: string) => {
+      if (!publishedIds.has(id)) return
+      const current = readRecent(publishedIds)
+      const next = [
+        { id, visitedAt: new Date().toISOString() },
+        ...current.filter((entry) => entry.id !== id),
+      ].slice(0, 10)
+      saveRecent(next)
+      window.dispatchEvent(new Event('recent-change'))
+    },
+    [publishedIds],
+  )
+}
+
+function useParamsSafe(): { id?: string; categoryId?: string } {
+  const location = useLocation()
+  const segments = location.pathname.split('/').filter(Boolean)
+  return {
+    categoryId: segments[0] === 'category' ? segments[1] : undefined,
+    id: segments[0] === 'knowledge' ? segments[1] : undefined,
+  }
+}
+
+function itemGrad(id: string): string {
+  let hash = 0
+  for (let index = 0; index < id.length; index += 1) {
+    hash = (hash * 31 + id.charCodeAt(index)) % 997
+  }
+  return `g${(hash % 6) + 1}`
+}
+
+function highlightText(text: string, query: string): ReactNode {
+  const trimmedQuery = query.trim()
+  if (!trimmedQuery) return text
+
+  const escapedQuery = trimmedQuery.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+  const parts = text.split(new RegExp(`(${escapedQuery})`, 'gi'))
+
+  return parts.map((part, index) =>
+    part.toLocaleLowerCase() === trimmedQuery.toLocaleLowerCase() ? (
+      <mark className="hit" key={`${part}-${index}`}>
+        {part}
+      </mark>
+    ) : (
+      part
+    ),
+  )
+}

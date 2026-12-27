@@ -1,0 +1,163 @@
+.mobile-menu-btn {
+  display: none;
+}
+
+.nav-links .active {
+  color: var(--brand-deep);
+  background: var(--grad-btn-soft);
+  box-shadow: inset 0 0 0 1px rgba(69, 88, 232, 0.16);
+}
+
+.nav-search {
+  flex-shrink: 0;
+}
+
+.nav-search input,
+.search-lg input,
+.inline-search input {
+  appearance: none;
+}
+
+.nav-search input::-webkit-search-cancel-button,
+.search-lg input::-webkit-search-cancel-button,
+.inline-search input::-webkit-search-cancel-button {
+  display: none;
+}
+
+.hero .hero-sub strong {
+  color: var(--brand-deep);
+  font-weight: 700;
+}
+
+.hero-quick strong {
+  color: var(--ink-2);
+}
+
+.page-head .head-tags {
+  flex-wrap: wrap;
+}
+
+.page-head > .inline-search {
+  margin-top: 16px;
+}
+
+.domain-foot a {
+  color: var(--brand-deep);
+}
+
+.item-card {
+  min-width: 0;
+}
+
+.item-foot {
+  flex-wrap: wrap;
+}
+
+.article-tagline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.article-sec .related-links {
+  max-width: 820px;
+}
+
+.article-sec .related-chip {
+  display: inline-flex;
+  align-items: center;
+}
+
+.article-sec .compare-item strong {
+  color: var(--brand-deep);
+}
+
+.sidebar .toc-list a {
+  display: block;
+}
+
+.planned-group {
+  min-width: 0;
+}
+
+.planned-group .domain-foot {
+  display: flex;
+}
+
+.planned-link {
+  text-align: left;
+}
+
+.favorite-remove {
+  z-index: 1;
+}
+
+.empty-actions .btn {
+  justify-content: center;
+}
+
+.state-box .state-actions {
+  margin-top: 18px;
+}
+
+.state-box > p {
+  margin: 0 auto 14px;
+  max-width: 720px;
+}
+
+.state-box > .article-en {
+  margin: 4px 0 14px;
+}
+
+.result-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.result-card {
+  display: block;
+  padding: 18px 22px;
+}
+
+.result-card h2 {
+  margin: 0;
+  color: var(--ink-1);
+}
+
+.result-card .r-en {
+  margin-left: 8px;
+  color: var(--ink-3);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.result-card .r-foot {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.footer-inner strong {
+  color: var(--ink-2);
+}
+
+@media (max-width: 1000px) {
+  .nav-inner {
+    gap: 12px;
+    padding: 0 20px;
+  }
+
+  .brand-en {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .btn,
+  .planned-link {
+    transition: none;
+  }
+}

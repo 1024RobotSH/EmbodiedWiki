@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#EEF2F9">
+  <title>具知 Embodied Wiki · UI 原型 V1.0</title>
+  <meta name="description" content="具知 Embodied Wiki 高保真交互原型：包含首页、知识分类、知识详情、搜索、收藏、待发布和设计规范。">
+  <link rel="stylesheet" href="../design/assets/design-tokens.css">
+</head>
+<body>
+  <div class="studio" role="toolbar" aria-label="UI 原型控制台">
+    <div class="studio-title">具知 UI 原型 <span>V1.0 · 浅色 · 渐变卡片</span></div>
+    <div class="studio-tabs" aria-label="页面切换">
+      <button class="on" data-screen="home" type="button">首页 /</button>
+      <button data-screen="categories" type="button">知识分类 /categories</button>
+      <button data-screen="category" type="button">领域列表 /category</button>
+      <button data-screen="all" type="button">全部知识 /all</button>
+      <button data-screen="detail" type="button">知识详情 /knowledge</button>
+      <button data-screen="search" type="button">搜索结果 /search</button>
+      <button data-screen="favorites" type="button">我的收藏 /favorites</button>
+      <button data-screen="planned" type="button">待发布占位</button>
+      <button data-screen="planned-index" type="button">待发布目录 48</button>
+      <button data-screen="notfound" type="button">404</button>
+      <button data-screen="design" type="button">设计规范与跳转图</button>
+    </div>
+    <div class="studio-vp" aria-label="画布尺寸">
+      <button class="on" data-vp="desktop" type="button">1440</button>
+      <button data-vp="tablet" type="button">768</button>
+      <button data-vp="mobile" type="button">390</button>
+    </div>
+    <div class="studio-route" id="studio-route">/</div>
+  </div>
+
+  <main class="stage">
+    <div class="canvas" id="canvas">
+      <div id="app"></div>
+    </div>
+  </main>
+
+  <script src="../design/assets/design-icons.js"></script>
+  <script src="../design/assets/design-data.js"></script>
+  <script src="../design/assets/design-app.js"></script>
+</body>
+</html>

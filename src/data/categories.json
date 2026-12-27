@@ -1,0 +1,134 @@
+[
+  {
+    "id": "mathematics",
+    "order": 1,
+    "directory": "01-mathematics",
+    "name": "数学基础",
+    "en": "Mathematics",
+    "icon": "Sigma",
+    "grad": "g1",
+    "desc": "理解机器人运动分析、状态估计、控制算法和人工智能所需的数学基础。",
+    "knowledgeIds": ["vector", "matrix", "calculus", "probability", "optimization"]
+  },
+  {
+    "id": "mechanics",
+    "order": 2,
+    "directory": "02-mechanics",
+    "name": "机械与机器人",
+    "en": "Mechanics & Robotics",
+    "icon": "Bot",
+    "grad": "g2",
+    "desc": "认识机器人的基本结构、运动形式和机械运动规律。",
+    "knowledgeIds": ["dof", "joint", "link", "kinematics", "dynamics"]
+  },
+  {
+    "id": "embedded",
+    "order": 3,
+    "directory": "03-embedded",
+    "name": "电子与嵌入式",
+    "en": "Electronics & Embedded",
+    "icon": "Cpu",
+    "grad": "g3",
+    "desc": "了解机器人底层电子系统、控制芯片和通信接口。",
+    "knowledgeIds": ["mcu", "adc", "pwm", "gpio", "can"]
+  },
+  {
+    "id": "motors",
+    "order": 4,
+    "directory": "04-motors",
+    "name": "电机与驱动",
+    "en": "Motors & Drives",
+    "icon": "Fan",
+    "grad": "g4",
+    "desc": "理解机器人如何通过电机和驱动系统产生运动。",
+    "knowledgeIds": ["servo-motor", "bldc", "encoder", "foc", "motor-drive"]
+  },
+  {
+    "id": "sensors",
+    "order": 5,
+    "directory": "05-sensors",
+    "name": "传感器",
+    "en": "Sensors",
+    "icon": "Radio",
+    "grad": "g5",
+    "desc": "认识机器人获取环境信息和自身运动状态的方式。",
+    "knowledgeIds": ["rgb-camera", "depth-camera", "imu", "lidar", "force-torque-sensor"]
+  },
+  {
+    "id": "perception",
+    "order": 6,
+    "directory": "06-perception",
+    "name": "机器视觉与感知",
+    "en": "Vision & Perception",
+    "icon": "Eye",
+    "grad": "g1",
+    "desc": "理解机器人如何从图像和感知数据中提取有用信息。",
+    "knowledgeIds": ["image-recognition", "object-detection", "image-segmentation", "point-cloud", "pose-estimation"]
+  },
+  {
+    "id": "navigation",
+    "order": 7,
+    "directory": "07-navigation",
+    "name": "定位与导航",
+    "en": "Localization & Navigation",
+    "icon": "MapPin",
+    "grad": "g3",
+    "desc": "理解机器人如何确定自身位置、建立地图并规划移动。",
+    "knowledgeIds": ["slam", "odometry", "mapping", "path-search", "obstacle-avoidance"]
+  },
+  {
+    "id": "control",
+    "order": 8,
+    "directory": "08-control",
+    "name": "运动规划与控制",
+    "en": "Planning & Control",
+    "icon": "SlidersHorizontal",
+    "grad": "g2",
+    "desc": "理解机器人如何从目标出发生成轨迹并执行控制。",
+    "knowledgeIds": ["pid", "mpc", "trajectory-planning", "impedance-control", "admittance-control"]
+  },
+  {
+    "id": "ai",
+    "order": 9,
+    "directory": "09-ai",
+    "name": "人工智能",
+    "en": "Artificial Intelligence",
+    "icon": "Brain",
+    "grad": "g4",
+    "desc": "了解机器学习、深度学习和智能决策的基本方法。",
+    "knowledgeIds": ["machine-learning", "deep-learning", "reinforcement-learning", "imitation-learning", "neural-network"]
+  },
+  {
+    "id": "foundation-models",
+    "order": 10,
+    "directory": "10-foundation-models",
+    "name": "大模型与具身模型",
+    "en": "Foundation Models",
+    "icon": "Sparkles",
+    "grad": "g6",
+    "desc": "理解大模型如何参与机器人的感知、理解和行动。",
+    "knowledgeIds": ["llm", "vlm", "vla", "transformer", "diffusion-policy"]
+  },
+  {
+    "id": "robot-development",
+    "order": 11,
+    "directory": "11-robot-development",
+    "name": "机器人开发",
+    "en": "Robotics Development",
+    "icon": "CodeXml",
+    "grad": "g5",
+    "desc": "了解机器人软件系统的开发框架、描述格式和工具链。",
+    "knowledgeIds": ["ros2", "moveit2", "urdf", "tf", "rviz"]
+  },
+  {
+    "id": "simulation",
+    "order": 12,
+    "directory": "12-simulation",
+    "name": "仿真与训练",
+    "en": "Simulation & Training",
+    "icon": "MonitorPlay",
+    "grad": "g1",
+    "desc": "理解机器人在虚拟环境中的建模、仿真、训练与现实迁移。",
+    "knowledgeIds": ["mujoco", "isaac-sim", "sim2real", "domain-randomization", "digital-twin"]
+  }
+]

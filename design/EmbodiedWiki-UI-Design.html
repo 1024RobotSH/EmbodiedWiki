@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>具知 Embodied Wiki · UI 设计稿 V1.0（全流程可点击）</title>
+<meta name="description" content="具知 Embodied Wiki 高保真 UI 设计稿：含首页、知识分类、领域列表、全部知识、知识详情、搜索结果、我的收藏、待发布占位、404 与设计规范。">
+<link rel="stylesheet" href="assets/design-tokens.css">
+</head>
+<body>
+<!-- 评审工作台：仅用于切换页面与画布尺寸，不属于产品界面 -->
+<div class="studio">
+  <div class="studio-title">具知 UI 设计稿 <span>V1.0 · 浅色 · 渐变卡片</span></div>
+  <div class="studio-tabs">
+    <button class="on" data-screen="home">首页 /</button>
+    <button data-screen="categories">知识分类 /categories</button>
+    <button data-screen="category">领域列表 /category</button>
+    <button data-screen="all">全部知识 /all</button>
+    <button data-screen="detail">知识详情 /knowledge</button>
+    <button data-screen="search">搜索结果 /search</button>
+    <button data-screen="favorites">我的收藏 /favorites</button>
+    <button data-screen="planned">待发布占位</button>
+    <button data-screen="planned-index">待发布目录 48</button>
+    <button data-screen="notfound">404</button>
+    <button data-screen="design">设计规范与跳转图</button>
+  </div>
+  <div class="studio-vp">
+    <button class="on" data-vp="desktop">1440</button>
+    <button data-vp="tablet">768</button>
+    <button data-vp="mobile">390</button>
+  </div>
+  <div class="studio-route" id="studio-route">/</div>
+</div>
+
+<div class="stage">
+  <div class="canvas" id="canvas">
+    <div id="app"></div>
+  </div>
+</div>
+
+<script src="assets/design-icons.js"></script>
+<script src="assets/design-data.js"></script>
+<script src="assets/design-app.js"></script>
+</body>
+</html>
