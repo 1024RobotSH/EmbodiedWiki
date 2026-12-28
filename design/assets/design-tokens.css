@@ -246,20 +246,21 @@ mark.hit { background: #ffe7a8; color: #7a4700; font-weight: 700; border-radius:
   box-shadow: var(--sh-md);
   border-color: rgba(69, 88, 232, .42);
 }
-/* 12 领域主题渐变：每领域一个固定色相，统一 S/L 公式（起点 hsl(H,100%,97.5%)、终点 hsl(H,88%,88.5%)、135°），
-   渐变幅度足够肉眼可辨、以渐变为主；网格相邻领域色相差 ≥40°；领域卡片、分类页头与文章详情卡共用同一 .gN，保证「领域 = 主题色」 */
-.g1 { background: linear-gradient(135deg, #F2F4FF 0%, #C8CFFB 100%); }  /* 数学基础 · 232° 蓝 */
-.g2 { background: linear-gradient(135deg, #F7F2FF 0%, #DBC8FB 100%); }  /* 机械与机器人 · 262° 靛紫 */
-.g3 { background: linear-gradient(135deg, #F2FCFF 0%, #C8F1FB 100%); }  /* 电子与嵌入式 · 192° 青 */
-.g4 { background: linear-gradient(135deg, #FFF8F2 0%, #FBE0C8 100%); }  /* 电机与驱动 · 28° 橙 */
-.g5 { background: linear-gradient(135deg, #F2FFF9 0%, #C8FBE3 100%); }  /* 传感器 · 152° 青绿 */
-.g6 { background: linear-gradient(135deg, #F2F8FF 0%, #C8E0FB 100%); }  /* 机器视觉与感知 · 212° 天蓝 */
-.g7 { background: linear-gradient(135deg, #F7FFF2 0%, #DDFBC8 100%); }  /* 定位与导航 · 96° 绿 */
-.g8 { background: linear-gradient(135deg, #FFF2FC 0%, #FBC8F1 100%); }  /* 运动规划与控制 · 312° 品红 */
-.g9 { background: linear-gradient(135deg, #FBF2FF 0%, #ECC8FB 100%); }  /* 人工智能 · 282° 紫罗兰 */
-.g10 { background: linear-gradient(135deg, #FFF2F7 0%, #FBC8DB 100%); } /* 大模型与具身模型 · 338° 粉 */
-.g11 { background: linear-gradient(135deg, #FFFCF2 0%, #FBF1C8 100%); } /* 机器人开发 · 48° 琥珀 */
-.g12 { background: linear-gradient(135deg, #F2FFFD 0%, #C8FBF5 100%); } /* 仿真与训练 · 172° 薄荷 */
+/* 12 领域主题渐变：每领域一个固定色相，统一 S/L 公式（起点 hsl(H,100%,98%)、终点 hsl(H,55%,94%)、135°），
+   整体为淡渐变：只保留可辨识的色相差异，不抢正文；网格相邻领域色相差 ≥40°；
+   仅领域卡片、分类页头与文章详情卡使用 .gN，知识点卡片保持中性白，避免满屏背景色 */
+.g1 { background: linear-gradient(135deg, #F2F4FF 0%, #E1E5FD 100%); }  /* 数学基础 · 232° 蓝 */
+.g2 { background: linear-gradient(135deg, #F7F2FF 0%, #EBE1FD 100%); }  /* 机械与机器人 · 262° 靛紫 */
+.g3 { background: linear-gradient(135deg, #F2FCFF 0%, #E1F7FD 100%); }  /* 电子与嵌入式 · 192° 青 */
+.g4 { background: linear-gradient(135deg, #FFF8F2 0%, #FDEEE1 100%); }  /* 电机与驱动 · 28° 橙 */
+.g5 { background: linear-gradient(135deg, #F2FFF9 0%, #E1FDF0 100%); }  /* 传感器 · 152° 青绿 */
+.g6 { background: linear-gradient(135deg, #F2F8FF 0%, #E1EEFD 100%); }  /* 机器视觉与感知 · 212° 天蓝 */
+.g7 { background: linear-gradient(135deg, #F7FFF2 0%, #ECFDE1 100%); }  /* 定位与导航 · 96° 绿 */
+.g8 { background: linear-gradient(135deg, #FFF2FC 0%, #FDE1F7 100%); }  /* 运动规划与控制 · 312° 品红 */
+.g9 { background: linear-gradient(135deg, #FBF2FF 0%, #F5E1FD 100%); }  /* 人工智能 · 282° 紫罗兰 */
+.g10 { background: linear-gradient(135deg, #FFF2F7 0%, #FDE1EB 100%); } /* 大模型与具身模型 · 338° 粉 */
+.g11 { background: linear-gradient(135deg, #FFFCF2 0%, #FDF7E1 100%); } /* 机器人开发 · 48° 琥珀 */
+.g12 { background: linear-gradient(135deg, #F2FFFD 0%, #E1FDFA 100%); } /* 仿真与训练 · 172° 薄荷 */
 
 /* 标签 */
 .tag {

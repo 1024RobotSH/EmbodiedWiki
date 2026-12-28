@@ -13,13 +13,13 @@ import {
 } from 'react'
 import Fuse, { type IFuseOptions } from 'fuse.js'
 const ArticlePage = lazy(() => import('./components/ArticlePage'))
+import Breadcrumbs from './components/Breadcrumbs'
 import HeroVisual from './components/HeroVisual'
 import {
-  ArrowRight,
   BookOpen,
+  Bookmark,
   Bot,
   Brain,
-  ChevronRight,
   CodeXml,
   Cpu,
   Eye,
@@ -50,7 +50,7 @@ import {
   useSearchParams,
 } from 'react-router-dom'
 import { getCatalog, loadArticle } from './data/catalog'
-import { DIFFICULTY_LABELS, TYPE_LABELS } from './lib/labels'
+import { DIFFICULTY_LABELS, STATUS_LABELS, TYPE_LABELS } from './lib/labels'
 import {
   readFavorites,
   readRecent,
@@ -383,7 +383,7 @@ function HomePage() {
       <section className="hero">
         <div className="hero-grid">
         <div className="hero-copy">
-        <h1 className="nowrap">让复杂的具身智能知识变得简单易懂</h1>
+        <h1>让复杂的具身智能知识变得简单易懂</h1>
         <p className="hero-sub">
           用<strong>一句话认识、通俗解释、生活实例</strong>，看懂技术概念及其在
           <strong>真实机器人</strong>中的用途。
@@ -446,15 +446,7 @@ function HomePage() {
         />
         <div className="grid-4">
           {categories.map((category) => (
-            <DomainCard
-              category={category}
-              key={category.id}
-              publishedCount={
-                items.filter(
-                  (item) => item.category === category.id && item.published,
-                ).length
-              }
-            />
+            <DomainCard category={category} key={category.id} />
           ))}
         </div>
       </section>
@@ -499,66 +491,162 @@ function HomePage() {
 }
 
 function CategoriesPage() {
+  const { categories } = useCatalog()
+  return <CategoryBrowser activeId={categories[0]?.id ?? ''} />
+}
+
+function CategoryPage() {
+  const { categoryId = '' } = useParams<{ categoryId: string }>()
+  return <CategoryBrowser activeId={categoryId} />
+}
+
+function CategoryBrowser({ activeId }: { activeId: string }) {
   const { categories, items } = useCatalog()
+  const publishedIds = usePublishedIds()
+  const { favorites } = useOutletContext<{
+    favorites: string[]
+    items: KnowledgeItem[]
+  }>()
+  const toggleFavorite = useToggleFavorite(publishedIds)
+  const category = categories.find((entry) => entry.id === activeId)
+  if (!category) return <NotFoundPage />
+
+  const categoryItems = items.filter((item) => item.category === category.id)
+  const beginnerCount = categoryItems.filter(
+    (item) => item.difficulty === 'beginner',
+  ).length
+  const typeCounts = new Map<string, number>()
+  for (const item of categoryItems) {
+    typeCounts.set(item.type, (typeCounts.get(item.type) ?? 0) + 1)
+  }
+  const sortedTypes = [...typeCounts.entries()].sort((a, b) => b[1] - a[1])
+
   return (
     <div className="wrap">
-      <PageHeader
-        title="知识分类"
-        description={`按 ${categories.length} 个一级领域组织具身智能知识体系，共收录 ${items.length} 个核心知识点。`}
-        tags={[
-          [`${categories.length} 个领域`, 'tag-brand'],
-          [`${items.length} 个知识点目录`, 'tag-green'],
-          [`${items.filter((item) => item.published).length} 篇已发布`, 'tag-warm'],
-        ]}
-      />
-      <div className="grid-4">
-        {categories.map((category) => (
-          <DomainCard
-            category={category}
-            key={category.id}
-            publishedCount={
-              items.filter(
-                (item) => item.category === category.id && item.published,
-              ).length
-            }
-            showOrder
-          />
-        ))}
+      <header className="cat-head">
+        <h1>知识分类</h1>
+        <span className="cat-head-en">Browse by Domain</span>
+      </header>
+      <div className="cat-layout">
+        <nav className="cat-side" aria-label="知识领域">
+          {categories.map((entry) => (
+            <Link
+              className={`cat-side-link ${entry.id === category.id ? 'on' : ''}`}
+              key={entry.id}
+              to={`/category/${entry.id}`}
+              aria-current={entry.id === category.id ? 'page' : undefined}
+            >
+              <span className="cat-side-icon">
+                <CategoryGlyph category={entry} size={16} />
+              </span>
+              <span className="cat-side-name nowrap">{entry.name}</span>
+            </Link>
+          ))}
+        </nav>
+        <div className="cat-main">
+          <section className={`card cat-hero ${category.grad}`}>
+            <div className="cat-hero-body">
+              <div className="cat-hero-main">
+                <div className="cat-hero-head">
+                  <span className="domain-icon cat-hero-icon">
+                    <CategoryGlyph category={category} size={22} />
+                  </span>
+                  <h2 className="cat-hero-title nowrap">
+                    {category.name}
+                    <em>{category.en}</em>
+                  </h2>
+                </div>
+                <p className="cat-hero-desc">{category.desc}</p>
+              </div>
+              <aside className="cat-facts" aria-label="领域速览">
+                <div className="cat-facts-stats">
+                  <div className="cat-fact">
+                    <strong>{categoryItems.length}</strong>
+                    <span>个知识点</span>
+                  </div>
+                  <div className="cat-fact">
+                    <strong className="is-warm">{beginnerCount}</strong>
+                    <span>篇入门</span>
+                  </div>
+                </div>
+                <div className="cat-facts-types">
+                  {sortedTypes.map(([type, count]) => (
+                    <span className="cat-type" key={type}>
+                      {TYPE_LABELS[type] || type}
+                      <b>{count}</b>
+                    </span>
+                  ))}
+                </div>
+              </aside>
+            </div>
+          </section>
+          <div className="know-grid">
+            {categoryItems.map((item) => (
+              <KnowledgeTile
+                item={item}
+                key={item.id}
+                isFavorite={favorites.includes(item.id)}
+                onToggleFavorite={toggleFavorite}
+              />
+            ))}
+          </div>
+        </div>
       </div>
     </div>
   )
 }
 
-function CategoryPage() {
-  const { categoryId = '' } = useParams<{ categoryId: string }>()
-  const { categories, items } = useCatalog()
-  const category = categories.find((entry) => entry.id === categoryId)
-  if (!category) return <NotFoundPage />
-  const categoryItems = items.filter((item) => item.category === category.id)
-  const published = categoryItems.filter((item) => item.published).length
-
+function KnowledgeTile({
+  item,
+  isFavorite,
+  onToggleFavorite,
+}: {
+  item: KnowledgeItem
+  isFavorite: boolean
+  onToggleFavorite: (id: string) => void
+}) {
   return (
-    <div className="wrap">
-      <Breadcrumbs current={category.name} />
-      <PageHeader
-        className={category.grad}
-        title={`${String(category.order).padStart(2, '0')} · ${category.name}`}
-        description={category.desc}
-        tags={[
-          [category.en, 'tag-brand'],
-          [`已发布 ${published} / 目录 ${categoryItems.length}`, 'tag-green'],
-          [`待发布 ${categoryItems.length - published}`, 'tag-slate'],
-        ]}
-      />
-      <section className="section section-tight">
-        <SectionHeading number="01" title="领域知识点" english="Knowledge Points" />
-        <div className="grid-3">
-          {categoryItems.map((item) => (
-            <KnowledgeCard item={item} key={item.id} />
-          ))}
+    <article
+      className={`card know-card click ${item.published ? '' : 'pending-card'}`}
+    >
+      <Link className="know-body" to={`/knowledge/${item.id}`}>
+        <div className="know-head">
+          <h3 className="nowrap">{item.title}</h3>
+          {item.abbreviation && (
+            <span className="know-abbr">{item.abbreviation}</span>
+          )}
         </div>
-      </section>
-    </div>
+        <div className="know-en nowrap">{item.english}</div>
+        <p className="know-sum">{item.summary}</p>
+      </Link>
+      <div className="know-foot">
+        <span className="tag tag-brand">{TYPE_LABELS[item.type] || item.type}</span>
+        <span
+          className={`tag ${item.difficulty === 'beginner' ? 'tag-green' : 'tag-warm'}`}
+        >
+          {DIFFICULTY_LABELS[item.difficulty] || item.difficulty}
+        </span>
+        {!item.published && (
+          <span className="tag tag-slate">
+            {STATUS_LABELS[item.status] || item.status}
+          </span>
+        )}
+        <button
+          className={`know-fav ${isFavorite ? 'on' : ''}`}
+          type="button"
+          aria-pressed={isFavorite}
+          aria-label={
+            item.published
+              ? `${isFavorite ? '取消收藏' : '收藏'}${item.title}`
+              : `${item.title}尚未发布，暂不可收藏`
+          }
+          disabled={!item.published}
+          onClick={() => onToggleFavorite(item.id)}
+        >
+          <Bookmark size={15} fill={isFavorite ? 'currentColor' : 'none'} />
+        </button>
+      </div>
+    </article>
   )
 }
 
@@ -593,7 +681,7 @@ function AllKnowledgePage() {
                 [`已发布 ${publishedCount}`, 'tag-green'],
                 [`待发布 ${pendingCount}`, 'tag-slate'],
               ]
-            : [[`已发布 ${publishedCount}`, 'tag-green']]
+            : undefined
         }
         action={
           pendingCount > 0 ? (
@@ -787,7 +875,7 @@ function SearchPage() {
         <div className="result-list">
           {results.map((item) => (
             <Link
-              className={`card result-card ${itemGrad(item.id)}`}
+              className="card result-card"
               key={item.id}
               to={`/knowledge/${item.id}`}
             >
@@ -805,7 +893,6 @@ function SearchPage() {
                 {item.abbreviation && (
                   <span className="tag tag-warm">{item.abbreviation}</span>
                 )}
-                <span className="tag tag-green">已发布</span>
               </div>
             </Link>
           ))}
@@ -1023,15 +1110,13 @@ function KnowledgeCard({
   const category = categories.find((entry) => entry.id === item.category)
   return (
     <Link
-      className={`card item-card ${itemGrad(item.id)} click ${item.published ? '' : 'pending-card'}`}
+      className={`card item-card click ${item.published ? '' : 'pending-card'}`}
       to={`/knowledge/${item.id}`}
     >
       <div className="item-head">
         <span className="item-title nowrap">{item.title}</span>
         {item.abbreviation && <span className="tag tag-brand">{item.abbreviation}</span>}
-        <span className={`tag ${item.published ? 'tag-green' : 'tag-slate'}`}>
-          {item.published ? '已发布' : '待发布'}
-        </span>
+        {!item.published && <span className="tag tag-slate">待发布</span>}
       </div>
       <div className="item-en nowrap">{item.english}</div>
       <div className="item-sum">{item.summary}</div>
@@ -1053,15 +1138,7 @@ function KnowledgeCard({
   )
 }
 
-function DomainCard({
-  category,
-  publishedCount,
-  showOrder = false,
-}: {
-  category: Category
-  publishedCount: number
-  showOrder?: boolean
-}) {
+function DomainCard({ category }: { category: Category }) {
   const { items } = useCatalog()
   const total = items.filter((item) => item.category === category.id).length
   return (
@@ -1072,29 +1149,35 @@ function DomainCard({
       <div className="domain-top">
         <DomainIcon category={category} />
         <div className="domain-heading">
-          <h2 className="nowrap">
-            {showOrder ? `${String(category.order).padStart(2, '0')} · ` : ''}
-            {category.name}
-          </h2>
+          <h2 className="nowrap">{category.name}</h2>
           <div className="domain-en nowrap">{category.en}</div>
         </div>
       </div>
       <div className="domain-desc">{category.desc}</div>
       <div className="domain-foot">
         <span>
-          {total} 个知识点 · <strong>{publishedCount} 篇已发布</strong>
+          <strong>{total} 个知识点</strong>
         </span>
-        <ArrowRight size={15} aria-hidden="true" />
       </div>
     </Link>
   )
 }
 
-function DomainIcon({ category }: { category: Category }) {
+function CategoryGlyph({
+  category,
+  size = 16,
+}: {
+  category: Category
+  size?: number
+}) {
   const Icon = CATEGORY_ICONS[category.id] || BookOpen
+  return <Icon size={size} strokeWidth={2} aria-hidden="true" />
+}
+
+function DomainIcon({ category }: { category: Category }) {
   return (
     <span className="domain-icon">
-      <Icon size={22} strokeWidth={2} aria-hidden="true" />
+      <CategoryGlyph category={category} size={22} />
     </span>
   )
 }
@@ -1149,30 +1232,6 @@ function PageHeader({
       {children}
       {action && <div className="head-action">{action}</div>}
     </section>
-  )
-}
-
-function Breadcrumbs({
-  current,
-  category,
-}: {
-  current: string
-  category?: Category
-}) {
-  return (
-    <nav className="crumb" aria-label="面包屑">
-      <Link to="/">首页</Link>
-      <ChevronRight className="crumb-chevron" size={13} aria-hidden="true" />
-      {category ? (
-        <>
-          <Link to="/categories">知识分类</Link>
-          <ChevronRight className="crumb-chevron" size={13} aria-hidden="true" />
-          <Link to={`/category/${category.id}`}>{category.name}</Link>
-          <ChevronRight className="crumb-chevron" size={13} aria-hidden="true" />
-        </>
-      ) : null}
-      <span className="cur">{current}</span>
-    </nav>
   )
 }
 
@@ -1287,13 +1346,6 @@ function useRecordRecent(publishedIds: Set<string>) {
   )
 }
 
-function itemGrad(id: string): string {
-  let hash = 0
-  for (let index = 0; index < id.length; index += 1) {
-    hash = (hash * 31 + id.charCodeAt(index)) % 997
-  }
-  return `g${(hash % 6) + 1}`
-}
 
 function highlightText(text: string, query: string): ReactNode {
   const trimmedQuery = query.trim()

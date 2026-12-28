@@ -1,9 +1,9 @@
 <svg viewBox="0 0 560 250" role="img" aria-label="PID 闭环控制示意：设定值与实测值相减得到偏差，偏差同时进入比例、积分、微分三项，求和后作为控制量驱动电机或关节，输出再经传感器反馈回输入端" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <marker id="pid-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <marker id="pid-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
       <path d="M0 0 L10 5 L0 10 z" fill="#a63a86" />
     </marker>
-    <marker id="pid-arrow-soft" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <marker id="pid-arrow-soft" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
       <path d="M0 0 L10 5 L0 10 z" fill="#c77fb4" />
     </marker>
     <linearGradient id="pid-node" x1="0" y1="0" x2="1" y2="1">
@@ -12,46 +12,52 @@
     </linearGradient>
   </defs>
 
-  <text x="16" y="64" font-size="11" fill="#161d2e" font-weight="500">目标位置</text>
-  <line x1="16" y1="76" x2="56" y2="76" stroke="#a63a86" stroke-width="2" marker-end="url(#pid-arrow)" />
-  <circle cx="72" cy="76" r="13" fill="#fff" stroke="#a63a86" stroke-width="2" />
-  <text x="72" y="81" font-size="13" font-weight="700" fill="#a63a86" text-anchor="middle">−</text>
+  <!-- 输入：目标位置 -->
+  <text x="14" y="57" font-size="11" font-weight="600" fill="#161d2e">目标位置</text>
+  <line x1="16" y1="74" x2="56" y2="74" stroke="#a63a86" stroke-width="2" marker-end="url(#pid-arrow)" />
+  <circle cx="72" cy="74" r="13" fill="#fff" stroke="#a63a86" stroke-width="2" />
+  <text x="72" y="79" font-size="13" font-weight="700" fill="#a63a86" text-anchor="middle">−</text>
 
-  <text x="94" y="70" font-size="10.5" fill="#7c879d" text-anchor="middle">e</text>
-  <path d="M85 76 H104 M104 40 V112" fill="none" stroke="#d07ab6" stroke-width="1.8" />
-  <line x1="104" y1="40" x2="114" y2="40" stroke="#d07ab6" stroke-width="1.8" marker-end="url(#pid-arrow-soft)" />
-  <line x1="104" y1="76" x2="114" y2="76" stroke="#d07ab6" stroke-width="1.8" marker-end="url(#pid-arrow-soft)" />
-  <line x1="104" y1="112" x2="114" y2="112" stroke="#d07ab6" stroke-width="1.8" marker-end="url(#pid-arrow-soft)" />
+  <!-- 偏差 e 均分为三路：竖线左移，留出完整箭杆 -->
+  <text x="87" y="64" font-size="10.5" font-style="italic" font-weight="600" fill="#a63a86" text-anchor="middle">e</text>
+  <path d="M85 74 H94 M94 38 V110" fill="none" stroke="#d07ab6" stroke-width="2" />
+  <line x1="94" y1="38" x2="114" y2="38" stroke="#d07ab6" stroke-width="2" marker-end="url(#pid-arrow-soft)" />
+  <line x1="94" y1="74" x2="114" y2="74" stroke="#d07ab6" stroke-width="2" marker-end="url(#pid-arrow-soft)" />
+  <line x1="94" y1="110" x2="114" y2="110" stroke="#d07ab6" stroke-width="2" marker-end="url(#pid-arrow-soft)" />
 
+  <!-- 三项并列：等宽等高，间距一致 -->
   <g font-size="12.5" font-weight="700" fill="#161d2e">
-    <rect x="118" y="22" width="140" height="36" rx="10" fill="url(#pid-node)" stroke="#d8a3cb" />
-    <text x="130" y="38">P 比例<tspan font-weight="400" font-size="10.5" fill="#7c879d"> · 看当下</tspan></text>
-    <text x="130" y="52" font-size="10" font-weight="400" fill="#7c879d">差得越多，用力越猛</text>
+    <rect x="118" y="23" width="140" height="30" rx="9" fill="url(#pid-node)" stroke="#d8a3cb" />
+    <text x="130" y="36">P 比例<tspan font-weight="400" font-size="10.5" fill="#7c879d"> · 看当下</tspan></text>
+    <text x="130" y="48" font-size="10" font-weight="400" fill="#7c879d">差得越多，用力越猛</text>
 
-    <rect x="118" y="58" width="140" height="36" rx="10" fill="url(#pid-node)" stroke="#d8a3cb" />
-    <text x="130" y="74">I 积分<tspan font-weight="400" font-size="10.5" fill="#7c879d"> · 看历史</tspan></text>
-    <text x="130" y="88" font-size="10" font-weight="400" fill="#7c879d">长期偏差，累计补齐</text>
+    <rect x="118" y="59" width="140" height="30" rx="9" fill="url(#pid-node)" stroke="#d8a3cb" />
+    <text x="130" y="72">I 积分<tspan font-weight="400" font-size="10.5" fill="#7c879d"> · 看历史</tspan></text>
+    <text x="130" y="84" font-size="10" font-weight="400" fill="#7c879d">长期偏差，累计补齐</text>
 
-    <rect x="118" y="94" width="140" height="36" rx="10" fill="url(#pid-node)" stroke="#d8a3cb" />
-    <text x="130" y="110">D 微分<tspan font-weight="400" font-size="10.5" fill="#7c879d"> · 看趋势</tspan></text>
-    <text x="130" y="124" font-size="10" font-weight="400" fill="#7c879d">快冲过头，提前收手</text>
+    <rect x="118" y="95" width="140" height="30" rx="9" fill="url(#pid-node)" stroke="#d8a3cb" />
+    <text x="130" y="108">D 微分<tspan font-weight="400" font-size="10.5" fill="#7c879d"> · 看趋势</tspan></text>
+    <text x="130" y="120" font-size="10" font-weight="400" fill="#7c879d">快冲过头，提前收手</text>
   </g>
 
-  <path d="M258 40 C 274 40, 276 64, 284 71 M258 76 H284 M258 112 C 274 112, 276 88, 284 81" fill="none" stroke="#d07ab6" stroke-width="1.8" />
-  <circle cx="298" cy="76" r="13" fill="#fff" stroke="#a63a86" stroke-width="2" />
-  <text x="298" y="81" font-size="13" font-weight="700" fill="#a63a86" text-anchor="middle">Σ</text>
+  <!-- 三项求和 -->
+  <path d="M258 38 C 272 38, 275 70, 285 71 M258 74 H285 M258 110 C 272 110, 275 78, 285 77" fill="none" stroke="#d07ab6" stroke-width="2" />
+  <circle cx="298" cy="74" r="13" fill="#fff" stroke="#a63a86" stroke-width="2" />
+  <text x="298" y="79" font-size="13" font-weight="700" fill="#a63a86" text-anchor="middle">Σ</text>
 
-  <text x="322" y="38" font-size="10.5" fill="#7c879d" text-anchor="middle">控制量 u</text>
-  <line x1="311" y1="76" x2="330" y2="76" stroke="#a63a86" stroke-width="2" marker-end="url(#pid-arrow)" />
-  <rect x="334" y="46" width="140" height="60" rx="12" fill="url(#pid-node)" stroke="#d8a3cb" />
-  <text x="404" y="72" font-size="13.5" font-weight="700" fill="#161d2e" text-anchor="middle">机器人本体</text>
-  <text x="404" y="90" font-size="10" fill="#7c879d" text-anchor="middle">电机 / 关节 / 无人机</text>
+  <!-- 输出：控制量 → 机器人本体 -->
+  <text x="322" y="36" font-size="10.5" font-weight="600" fill="#7c879d" text-anchor="middle">控制量 u</text>
+  <line x1="311" y1="74" x2="330" y2="74" stroke="#a63a86" stroke-width="2" marker-end="url(#pid-arrow)" />
+  <rect x="334" y="44" width="140" height="60" rx="12" fill="url(#pid-node)" stroke="#d8a3cb" />
+  <text x="404" y="68" font-size="13.5" font-weight="700" fill="#161d2e" text-anchor="middle">机器人本体</text>
+  <text x="404" y="86" font-size="10" fill="#7c879d" text-anchor="middle">电机 / 关节 / 无人机</text>
 
-  <text x="478" y="62" font-size="10.5" fill="#7c879d">实际值 y</text>
-  <line x1="474" y1="76" x2="512" y2="76" stroke="#a63a86" stroke-width="2" />
-  <path d="M512 76 V196 H72 V93" fill="none" stroke="#c77fb4" stroke-width="1.8" class="diagram-flow" marker-end="url(#pid-arrow)" />
-  <rect x="226" y="180" width="176" height="32" rx="9" fill="#fffdf9" stroke="#e6d3a3" />
-  <text x="314" y="200" font-size="11" font-weight="500" fill="#8a5a13" text-anchor="middle">编码器 / IMU 实时回读</text>
+  <!-- 反馈回路：标签置于回读线上方，不遮挡曲线 -->
+  <text x="478" y="58" font-size="10.5" font-weight="600" fill="#7c879d">实际值 y</text>
+  <line x1="474" y1="74" x2="512" y2="74" stroke="#a63a86" stroke-width="2" />
+  <path d="M512 74 V210 H72 V91" fill="none" stroke="#c77fb4" stroke-width="2.4" class="diagram-flow" marker-end="url(#pid-arrow)" />
+  <rect x="226" y="172" width="176" height="30" rx="9" fill="#fffdf9" stroke="#e6d3a3" />
+  <text x="314" y="191" font-size="11" font-weight="600" fill="#8a5a13" text-anchor="middle">编码器 / IMU 实时回读</text>
 
   <text x="16" y="238" font-size="10" fill="#7c879d">闭环三拍：测量 → 比较 → 修正；三项各管一维，加权求和成输出</text>
 </svg>

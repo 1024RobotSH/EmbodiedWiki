@@ -78,23 +78,23 @@ export default function HeroVisual({ items, categories }: HeroVisualProps) {
         </g>
 
         <g>
-          <text x="222" y="16" fontSize="11" fill="#4558e8" fontWeight="500" textAnchor="middle">
+          <text x="270" y="16" fontSize="11" fill="#4558e8" fontWeight="500" textAnchor="middle">
             决策 · Planning
           </text>
-          <rect x="160" y="52" width="124" height="120" rx="16" fill="url(#hero-node)" stroke="#c9d4f5" />
-          <rect x="196" y="72" width="52" height="38" rx="10" fill="#e6eaff" stroke="#4558e8" strokeWidth="1.5" />
+          <rect x="180" y="40" width="180" height="120" rx="16" fill="url(#hero-node)" stroke="#c9d4f5" />
+          <rect x="244" y="60" width="52" height="38" rx="10" fill="#e6eaff" stroke="#4558e8" strokeWidth="1.5" />
           <path
-            d="M204 91 h10 l4-8 6 16 4-8 h8"
+            d="M254 79 h10 l4-8 6 16 4-8 h8"
             fill="none"
             stroke="#4558e8"
             strokeWidth="2"
             strokeLinejoin="round"
             strokeLinecap="round"
           />
-          <text x="222" y="132" fontSize="13" fontWeight="700" fill="#161d2e" textAnchor="middle">
+          <text x="270" y="120" fontSize="13" fontWeight="700" fill="#161d2e" textAnchor="middle">
             大模型 · 规划
           </text>
-          <text x="222" y="150" fontSize="10" fill="#7c879d" textAnchor="middle">
+          <text x="270" y="138" fontSize="10" fill="#7c879d" textAnchor="middle">
             VLA / MPC / 路径搜索
           </text>
         </g>
@@ -103,40 +103,40 @@ export default function HeroVisual({ items, categories }: HeroVisualProps) {
           <text x="470" y="16" fontSize="11" fill="#4558e8" fontWeight="500" textAnchor="middle">
             执行 · Action
           </text>
-          <rect x="404" y="52" width="132" height="120" rx="16" fill="url(#hero-node)" stroke="#c9d4f5" />
+          <rect x="404" y="40" width="132" height="120" rx="16" fill="url(#hero-node)" stroke="#c9d4f5" />
           <path
-            d="M430 138 l0-26 16-18 20 6"
+            d="M430 122 l0-26 16-18 20 6"
             fill="none"
             stroke="#4558e8"
             strokeWidth="3"
             strokeLinecap="round"
             strokeLinejoin="round"
           />
-          <circle cx="430" cy="138" r="6" fill="#e6eaff" stroke="#4558e8" strokeWidth="2" />
-          <circle cx="466" cy="100" r="5" fill="#7356e6" />
-          <rect x="480" y="118" width="40" height="26" rx="8" fill="#e6eaff" stroke="#4558e8" strokeWidth="1.5" />
-          <text x="470" y="162" fontSize="13" fontWeight="700" fill="#161d2e" textAnchor="middle">
+          <circle cx="430" cy="122" r="6" fill="#e6eaff" stroke="#4558e8" strokeWidth="2" />
+          <circle cx="466" cy="84" r="5" fill="#7356e6" />
+          <rect x="480" y="102" width="40" height="26" rx="8" fill="#e6eaff" stroke="#4558e8" strokeWidth="1.5" />
+          <text x="470" y="148" fontSize="13" fontWeight="700" fill="#161d2e" textAnchor="middle">
             机械臂 / 底盘
           </text>
         </g>
 
         <g fill="none" stroke="url(#hero-line)" strokeWidth="2">
-          <path className="hero-flow" d="M136 46 C 154 46, 146 76, 158 82" markerEnd="url(#hero-arrow)" />
-          <path className="hero-flow" d="M136 100 C 154 100, 146 108, 158 110" markerEnd="url(#hero-arrow)" />
-          <path className="hero-flow" d="M136 154 C 154 154, 146 130, 158 126" markerEnd="url(#hero-arrow)" />
-          <path className="hero-flow" d="M284 104 C 320 104, 360 104, 398 104" markerEnd="url(#hero-arrow)" />
+          <path className="hero-flow" d="M136 46 C 158 46, 158 74, 176 82" markerEnd="url(#hero-arrow)" />
+          <path className="hero-flow" d="M136 100 H176" markerEnd="url(#hero-arrow)" />
+          <path className="hero-flow" d="M136 154 C 158 154, 158 126, 176 118" markerEnd="url(#hero-arrow)" />
+          <path className="hero-flow" d="M362 100 H398" markerEnd="url(#hero-arrow)" />
         </g>
 
         <path
           className="hero-flow-loop"
-          d="M470 172 C 470 226, 330 236, 222 236 C 120 236, 77 220, 77 178"
+          d="M470 160 C 470 218, 330 236, 222 236 C 120 236, 77 220, 77 178"
           fill="none"
           stroke="#b8a6f0"
           strokeWidth="1.8"
           strokeDasharray="3 5"
           markerEnd="url(#hero-arrow)"
         />
-        <text x="278" y="228" fontSize="10" fill="#7c879d" textAnchor="middle">
+        <text x="278" y="222" fontSize="10" fontWeight="600" fill="#8b7cc4" textAnchor="middle">
           状态反馈 · 闭环
         </text>
       </svg>

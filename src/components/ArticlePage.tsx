@@ -4,6 +4,7 @@ import remarkGfm from 'remark-gfm'
 import remarkMath from 'remark-math'
 import 'katex/dist/katex.min.css'
 import { Link } from 'react-router-dom'
+import Breadcrumbs from './Breadcrumbs'
 import { DIFFICULTY_LABELS, TYPE_LABELS } from '../lib/labels'
 import { articleDiagrams } from './diagrams'
 import type { Category, KnowledgeItem } from '../types/catalog'
@@ -48,7 +49,7 @@ export default function ArticlePage({
         <article className={`card article-card ${category.grad}`}>
           <div className="article-title-row">
             <div className="article-title-block">
-              <h1 className="article-title nowrap">{item.title}</h1>
+              <h1 className="article-title">{item.title}</h1>
               <div className="article-en nowrap">
                 {item.english}
                 {item.abbreviation ? ` · ${item.abbreviation}` : ''}
@@ -71,17 +72,15 @@ export default function ArticlePage({
             <span className={`tag ${item.difficulty === 'beginner' ? 'tag-green' : 'tag-warm'}`}>
               {DIFFICULTY_LABELS[item.difficulty] || item.difficulty}
             </span>
-            <span className="tag tag-green">已发布</span>
           </div>
           <div className="article-tagline">
-            更新于 {item.updatedAt} · {readingMinutes} 分钟阅读 · 内容状态：已发布
+            更新于 {item.updatedAt} · {readingMinutes} 分钟阅读
           </div>
           {sections.map((section) => (
             <section className="article-sec" id={section.id} key={section.id}>
               <h2 className="nowrap">{section.title}</h2>
               {section.title === '一句话认识' ? (
                 <div className="callout-intro">
-                  <div className="label">一句话认识 · IN ONE SENTENCE</div>
                   <MarkdownContent markdown={section.body} />
                 </div>
               ) : section.title === '延伸阅读' ? (
@@ -127,7 +126,7 @@ export default function ArticlePage({
           )}
         </article>
         <aside className="sidebar">
-          <div className={`card side-card ${category.grad}`}>
+          <div className="card side-card">
             <div className="side-title">本页目录</div>
             <nav className="toc-list" aria-label="文章目录">
               {toc.map((section) => (
@@ -137,7 +136,7 @@ export default function ArticlePage({
               ))}
             </nav>
           </div>
-          <div className={`card side-card ${category.grad}`}>
+          <div className="card side-card">
             <div className="side-title">知识档案</div>
             <MetaRow label="英文名称" value={item.english} />
             <MetaRow label="常用缩写" value={item.abbreviation || '—'} />
@@ -237,26 +236,6 @@ function RelatedLinks({
         <span className="no-related">暂无</span>
       )}
     </div>
-  )
-}
-
-function Breadcrumbs({
-  current,
-  category,
-}: {
-  current: string
-  category: Category
-}) {
-  return (
-    <nav className="crumb" aria-label="面包屑">
-      <Link to="/">首页</Link>
-      <span className="sep">/</span>
-      <Link to="/categories">知识分类</Link>
-      <span className="sep">/</span>
-      <Link to={`/category/${category.id}`}>{category.name}</Link>
-      <span className="sep">/</span>
-      <span className="cur">{current}</span>
-    </nav>
   )
 }
 
