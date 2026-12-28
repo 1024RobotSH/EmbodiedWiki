@@ -13,6 +13,7 @@ import {
 } from 'react'
 import Fuse, { type IFuseOptions } from 'fuse.js'
 const ArticlePage = lazy(() => import('./components/ArticlePage'))
+import HeroVisual from './components/HeroVisual'
 import {
   ArrowRight,
   BookOpen,
@@ -166,7 +167,16 @@ function SiteLayout() {
       <header className="nav">
         <div className="nav-inner">
           <Link className="brand" to="/" aria-label="具知首页">
-            <span className="brand-mark">知</span>
+            <span className="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="21" height="21" fill="none">
+                <circle cx="12" cy="3.1" r="1.5" fill="#fff" />
+                <path d="M12 4.7v2.3" stroke="#fff" strokeWidth="1.9" strokeLinecap="round" />
+                <rect x="4.3" y="7.1" width="15.4" height="12.8" rx="4.4" stroke="#fff" strokeWidth="1.9" />
+                <circle cx="9.4" cy="12.9" r="1.6" fill="#fff" />
+                <circle cx="14.6" cy="12.9" r="1.6" fill="#fff" />
+                <path d="M9.9 16.9h4.2" stroke="#fff" strokeWidth="1.9" strokeLinecap="round" />
+              </svg>
+            </span>
             <span className="brand-cn nowrap">具知</span>
             <span className="brand-en nowrap">EMBODIED WIKI</span>
           </Link>
@@ -371,14 +381,12 @@ function HomePage() {
   return (
     <div className="wrap">
       <section className="hero">
-        <div className="hero-eyebrow">
-          <span className="dot" />
-          具身智能通识百科 · V1.0
-        </div>
+        <div className="hero-grid">
+        <div className="hero-copy">
         <h1 className="nowrap">让复杂的具身智能知识变得简单易懂</h1>
         <p className="hero-sub">
-          通过<strong>一句话认识、通俗解释、生活实例</strong>，快速理解技术概念及其在
-          <strong>真实机器人</strong>中的用途。无需登录，打开即查。
+          用<strong>一句话认识、通俗解释、生活实例</strong>，看懂技术概念及其在
+          <strong>真实机器人</strong>中的用途。
         </p>
         <form className="search-lg" onSubmit={submit} role="search">
           <Search className="search-ico" size={19} aria-hidden="true" />
@@ -386,7 +394,7 @@ function HomePage() {
             type="search"
             value={query}
             onChange={(event) => setQuery(event.target.value)}
-            placeholder="搜索你想了解的知识，例如：PID、VLA、SLAM、ROS 2……"
+            placeholder="搜索知识点，例如：PID、VLA、SLAM"
             aria-label="搜索知识"
           />
           <button className="btn btn-primary" type="submit">
@@ -407,10 +415,25 @@ function HomePage() {
             </button>
           ))}
         </div>
+        <div className="hero-domains" aria-label="按知识领域浏览">
+          {categories.map((category) => (
+            <Link
+              className="domain-chip"
+              key={category.id}
+              to={`/category/${category.id}`}
+            >
+              <span className={`chip-dot ${category.grad}`} aria-hidden="true" />
+              {category.name}
+            </Link>
+          ))}
+        </div>
         <div className="hero-stats">
-          <Stat value={categories.length} label="一级知识领域" />
-          <Stat value={items.length} label="核心知识点目录" />
-          <Stat value={publishedCount} label="已发布样板文章" />
+          <Stat value={categories.length} label="知识领域" />
+          <Stat value={items.length} label="核心知识点" />
+          <Stat value={publishedCount} label="已发布文章" />
+        </div>
+        </div>
+        <HeroVisual items={items} categories={categories} />
         </div>
       </section>
 

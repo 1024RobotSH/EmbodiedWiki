@@ -109,7 +109,7 @@
     "name": "机器视觉与感知",
     "en": "Vision & Perception",
     "icon": "Eye",
-    "grad": "g1",
+    "grad": "g6",
     "desc": "理解机器人如何从图像和感知数据中提取有用信息。",
     "knowledgeIds": [
       "image-recognition",
@@ -129,7 +129,7 @@
     "name": "定位与导航",
     "en": "Localization & Navigation",
     "icon": "MapPin",
-    "grad": "g3",
+    "grad": "g7",
     "desc": "理解机器人如何确定自身位置、建立地图并规划移动。",
     "knowledgeIds": [
       "slam",
@@ -149,7 +149,7 @@
     "name": "运动规划与控制",
     "en": "Planning & Control",
     "icon": "SlidersHorizontal",
-    "grad": "g2",
+    "grad": "g8",
     "desc": "理解机器人如何从目标出发生成轨迹并执行控制。",
     "knowledgeIds": [
       "pid",
@@ -169,7 +169,7 @@
     "name": "人工智能",
     "en": "Artificial Intelligence",
     "icon": "Brain",
-    "grad": "g4",
+    "grad": "g9",
     "desc": "了解机器学习、深度学习和智能决策的基本方法。",
     "knowledgeIds": [
       "machine-learning",
@@ -189,7 +189,7 @@
     "name": "大模型与具身模型",
     "en": "Foundation Models",
     "icon": "Sparkles",
-    "grad": "g6",
+    "grad": "g10",
     "desc": "理解大模型如何参与机器人的感知、理解和行动。",
     "knowledgeIds": [
       "llm",
@@ -209,7 +209,7 @@
     "name": "机器人开发",
     "en": "Robotics Development",
     "icon": "CodeXml",
-    "grad": "g5",
+    "grad": "g11",
     "desc": "了解机器人软件系统的开发框架、描述格式和工具链。",
     "knowledgeIds": [
       "ros2",
@@ -229,7 +229,7 @@
     "name": "仿真与训练",
     "en": "Simulation & Training",
     "icon": "MonitorPlay",
-    "grad": "g1",
+    "grad": "g12",
     "desc": "理解机器人在虚拟环境中的建模、仿真、训练与现实迁移。",
     "knowledgeIds": [
       "mujoco",

@@ -76,7 +76,7 @@
     ];
     return `<header class="nav"><div class="nav-inner">
       <div class="brand" data-go="home">
-        <div class="brand-mark">知</div>
+        <div class="brand-mark"><svg viewBox="0 0 24 24" width="21" height="21" fill="none"><circle cx="12" cy="3.1" r="1.5" fill="#fff"/><path d="M12 4.7v2.3" stroke="#fff" stroke-width="1.9" stroke-linecap="round"/><rect x="4.3" y="7.1" width="15.4" height="12.8" rx="4.4" stroke="#fff" stroke-width="1.9"/><circle cx="9.4" cy="12.9" r="1.6" fill="#fff"/><circle cx="14.6" cy="12.9" r="1.6" fill="#fff"/><path d="M9.9 16.9h4.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round"/></svg></div>
         <span class="brand-cn nowrap">具知</span><span class="brand-en nowrap">EMBODIED WIKI</span>
       </div>
       <nav class="nav-links ${state.menuOpen ? 'open' : ''}">
@@ -145,21 +145,23 @@
     const recent = state.recent.map(r => itemMap[r && r.id]).filter(it => it && it.published).slice(0, 6);
     return `<div class="wrap">
       <section class="hero">
-        <div class="hero-eyebrow"><span class="dot"></span>具身智能通识百科 · V1.0</div>
         <h1 class="nowrap">让复杂的具身智能知识变得简单易懂</h1>
-        <p class="hero-sub"><strong>一句话认识、通俗解释、生活实例</strong>，以及它在<strong>真实机器人</strong>中的用途。无需登录，打开即查。</p>
+        <p class="hero-sub">用<strong>一句话认识、通俗解释、生活实例</strong>，看懂技术概念及其在<strong>真实机器人</strong>中的用途。</p>
         <div class="search-lg">
           <svg class="search-ico" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-          <input id="hero-q" type="text" placeholder="搜索你想了解的知识，例如：PID、VLA、SLAM、ROS 2……" autocomplete="off">
+          <input id="hero-q" type="text" placeholder="搜索知识点，例如：PID、VLA、SLAM" autocomplete="off">
           <button class="btn btn-primary" id="hero-go">搜索</button>
         </div>
         <div class="hero-quick"><b>热门搜索：</b>
           ${["PID", "VLA", "SLAM", "ROS 2", "相机距离"].map(t => `<button data-go="search" data-query="${t}">${t}</button>`).join("")}
         </div>
+        <div class="hero-domains">
+          ${D.categories.map(c => `<span class="domain-chip click" data-go="category" data-param="${c.id}"><span class="chip-dot ${c.grad}"></span>${c.name}</span>`).join("")}
+        </div>
         <div class="hero-stats">
-          <div class="stat"><b>12</b><span>一级知识领域</span></div>
-          <div class="stat"><b>60</b><span>核心知识点目录</span></div>
-          <div class="stat"><b>12</b><span>已发布样板文章</span></div>
+          <div class="stat"><b>12</b><span>知识领域</span></div>
+          <div class="stat"><b>99</b><span>核心知识点</span></div>
+          <div class="stat"><b>99</b><span>已发布文章</span></div>
         </div>
       </section>
 

@@ -1,6 +1,6 @@
 # 具知 Embodied Wiki
 
-面向机器人与具身智能初学者的通识百科。V1.0 规划 12 个知识领域和 99 个核心知识点。
+面向机器人与具身智能初学者的通识百科。覆盖 12 个知识领域、99 个核心知识点，99 篇白话科普文章已全部发布。
 
 ## 本地开发
 
@@ -31,7 +31,7 @@ npm run build
 
 贡献知识文章或代码前请先阅读 [CONTRIBUTING.md](CONTRIBUTING.md)。知识内容与文档采用 CC BY-SA 4.0，源代码采用 MIT，详见 [LICENSE](LICENSE)。
 
-`content/` 是知识条目的单一事实来源。已发布文章需在 Frontmatter 中列出至少一条真实可查的参考资料；开发和构建前会校验 Frontmatter、目录/ID、关联知识点、发布状态、参考资料字段及首批文章结构，并生成不提交到 Git 的搜索目录索引（`src/data/generated-catalog.json`）。构建时会把已发布文章正文同步到 `src/data/articles/`（同样不提交），运行时按需加载其中的 Markdown，草稿正文不会进入生产产物；同时生成 `public/sitemap.xml`（不提交，随构建产出发布）。站点地址统一配置在 `scripts/site-config.mjs`（含类型声明 `site-config.d.mts`），`vite.config.ts` 与内容脚本共用该配置。
+`content/` 是知识条目的单一事实来源。文章采用双层结构：正文为「一句话认识 / 通俗解释 / 生活中的例子」三节白话科普（合计 ≤ 450 字、不出现公式），公式与原理集中在折叠的「进阶」小节。已发布文章需在 Frontmatter 中列出至少一条真实可查的参考资料；开发和构建前会校验 Frontmatter、目录/ID、关联知识点、发布状态、参考资料字段及上述双层结构（正文三节缺失或正文含公式即报错），并生成不提交到 Git 的搜索目录索引（`src/data/generated-catalog.json`）。构建时会把已发布文章正文同步到 `src/data/articles/`（同样不提交），运行时按需加载其中的 Markdown，草稿正文不会进入生产产物；同时生成 `public/sitemap.xml`（不提交，随构建产出发布）。站点地址统一配置在 `scripts/site-config.mjs`（含类型声明 `site-config.d.mts`），`vite.config.ts` 与内容脚本共用该配置。
 
 `npm run build` 最后一步由 `scripts/prerender.mjs` 把每篇已发布文章预渲染为 `dist/knowledge/<id>/index.html` 静态页（含标题、description、OG 标签、canonical 与 JSON-LD 正文），搜索引擎和分享爬虫无需执行 JS 即可读取内容；浏览器加载后 React 会用完整交互页面替换静态内容。未预渲染的路由（如收藏页）仍由 `404.html` 回跳脚本接管。
 

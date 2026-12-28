@@ -300,6 +300,15 @@ main {
 }
 
 @media (max-width: 1000px) {
+  .hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 26px;
+  }
+
+  .hero-stats {
+    margin-top: 26px;
+  }
+
   .grid-4 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -414,14 +423,21 @@ main {
   }
 
   .hero-stats {
-    gap: 12px 16px;
     flex-wrap: wrap;
+    row-gap: 14px;
   }
 
   .hero-stats .stat {
     display: flex;
     flex-direction: column;
     gap: 1px;
+    padding: 0;
+  }
+
+  .hero-stats .stat + .stat {
+    border-left: 1px solid rgba(190, 203, 235, 0.65);
+    padding-left: 16px;
+    margin-left: 16px;
   }
 
   .hero-stats .stat span {

@@ -135,7 +135,7 @@ for (const file of await collectMarkdown(contentRoot)) {
     }
   }
   if (metadata.status === 'published') {
-    for (const heading of ['一句话认识', '通俗解释', '机器人中的应用']) {
+    for (const heading of ['一句话认识', '通俗解释', '生活中的例子']) {
       if (!new RegExp(`^##\\s+${heading}\\s*$`, 'm').test(parsed.content)) {
         fail(file, `published article requires the "## ${heading}" section`)
       }
@@ -144,6 +144,11 @@ for (const file of await collectMarkdown(contentRoot)) {
     const preamble = firstHeading === -1 ? parsed.content : parsed.content.slice(0, firstHeading)
     if (preamble.trim()) {
       fail(file, 'published article body must start with a "## " section (text before the first heading is not rendered)')
+    }
+    const foldAt = parsed.content.search(/^##\s+进阶\s*$/m)
+    const mainBody = foldAt === -1 ? parsed.content : parsed.content.slice(0, foldAt)
+    if (/\$/.test(mainBody)) {
+      fail(file, '正文（## 进阶 之前）不得出现公式，公式请移入「进阶」小节')
     }
   }
   articles.push({ ...metadata, body: parsed.content, published: metadata.status === 'published' })

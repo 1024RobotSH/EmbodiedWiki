@@ -84,11 +84,16 @@ export default function ArticlePage({
                 </div>
               ) : section.title === '延伸阅读' ? (
                 <RelatedLinks relatedIds={item.related} items={items} />
+              ) : section.title === '进阶' ? (
+                <details className="advanced-fold">
+                  <summary>
+                    <span className="advanced-label">进阶 · 原理与细节</span>
+                    <span className="advanced-hint">含公式，想深入再看</span>
+                  </summary>
+                  <MarkdownContent className="principle-content" markdown={section.body} />
+                </details>
               ) : (
-                <MarkdownContent
-                  className={section.title === '核心原理' ? 'principle-content' : ''}
-                  markdown={section.body}
-                />
+                <MarkdownContent markdown={section.body} />
               )}
             </section>
           ))}
