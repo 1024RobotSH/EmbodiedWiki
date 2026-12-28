@@ -5,6 +5,7 @@ import remarkMath from 'remark-math'
 import 'katex/dist/katex.min.css'
 import { Link } from 'react-router-dom'
 import { DIFFICULTY_LABELS, TYPE_LABELS } from '../lib/labels'
+import { articleDiagrams } from './diagrams'
 import type { Category, KnowledgeItem } from '../types/catalog'
 
 interface ArticlePageProps {
@@ -34,6 +35,7 @@ export default function ArticlePage({
   const categoryName = categories.find((entry) => entry.id === item.category)?.name
   const charCount = articleBody.replace(/[#>*_`$~\s]/g, '').length
   const readingMinutes = Math.max(1, Math.ceil(charCount / 500))
+  const diagram = articleDiagrams[item.id]
   const toc = [
     ...sections,
     ...(item.sources.length ? [{ title: '参考资料', id: 'sources' }] : []),
@@ -92,6 +94,16 @@ export default function ArticlePage({
                   </summary>
                   <MarkdownContent className="principle-content" markdown={section.body} />
                 </details>
+              ) : section.title === '通俗解释' ? (
+                <>
+                  <MarkdownContent markdown={section.body} />
+                  {diagram && (
+                    <figure className="article-diagram">
+                      <div className="diagram-svg" dangerouslySetInnerHTML={{ __html: diagram.svg }} />
+                      <figcaption>{diagram.caption}</figcaption>
+                    </figure>
+                  )}
+                </>
               ) : (
                 <MarkdownContent markdown={section.body} />
               )}

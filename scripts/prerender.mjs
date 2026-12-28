@@ -12,6 +12,21 @@ import { SITE_BASE, SITE_ORIGIN } from './site-config.mjs'
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const dist = resolve(root, 'dist')
 const articlesDir = resolve(root, 'src/data/articles')
+const diagramsDir = resolve(root, 'src/data/diagrams')
+
+const diagramCaptions = JSON.parse(
+  await readFile(join(diagramsDir, 'registry.json'), 'utf8'),
+)
+async function diagramFigure(id) {
+  const entry = diagramCaptions[id]
+  if (!entry) return ''
+  try {
+    const svg = await readFile(join(diagramsDir, `${id}.svg`), 'utf8')
+    return `<figure class="article-diagram"><div class="diagram-svg">${svg}</div><figcaption>${escapeHtml(entry.caption)}</figcaption></figure>`
+  } catch {
+    return ''
+  }
+}
 
 const indexHtml = await readFile(join(dist, 'index.html'), 'utf8')
 const catalog = JSON.parse(
@@ -110,16 +125,16 @@ function sourcesHtml(item) {
 async function staticArticleHtml(item) {
   const markdown = await readFile(join(articlesDir, `${item.id}.md`), 'utf8')
   const category = categoryById.get(item.category)
-  const sections = splitSections(markdown)
-    .map(
-      (section) =>
-        `<section><h2>${escapeHtml(section.title)}</h2>${
-          section.title === '延伸阅读'
-            ? relatedHtml(item)
-            : renderMarkdown(section.body)
-        }</section>`,
+  const sections = (
+    await Promise.all(
+      splitSections(markdown).map(async (section) => {
+        const body =
+          section.title === '延伸阅读' ? relatedHtml(item) : renderMarkdown(section.body)
+        const figure = section.title === '通俗解释' ? await diagramFigure(item.id) : ''
+        return `<section><h2>${escapeHtml(section.title)}</h2>${body}${figure}</section>`
+      }),
     )
-    .join('\n')
+  ).join('\n')
   return `<div class="wrap"><article class="card article-card">
 <h1>${escapeHtml(item.title)}</h1>
 <p>${escapeHtml(item.english)}${item.abbreviation ? ` · ${escapeHtml(item.abbreviation)}` : ''}${category ? ` — ${escapeHtml(category.name)}` : ''}</p>

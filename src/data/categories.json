@@ -19,7 +19,8 @@
       "optimization",
       "least-squares",
       "eigenvalue-decomposition",
-      "graph-theory"
+      "graph-theory",
+      "information-theory"
     ]
   },
   {
@@ -39,7 +40,11 @@
       "dynamics",
       "reducer",
       "end-effector",
-      "singularity"
+      "singularity",
+      "grasp-planning",
+      "dexterous-hand",
+      "in-hand-manipulation",
+      "teleoperation"
     ]
   },
   {
@@ -59,7 +64,8 @@
       "can",
       "interrupt",
       "i2c",
-      "spi"
+      "spi",
+      "rtos"
     ]
   },
   {
@@ -79,7 +85,8 @@
       "motor-drive",
       "stepper-motor",
       "torque",
-      "hall-sensor"
+      "hall-sensor",
+      "direct-drive"
     ]
   },
   {
@@ -99,7 +106,9 @@
       "force-torque-sensor",
       "gnss",
       "ultrasonic-sensor",
-      "tactile-sensor"
+      "tactile-sensor",
+      "sensor-calibration",
+      "sensor-fusion"
     ]
   },
   {
@@ -119,7 +128,9 @@
       "pose-estimation",
       "feature-matching",
       "stereo-vision",
-      "optical-flow"
+      "optical-flow",
+      "reconstruction-3d",
+      "occupancy-grid"
     ]
   },
   {
@@ -139,7 +150,8 @@
       "obstacle-avoidance",
       "kalman-filter",
       "particle-filter",
-      "costmap"
+      "costmap",
+      "autonomous-exploration"
     ]
   },
   {
@@ -159,7 +171,10 @@
       "admittance-control",
       "visual-servo",
       "force-control",
-      "lqr"
+      "lqr",
+      "whole-body-control",
+      "biped-locomotion",
+      "force-assembly"
     ]
   },
   {
@@ -179,7 +194,9 @@
       "neural-network",
       "cnn",
       "loss-function",
-      "overfitting"
+      "overfitting",
+      "imitation-data-pipeline",
+      "model-distillation"
     ]
   },
   {
@@ -199,7 +216,10 @@
       "diffusion-policy",
       "prompt-engineering",
       "rag",
-      "finetuning"
+      "finetuning",
+      "world-model",
+      "data-scaling-law",
+      "video-pretraining"
     ]
   },
   {
@@ -219,7 +239,8 @@
       "rviz",
       "nav2",
       "ros2-control",
-      "dds"
+      "dds",
+      "edge-deployment"
     ]
   },
   {
@@ -239,7 +260,8 @@
       "digital-twin",
       "gazebo",
       "physics-engine",
-      "synthetic-data"
+      "synthetic-data",
+      "differentiable-simulation"
     ]
   }
 ]

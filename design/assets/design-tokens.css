@@ -353,8 +353,9 @@ mark.hit { background: #ffe7a8; color: #7a4700; font-weight: 700; border-radius:
 .hero-visual { display: flex; flex-direction: column; gap: 16px; justify-content: center; }
 .hero-pipeline { display: block; width: 100%; height: auto; }
 .hero-flow { stroke-dasharray: 6 6; }
+.hero-flow-loop { stroke-dasharray: 3 5; }
 @media (prefers-reduced-motion: no-preference) {
-  .hero-flow { animation: hero-dash 1.4s linear infinite; }
+  .hero-flow, .hero-flow-loop { animation: hero-dash 1.4s linear infinite; }
 }
 @keyframes hero-dash { to { stroke-dashoffset: -24; } }
 .hero-capsule { background: var(--grad-card-2); border: 1px solid rgba(69, 88, 232, .16); border-radius: 16px; padding: 18px 20px; }

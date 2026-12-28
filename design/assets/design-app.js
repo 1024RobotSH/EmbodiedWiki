@@ -160,8 +160,8 @@
         </div>
         <div class="hero-stats">
           <div class="stat"><b>12</b><span>知识领域</span></div>
-          <div class="stat"><b>99</b><span>核心知识点</span></div>
-          <div class="stat"><b>99</b><span>已发布文章</span></div>
+          <div class="stat"><b>121</b><span>核心知识点</span></div>
+          <div class="stat"><b>121</b><span>已发布文章</span></div>
         </div>
       </section>
 

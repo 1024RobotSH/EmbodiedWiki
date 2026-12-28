@@ -19,20 +19,20 @@ related:
 status: published
 updatedAt: '2026-12-28'
 sources:
-  - title: 'Costmap 2D'
-    url: 'https://docs.nav2.org/configuration/packages/configuring-costmaps.html'
-    publisher: 'Nav2'
+  - title: 'nav2_costmap_2d — Navigation2 代价地图包'
+    url: 'https://github.com/ros-navigation/navigation2/tree/main/nav2_costmap_2d'
+    publisher: 'Open Robotics / ros-navigation'
     year: 2024
 ---
 ## 一句话认识
 
-代价地图（Costmap）把环境离散成栅格，为每格标注通行代价，供规划器避开障碍与危险区域。
+代价地图（Costmap）把环境离散成栅格，**为每格标注通行代价**，供规划器避开障碍与危险区域。
 
 ## 通俗解释
 
 规划器需要一张"能算账"的地图：不是"这里是不是墙"的非黑即白，而是"走这里要付出多少代价"。代价地图就是这张账本——把地面切成小方格、逐格填数：空旷处自由，被占处致命，靠近障碍的格子按距离给出逐渐降低的代价。
 
-它通常分层叠加：静态层来自预先建好的地图，障碍层实时写入传感器检测到的新障碍，膨胀层再把障碍向外扩张一圈，让规划出的路径和墙保持安全距离。
+它通常**分层叠加**：静态层来自预先建好的地图，障碍层实时写入传感器检测到的新障碍，**膨胀层**再把障碍向外扩张一圈，让规划出的路径和墙保持安全距离。
 
 为什么不直接用占据栅格地图？因为它只回答"这里是不是墙"，规划器却需要"值不值得走"的量化比较，还得把机器人自身的宽度算进去。各层按优先级融合后，整张图交给规划器去搜索。
 

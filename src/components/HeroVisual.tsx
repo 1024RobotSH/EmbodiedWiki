@@ -128,6 +128,7 @@ export default function HeroVisual({ items, categories }: HeroVisualProps) {
         </g>
 
         <path
+          className="hero-flow-loop"
           d="M470 172 C 470 226, 330 236, 222 236 C 120 236, 77 220, 77 178"
           fill="none"
           stroke="#b8a6f0"
