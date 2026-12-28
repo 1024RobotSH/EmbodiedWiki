@@ -11,8 +11,10 @@ node_modules
 dist
 dist-ssr
 *.local
+*.tsbuildinfo
 /src/data/generated-catalog.json
-/design/figma-components/svg/04-05-screen-planned-index.miora
+/src/data/articles/
+/public/sitemap.xml
 
 # Editor directories and files
 .vscode/*

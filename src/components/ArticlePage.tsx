@@ -4,21 +4,8 @@ import remarkGfm from 'remark-gfm'
 import remarkMath from 'remark-math'
 import 'katex/dist/katex.min.css'
 import { Link } from 'react-router-dom'
+import { DIFFICULTY_LABELS, TYPE_LABELS } from '../lib/labels'
 import type { Category, KnowledgeItem } from '../types/catalog'
-
-const TYPE_LABELS: Record<string, string> = {
-  'basic-concept': '基础概念',
-  algorithm: '算法',
-  technology: '技术',
-  hardware: '硬件',
-  framework: '开发框架',
-  platform: '软件平台',
-}
-const DIFFICULTY_LABELS: Record<string, string> = {
-  beginner: '入门',
-  intermediate: '进阶',
-  advanced: '高级',
-}
 
 interface ArticlePageProps {
   item: KnowledgeItem
@@ -45,8 +32,8 @@ export default function ArticlePage({
     id: `section-${index}`,
   }))
   const categoryName = categories.find((entry) => entry.id === item.category)?.name
-  const wordCount = articleBody.replace(/[#>*_`$~]/g, '').length
-  const readingMinutes = Math.max(3, Math.min(5, Math.ceil(wordCount / 150)))
+  const charCount = articleBody.replace(/[#>*_`$~\s]/g, '').length
+  const readingMinutes = Math.max(1, Math.ceil(charCount / 500))
   const toc = [
     ...sections,
     ...(item.sources.length ? [{ title: '参考资料', id: 'sources' }] : []),

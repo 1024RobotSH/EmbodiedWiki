@@ -5,8 +5,8 @@
 **产品定位：** 具身智能通识百科  
 **产品版本：** V1.0  
 **文档版本：** PRD V1.0（实施状态更新）  
-**日期：** 2026-12-27  
-**产品阶段：** MVP 首批功能已实现，进入 Pages 首次部署与内容审核阶段
+**日期：** 2026-12-28  
+**产品阶段：** MVP 首批功能已实现，99 篇内容全量发布并完成构建期预渲染，进入 Pages 部署验收与人工终审阶段
 
 ---
 
@@ -45,7 +45,7 @@
 第一阶段主要实现：
 
 - 建立具身智能知识分类体系。
-- 收录首批 60 个核心知识点。
+- 收录首批 99 个核心知识点。
 - 为每个知识点提供通俗解释。
 - 尽可能通过生活实例帮助用户理解。
 - 说明知识点在机器人中的实际作用。
@@ -141,24 +141,24 @@
 
 ## 3.1 一级知识领域
 
-V1.0 设置 12 个一级领域，每个领域首批收录 5 个知识点，合计 60 个。
+V1.0 设置 12 个一级领域：数学基础收录 11 个知识点，其余 11 个领域各收录 8 个，合计 99 个。
 
-**单一事实来源：** 12 个领域的「编号 / 领域 ID / 内容目录名 / 中英文名称」与 60 个知识点的「ID / 中英文名称 / 简称 / 简要说明」，统一以《知识内容规范文档 V1.0》第 2.1 节和第 3 节为准。本节仅保留领域概览，不再单独维护知识点命名与 ID；前端分类配置、搜索索引和文章 Frontmatter 均直接引用规范，避免两份文档出现 `ROS2` / `ROS 2`、`地图构建 Mapping` / `同步定位与建图 SLAM` 等命名分歧。
+**单一事实来源：** 12 个领域的「编号 / 领域 ID / 内容目录名 / 中英文名称」与 99 个知识点的「ID / 中英文名称 / 简称 / 简要说明」，统一以《知识内容规范文档 V1.0》第 2.1 节和第 3 节为准。本节仅保留领域概览，不再单独维护知识点命名与 ID；前端分类配置、搜索索引和文章 Frontmatter 均直接引用规范，避免两份文档出现 `ROS2` / `ROS 2`、`地图构建 Mapping` / `同步定位与建图 SLAM` 等命名分歧。
 
-| 编号 | 领域 ID | 一级领域 | 英文名称 | 首批知识点数 |
+| 编号 | 领域 ID | 一级领域 | 英文名称 | 知识点数 |
 |---|---|---|---|---|
-| 01 | `mathematics` | 数学基础 | Mathematics | 5 |
-| 02 | `mechanics` | 机械与机器人 | Mechanics & Robotics | 5 |
-| 03 | `embedded` | 电子与嵌入式 | Electronics & Embedded Systems | 5 |
-| 04 | `motors` | 电机与驱动 | Motors & Drives | 5 |
-| 05 | `sensors` | 传感器 | Sensors | 5 |
-| 06 | `perception` | 机器视觉与感知 | Computer Vision & Perception | 5 |
-| 07 | `navigation` | 定位与导航 | Localization & Navigation | 5 |
-| 08 | `control` | 运动规划与控制 | Motion Planning & Control | 5 |
-| 09 | `ai` | 人工智能 | Artificial Intelligence | 5 |
-| 10 | `foundation-models` | 大模型与具身模型 | Foundation Models & Embodied Models | 5 |
-| 11 | `robot-development` | 机器人开发 | Robotics Development | 5 |
-| 12 | `simulation` | 仿真与训练 | Simulation & Training | 5 |
+| 01 | `mathematics` | 数学基础 | Mathematics | 11 |
+| 02 | `mechanics` | 机械与机器人 | Mechanics & Robotics | 8 |
+| 03 | `embedded` | 电子与嵌入式 | Electronics & Embedded Systems | 8 |
+| 04 | `motors` | 电机与驱动 | Motors & Drives | 8 |
+| 05 | `sensors` | 传感器 | Sensors | 8 |
+| 06 | `perception` | 机器视觉与感知 | Computer Vision & Perception | 8 |
+| 07 | `navigation` | 定位与导航 | Localization & Navigation | 8 |
+| 08 | `control` | 运动规划与控制 | Motion Planning & Control | 8 |
+| 09 | `ai` | 人工智能 | Artificial Intelligence | 8 |
+| 10 | `foundation-models` | 大模型与具身模型 | Foundation Models & Embodied Models | 8 |
+| 11 | `robot-development` | 机器人开发 | Robotics Development | 8 |
+| 12 | `simulation` | 仿真与训练 | Simulation & Training | 8 |
 
 ## 3.2 分类原则
 
@@ -428,13 +428,13 @@ V1.0 设置 12 个一级领域，每个领域首批收录 5 个知识点，合�
 |---|---|---|---|
 | 1 | 首页 | `/` | 搜索 Hero、12 领域卡（4 列）、编辑推荐、最近浏览 |
 | 2 | 知识分类总览 | `/categories` | 顶部导航「知识分类」目标页，12 个领域卡（4 列 × 3 行） |
-| 3 | 领域知识列表 | `/category/:categoryId` | 某领域下 5 个知识点目录卡（3 列）；`categoryId` 取值见规范 2.1 |
-| 4 | 全部知识 | `/all` | 60 个目录卡（4 列）+ 12 领域筛选；与按领域浏览的「知识分类」相区分 |
-| 5 | 知识详情 | `/knowledge/:id` | 12 篇已发布样板文章完整正文；`id` 取值见规范第 3 节 |
+| 3 | 领域知识列表 | `/category/:categoryId` | 某领域下 8 个知识点目录卡（3 列）；`categoryId` 取值见规范 2.1 |
+| 4 | 全部知识 | `/all` | 99 个目录卡（4 列）+ 12 领域筛选；与按领域浏览的「知识分类」相区分 |
+| 5 | 知识详情 | `/knowledge/:id` | 99 篇已发布文章完整正文（V1.0 最低要求 12 篇）；`id` 取值见规范第 3 节 |
 | 6 | 搜索结果 | `/search?q=<关键词>` | 已发布文章命中高亮 + 相关性排序 |
 | 7 | 我的收藏 | `/favorites` | LocalStorage 收藏卡 + 空状态 |
-| 8 | 待发布目录 | `/planned` | 48 个待发布条目的占位页快捷入口 |
-| 9 | 待发布占位页 | `/knowledge/:id`（待发布） | 48 个目录条目各自的「内容整理中」占位页，支持「占位页 NN / 48」上下篇切换 |
+| 8 | 待发布目录 | `/planned` | 待发布条目的占位页快捷入口（当前无待发布条目时入口自动隐藏） |
+| 9 | 待发布占位页 | `/knowledge/:id`（待发布） | 待发布目录条目各自的「内容整理中」占位页，支持「占位页 NN / 总数」上下篇切换 |
 | 10 | 404 页面 | `/404` 或任意未匹配路径 | 无效 `categoryId` / 无效 `id` / 未匹配路径，含返回首页入口 |
 
 ### 路由约定
@@ -447,24 +447,24 @@ V1.0 设置 12 个一级领域，每个领域首批收录 5 个知识点，合�
 
 ## 4.8 未发布知识点的展示与链接策略
 
-V1.0 要求建立 60 个知识点目录，但初期仅完成至少 12 篇完整文章。为避免大量空链接或死链，按以下规则统一处理：
+V1.0 要求建立 99 个知识点目录，初期至少完成 12 篇完整文章。为避免大量空链接或死链，按以下规则统一处理（2026-12-28 实施状态：99 篇正文已全部完成并发布，本节规则仅在第 3 节新增知识点时启用）：
 
 ### 状态判定
 
 | 状态 | 判定条件 | 前端呈现 |
 |---|---|---|
 | 已发布 | 存在对应 Markdown 文章且 `status: published` | 正常展示并可访问详情 |
-| 待发布 | 在规范第 3 节 60 个目录内，但文章缺失或 `status` 为 `draft` / `reviewing` / `reviewed` | 目录条目可见，标记「待发布」，可点击进入对应的「内容整理中」占位页，不展示正文详情 |
+| 待发布 | 在规范第 3 节 99 个目录内，但文章缺失或 `status` 为 `draft` / `reviewing` / `reviewed` | 目录条目可见，标记「待发布」，可点击进入对应的「内容整理中」占位页，不展示正文详情 |
 | 无效 ID | 不在规范第 3 节清单中 | 视为异常，不展示，详情页按 404 处理 |
 
 ### 各场景行为
 
-- **分类列表与全部知识**：60 个目录条目全部展示（保证目录完整可见），待发布条目带「待发布」灰标签（`#6B7690`）与「内容整理中 · 查看占位页 →」提示，卡片为 92% 不透明度且**可点击进入对应占位页**，不进入正文详情；已发布条目可正常进入详情。领域卡片上的知识点数量按目录总数显示，可另行标注已发布数。
-- **知识详情页与占位页**：直接访问待发布条目的 `/knowledge/:id` 时，显示统一占位页（名称、所属领域、「内容整理中」提示、「占位页 NN / 48」上下篇切换、返回所属分类及 `/planned` 入口），不得出现空白页或 404；访问无效 ID 进入 404 页面。
+- **分类列表与全部知识**：99 个目录条目全部展示（保证目录完整可见），待发布条目带「待发布」灰标签（`#6B7690`）与「内容整理中 · 查看占位页 →」提示，卡片为 92% 不透明度且**可点击进入对应占位页**，不进入正文详情；已发布条目可正常进入详情。领域卡片上的知识点数量按目录总数显示，可另行标注已发布数。
+- **知识详情页与占位页**：直接访问待发布条目的 `/knowledge/:id` 时，显示统一占位页（名称、所属领域、「内容整理中」提示、「占位页 NN / 总数」上下篇切换、返回所属分类及 `/planned` 入口），不得出现空白页或 404；访问无效 ID 进入 404 页面。
 - **搜索**：仅将已发布文章写入搜索索引，待发布条目不出现在下拉建议与结果页中。
 - **相关知识与延伸阅读**：指向已发布条目时生成可点击链接；指向待发布条目时渲染为灰色不可点击文本并附「待发布」标签；指向无效 ID 时在构建期校验报错、运行时忽略该项。
 - **首页推荐、最近浏览与我的收藏**：仅允许已发布 ID；LocalStorage 中出现的待发布或无效 ID 按 7.5 静默过滤。
-- **后续扩展**：48 篇文章陆续发布后，条目随 `status: published` 自动转为可访问状态，无需修改列表配置或路由。
+- **后续扩展**：后续新增文章陆续发布后，条目随 `status: published` 自动转为可访问状态，无需修改列表配置或路由。
 
 ---
 
@@ -644,7 +644,7 @@ V1.0 要求建立 60 个知识点目录，但初期仅完成至少 12 篇完整�
 
 - 功能图标（搜索、收藏、面包屑、箭头、菜单等）同样取自 Lucide 0.468.0，线条宽度与圆角风格保持一致。
 - 站点图标：`public/favicon.svg`，蓝紫渐变圆角方形底 + 品牌字符「具」/机器人几何标记，体积 ≤ 4KB；不依赖外部图标 CDN。
-- Figma 交付：`design/figma-components/` 共 40 个 SVG 组件（Foundations 3 / Atoms 12 / Molecules 15 / Organisms 5 / Screens 5），全部内联属性与渐变 `defs`，可编辑 `<text>`，无外链与 CSS class 依赖；由 `scripts/validate-design.mjs`（见 13.3）校验一致性。
+- Figma 交付：`design/figma-components/` 共 40 个 SVG 组件（Foundations 3 / Atoms 12 / Molecules 15 / Organisms 5 / Screens 5），全部内联属性与渐变 `defs`，可编辑 `<text>`，无外链与 CSS class 依赖；计划中的设计一致性校验脚本 `scripts/validate-design.mjs`（见 13.3）尚未实现，目前以人工评审保障一致性。
 
 ## 6.5 图片规范
 
@@ -743,7 +743,7 @@ V1.0 要求建立 60 个知识点目录，但初期仅完成至少 12 篇完整�
 - description：领域简介，取自规范第 3 节对应领域的「领域简介」。
 - icon：领域图标标识。
 - order：领域编号（01～12）。
-- knowledgeIds：该领域下 5 个知识点 ID，取自规范第 3 节。
+- knowledgeIds：该领域下 8 个知识点 ID，取自规范第 3 节。
 
 分类配置由上述规范数据编译生成，不单独手工维护一份 ID 清单。
 
@@ -965,7 +965,7 @@ embodied-wiki/
 
 ### 运行时性能约束
 
-- 不加载与当前页面无关的文章 Markdown 与大型资源；文章正文按路由懒加载，首批仅 12 篇已发布文章进入生产包。
+- 不加载与当前页面无关的文章 Markdown 与大型资源；文章正文按路由懒加载，当前 99 篇均已发布并各自生成独立代码块。
 - 搜索在浏览器本地完成，输入防抖 `200ms`，下拉建议（最多 8 条）单次计算与渲染 ≤ 50ms。
 - 路由切换渲染 ≤ 100ms；无超过 200ms 的长任务阻塞主线程。
 - 不使用外部字体 CDN、统计脚本或第三方运行时 SDK。
@@ -995,7 +995,7 @@ embodied-wiki/
 
 ## 9.5 SEO 要求
 
-静态站点不依赖服务端渲染，通过「构建期静态元信息 + 站点地图 + 语义化结构」满足搜索引擎收录要求；由 `scripts/generate-sitemap.mjs` 与 `scripts/validate-seo.mjs` 生成并校验（见 13.3）。
+静态站点不依赖服务端渲染，通过「构建期静态元信息 + 站点地图 + 语义化结构」满足搜索引擎收录要求；站点地图由 `scripts/build-content.mjs` 生成，静态文章入口由 `scripts/prerender.mjs` 预渲染，站点地址集中在 `scripts/site-config.mjs`（见 13.3）；独立的 SEO 自动校验脚本尚未实现。
 
 ### 文档头与结构化数据
 
@@ -1014,11 +1014,11 @@ embodied-wiki/
 - `meta name="robots"`：已发布文章与目录页为 `index, follow`；待发布占位页、`/favorites`、`/search?q=`、`/404` 一律 `noindex, nofollow`。
 - Open Graph 与 Twitter Card：`og:title`、`og:description`、`og:type`（首页 `website`、文章 `article`）、`og:url`、`og:locale=zh_CN`；卡片图使用本地 `public/images/og-cover.svg`（可选，若提供则 ≤ 100KB）。
 - JSON-LD 结构化数据：首页输出 `WebSite`；详情页输出 `Article`（`headline`、`description`、`dateModified` 取 `updatedAt`、`inLanguage: zh-CN`、`author` 为「具知编辑组」）+ `BreadcrumbList`；分类页输出 `CollectionPage`。字段值与 Frontmatter 一致，不得手工另写一份。
-- 静态可读性：构建期为首页、12 个领域列表与 12 篇已发布文章生成含完整 `<title>` / `description` / `canonical` / JSON-LD 的静态 HTML 入口（预渲染），其余客户端路由在切换后同步更新 `document.head`。
+- 静态可读性（2026-12-28 实施状态）：`scripts/prerender.mjs` 在构建期为全部已发布文章生成含 `<title>` / `description` / `canonical` / OG / JSON-LD 的静态 HTML 入口（`dist/knowledge/<id>/index.html`）；首页与领域列表暂不单独预渲染，未预渲染路由由 `404.html` 回退脚本还原，客户端路由切换后同步更新 `document.title`。
 
 ### 站点地图与抓取
 
-- `public/sitemap.xml`：由构建脚本生成，仅包含首页、`/categories`、`/all`、`/planned`、12 个 `/category/:categoryId` 与 12 篇已发布 `/knowledge/:id`；**不包含**待发布占位页、`/search`、`/favorites`、`/404`。每条含 `<lastmod>`（取文章 `updatedAt` 或构建日期）。
+- `public/sitemap.xml`：由 `scripts/build-content.mjs` 在构建时生成（不提交 Git，随构建产物发布），当前包含首页、`/categories`、`/all`、`/planned` 与全部已发布 `/knowledge/:id`，文章条目含 `<lastmod>`（取 `updatedAt`），静态路由不含 `<lastmod>`；**不包含**待发布占位页、`/search`、`/favorites`、`/404`。`/category/:categoryId` 目前未预渲染，为避免指向 404 回退页同样暂不收录，待领域页预渲染落地后再加入。
 - `public/robots.txt`：允许全部合规抓取，声明 `Sitemap: <canonical-origin>/sitemap.xml`。
 - `404.html`：GitHub Pages 自定义 404 页返回 HTTP 404 状态，同时执行 SPA 回退脚本还原目标路径（见 14.1），避免软 404 与重复收录。
 
@@ -1108,7 +1108,7 @@ embodied-wiki/
 
 交付：
 
-- 首批 12 篇样板知识。
+- 首批 12 篇样板知识（现已扩展为 99 篇全量文章）。
 - 每篇文章完成基本事实核验。
 - 相关知识关联。
 
@@ -1143,8 +1143,8 @@ embodied-wiki/
 
 第一版满足以下条件即可发布：
 
-1. 12 个一级知识领域完整，领域 ID、目录名与 60 个知识点 ID 与《知识内容规范文档 V1.0》一致。
-2. 60 个知识点的基础目录已建立，未发布条目按 4.8 展示且无死链。
+1. 12 个一级知识领域完整，领域 ID、目录名与 99 个知识点 ID 与《知识内容规范文档 V1.0》一致。
+2. 99 个知识点的基础目录已建立，未发布条目按 4.8 展示且无死链。
 3. 至少 12 篇样板知识文章完成，元数据符合《知识内容规范文档 V1.0》5.2，公式符合 6.3，并通过 13.2 AI 审核清单与人工技术核验。
 4. 首页、分类、全部知识、详情、搜索、收藏、待发布占位与 404 均可使用，页面路由严格符合 4.7 的 10 条唯一路由。
 5. 网站支持 1440 / 768 / 390 三档断点，视觉严格符合第 6 章唯一值。
@@ -1153,7 +1153,7 @@ embodied-wiki/
 8. 量化性能满足 9.1，SEO 满足 9.5，自动校验脚本全部通过（13.3）。
 9. 网站按 14.1 配置稳定部署到 GitHub Pages，14.2 中所有影响 V1.0 的待决项已确认。
 
-注意：首批 60 个知识点目录与首批 12 篇完整百科文章是两个不同的交付指标，不要求 V1.0 初期一次性完成全部 60 篇长文。
+注意：首批 99 个知识点目录与首批 12 篇完整百科文章是两个不同的交付指标，不要求 V1.0 初期一次性完成全部 99 篇长文。（2026-12-28 更新：99 篇长文已全部完成并发布，12 篇为验收下限而非上限。）
 
 ---
 
@@ -1237,13 +1237,15 @@ PID：
 
 每篇文章在进入 `reviewed` 前必须逐项核对并留存检查记录；本清单以《知识内容规范文档 V1.0》7.2 为基准，补充 PRD 的路由、视觉与 SEO 视角，可由 AI 初筛、人工复核确认。
 
+> **审核记录留档：** 全部 99 条知识点的逐篇审核记录（A～F 检查项、正文汉字数、参考资料核验、AI 自检结论、人工结论与审核人/日期）见 [内容审核记录 V1.0](./内容审核记录%20V1.0.md)。
+
 ### A. 基础信息与目录一致性
 
-- [ ] `id` 唯一、与文件名一致，且存在于规范第 3 节 60 个清单中。
+- [ ] `id` 唯一、与文件名一致，且存在于规范第 3 节 99 个清单中。
 - [ ] `title` / `english` / `summary` 与规范第 3 节逐字一致；有通用缩写时 `abbreviation` 已填写并纳入搜索索引。
 - [ ] `category` 属于规范 2.1 的 12 个领域 ID，且与 `content/<目录名>/` 一致。
 - [ ] `type` / `difficulty` / `status` 取值符合规范 5.2；`updatedAt` 为 `YYYY-MM-DD`。
-- [ ] `keywords` 合理且非空；`related` 全部在 60 个清单内、无自引用。
+- [ ] `keywords` 合理且非空；`related` 全部在 99 个清单内、无自引用。
 - [ ] `sources` 为 `{title,url,publisher?,year?}` 对象数组且真实可查；已发布文章至少 1 条，未发布条目可为空。
 
 ### B. 技术准确性
@@ -1256,7 +1258,7 @@ PID：
 ### C. 通俗易懂
 
 - [ ] 「一句话认识」可独立说明概念是什么，位于首屏提示块。
-- [ ] 通俗解释无术语堆砌，正文 400～800 汉字，无不必要的复杂推导。
+- [ ] 通俗解释无术语堆砌，正文 800～1400 汉字，无不必要的复杂推导。
 - [ ] 生活案例贴切且未歪曲真实技术原理，普通读者可理解主要用途。
 
 ### D. 机器人应用
@@ -1282,21 +1284,21 @@ PID：
 
 ## 13.3 自动校验脚本职责
 
-下表定义 V1.0 计划中的自动校验职责，并非所有脚本均已实现。当前已实现 `scripts/build-content.mjs`：读取 Markdown 与目录配置、校验内容并生成忽略的搜索目录索引；它不生成 `reports/validation.json`。
+下表定义 V1.0 计划中的自动校验职责，并非所有脚本均已实现。当前已实现 `scripts/build-content.mjs`：读取 Markdown 与目录配置、校验内容并生成忽略的搜索目录索引，同时把已发布文章正文同步到 `src/data/articles/`、生成 `public/sitemap.xml`；`scripts/prerender.mjs` 在构建末尾把已发布文章预渲染为静态 HTML；`scripts/create-404.mjs` 生成 404 回退页；站点地址集中在 `scripts/site-config.mjs`。`build-content.mjs` 不生成 `reports/validation.json`。
 
-**当前实现进度：** `scripts/build-content.mjs` 已落地 Markdown/YAML Frontmatter 校验与搜索目录生成，覆盖 60 条目、12 个领域各 5 条、12 篇已发布文章的必需章节及非空参考资料、关联 ID、推荐 ID、元数据枚举和参考资料 URL；校验失败会以非零退出码阻断开发/构建前置步骤。下表中的其他校验项仍属于 V1.0 后续建设职责，尚未全部实现。
+**当前实现进度：** `scripts/build-content.mjs` 已落地 Markdown/YAML Frontmatter 校验与搜索目录生成，覆盖全部条目、领域配置与 `knowledgeIds` 的一致性（条目总数与各领域条数均由 `categories.json` 的 `knowledgeIds` 动态推导，当前为数学基础 11 条、其余 11 个领域各 8 条、合计 99 条）、已发布文章的必需章节及非空参考资料（发布门槛为至少 12 篇）、关联 ID、推荐 ID、元数据枚举和参考资料 URL；校验失败会以非零退出码阻断开发/构建前置步骤。下表中的其他校验项仍属于 V1.0 后续建设职责，尚未全部实现。
 
-- **错误退出：** 当前内容校验遇到错误时返回非零并阻断 `npm run build`；独立 PR 校验工作流与报告输出尚未实现。
+- **错误退出：** 当前内容校验遇到错误时返回非零并阻断 `npm run build`；独立 PR 校验工作流 `.github/workflows/ci.yml` 已接入（对 PR 运行 `content:check` / `typecheck` / `lint` / `build`）；校验报告输出尚未实现。
 - **执行时机：** `npm run content:check` 可单独检查；`predev`、`pretypecheck`、`prebuild` 会在相应命令前执行内容校验；GitHub Actions 部署工作流通过 `npm run build` 触发校验。
 
 | 脚本 | 输入 | 核心校验职责 | 失败行为 |
 |---|---|---|---|
-| `scripts/validate-catalog.mjs` | 规范 2.1 / 3 节清单、category 配置 | 12 领域 × 5 = 60；领域 ID / 目录名 / 中英文名与规范逐字段比对；知识点 ID 与简称一致性；检测未登记或重复 ID；12 个领域图标映射全覆盖 | error |
-| `scripts/validate-content.mjs` | `content/**/*.md` | Frontmatter 13 字段必填、类型与枚举；`id` 与文件名一致且在 60 清单内；`category` 合法；`related` 存在且非自引用；`sources` 对象结构与 URL 合法性；`updatedAt` 格式；4 个必选章节；LaTeX 配对与 KaTeX 解析；Markdown 图片路径存在且 `alt` 非空；内部链接有效；字数与阅读时长计算 | error（字数偏离 400～800 汉字为 warn） |
+| `scripts/validate-catalog.mjs` | 规范 2.1 / 3 节清单、category 配置 | 12 领域合计 99（数学基础 11、其余各 8；总数与各领域条数以配置为准）；领域 ID / 目录名 / 中英文名与规范逐字段比对；知识点 ID 与简称一致性；检测未登记或重复 ID；12 个领域图标映射全覆盖（以上现由 `build-content.mjs` 覆盖） | error |
+| `scripts/validate-content.mjs` | `content/**/*.md` | Frontmatter 13 字段必填、类型与枚举；`id` 与文件名一致且在 99 清单内；`category` 合法；`related` 存在且非自引用；`sources` 对象结构与 URL 合法性；`updatedAt` 格式；4 个必选章节；LaTeX 配对与 KaTeX 解析；Markdown 图片路径存在且 `alt` 非空；内部链接有效；字数与阅读时长计算 | error（字数偏离 800～1400 汉字为 warn） |
 | `scripts/validate-design.mjs` | `design/assets/design-tokens.css`、`design/assets/design-icons.js`、`design/figma-components/svg/*.svg` | 15 个固定 HEX、6 组 135° 渐变与整体背景一致；无纯白卡片、无深色模式分支；字号表与 `nowrap` 规则覆盖；Lucide 0.468.0 12 项映射一致；SVG 内联属性、渐变 `defs` 完整、无 CSS class / filter / marker / foreignObject / 外链、文本边界不溢出 | error |
 | `scripts/validate-seo.mjs` | 构建产物 HTML、`sitemap.xml`、`robots.txt`、`404.html` | 每页唯一 `<title>` 与 `description` ≤ 150 字；`canonical` 与 14.1 base 一致；`robots` 规则（待发布/搜索/收藏/404 为 `noindex`）；JSON-LD 字段与 Frontmatter 一致；单页仅一个 `<h1>`；图片 `alt` 非空；sitemap 仅含已发布与静态路由；外链与站内链接可解析 | error |
 | `scripts/check-budget.mjs` | `dist/` 产物 | 9.1 全部体积预算（JS / CSS / 依赖分包 / 索引 / 单图 / 首屏图片 / favicon）；构建产物无 console 报错、无外链运行时 CDN | error（超预算即失败） |
-| `scripts/generate-sitemap.mjs` | 已发布文章清单、路由表、14.1 base | 生成 `public/sitemap.xml`、`public/robots.txt`，并配合 `404.html` SPA 回退脚本；保证 `lastmod` 与 `updatedAt` 一致 | 生成失败即 error |
+| `scripts/generate-sitemap.mjs` | 已发布文章清单、路由表、14.1 base | 生成 `public/sitemap.xml`、`public/robots.txt`，并配合 `404.html` SPA 回退脚本；保证 `lastmod` 与 `updatedAt` 一致（sitemap 生成现已并入 `build-content.mjs`，robots.txt 为提交的静态文件） | 生成失败即 error |
 
 脚本职责边界：自动校验只覆盖**确定性、可机器判定**的规则，不替代 13.1 中人工负责的技术事实、通俗性、图片真实性与授权判断。
 
@@ -1312,13 +1314,13 @@ PID：
 - React Router 使用 `import.meta.env.BASE_URL` 作为 basename；Vite 管理静态资源路径。
 - Actions 使用 Node.js 24，依赖通过 `package-lock.json` 锁定并以 `npm ci` 安装。
 - 当前可运行的校验命令为 `npm run content:check`、`npm run typecheck`、`npm run lint` 和 `npm run build`。`predev`、`pretypecheck`、`prebuild` 会先校验 Markdown 内容；构建输出为 `dist/`。
-- 尚未落地 `canonical`、`sitemap.xml`、`robots.txt`、Lighthouse 自动预算及许可证清单生成；它们仍是后续 SEO / 发布验收工作，不应视为已自动核验。
+- `canonical`、`sitemap.xml`、`robots.txt` 与文章级预渲染元信息已随构建落地（见 9.5）；Lighthouse 自动预算及许可证清单生成尚未实现，仍属后续 SEO / 发布验收工作。
 
 ### GitHub Actions 流水线
 
 - `.github/workflows/deploy.yml`：推送到 `main` 或手动 `workflow_dispatch` 时运行；全局权限为 `contents: read`，部署 job 额外授予 `pages: write` 和 `id-token: write`；并发组为 `pages`，新运行可取消旧运行。
-- 步骤顺序：`actions/checkout@v4` → `actions/setup-node@v4`（Node 24 + npm cache）→ `npm ci` → `npm run build`（其中 `prebuild` 执行内容校验）→ `actions/upload-pages-artifact@v3`（`path: dist`）→ `actions/deploy-pages@v4`。
-- 当前仓库只配置了 Pages 部署工作流，尚无独立的 Pull Request 校验工作流；构建内的内容校验不等同于人工内容审核。
+- 步骤顺序：`actions/checkout@v4` → `actions/setup-node@v4`（Node 24 + npm cache）→ `npm ci` → `npm run build`（`prebuild` 执行内容校验，构建末尾依次运行 `scripts/prerender.mjs` 预渲染文章页与 `scripts/create-404.mjs` 生成回退页）→ `actions/upload-pages-artifact@v3`（`path: dist`）→ `actions/deploy-pages@v4`。
+- 仓库已新增独立 PR 校验工作流 `.github/workflows/ci.yml`（推送 Pull Request 到 `main` 时运行 `npm ci`、`content:check`、`typecheck`、`lint`、`build`）；构建内的内容校验不等同于人工内容审核。
 - 首次部署前需在 GitHub 仓库 Settings → Pages 中将 Source 设为 GitHub Actions；推送 `main` 后以 Actions 运行结果和部署 URL 验收。
 
 ### 深层路由与缓存
@@ -1347,13 +1349,13 @@ PID：
 | Q01 | GitHub 仓库 owner、名称与站点类型（项目站 / 用户站） | 已确定：`1024RobotSH/EmbodiedWiki` 项目站，base 为 `/EmbodiedWiki/` | 项目负责人 | 14.1、资源路径 | 已确认 |
 | Q02 | 是否绑定自定义域名 | 当前不绑定；使用 `https://1024robotsh.github.io/EmbodiedWiki/` | 项目负责人 | 14.1、后续 SEO 配置 | 已确认 |
 | Q03 | 文章数据加载方式（全量打包 vs 按需懒加载） | 已实现：构建期生成目录与搜索索引，已发布文章正文按路由懒加载 | 前端负责人 | 9.1 体积预算、P2/P3 实现 | 已确认 |
-| Q04 | 是否预渲染静态 HTML 以满足 SEO | 预渲染首页、12 个领域列表、12 篇已发布文章 | 前端负责人 | 9.5、14.1 构建流程 | P2 实现前 |
+| Q04 | 是否预渲染静态 HTML 以满足 SEO | 已实施：`scripts/prerender.mjs` 构建期把全部 99 篇已发布文章预渲染为静态 HTML（含 title / description / canonical / OG / JSON-LD）；首页与领域列表暂不单独预渲染，深层路由由 404 回退脚本接管 | 前端负责人 | 9.5、14.1 构建流程 | 已确认（2026-12-28） |
 | Q05 | 首批文章示意图来源与授权 | 全部自制 SVG 示意图，禁止未授权外链与 AI 伪真实结构图 | 内容负责人 | 6.5、13.2 审核清单 | P4 内容接入前 |
 | Q06 | 浏览器兼容下限（Safari / iOS 版本） | 近两年主流 Chromium / Safari / iOS 版本，不兼容 IE | 前端负责人 | 9.2、CSS 与 JS 语法目标 | P0 初始化前 |
 | Q07 | 是否启用 PWA 与离线缓存 | 不启用，仅提供 `favicon.svg` | 产品负责人 | 9.1、14.1 | P5 部署前 |
 | Q08 | 图片托管方式 | 本地 `public/images/<category-id>/`，不使用外链图床 | 内容 / 前端负责人 | 6.5、9.5 | P4 内容接入前 |
 | Q09 | 是否接入访问统计 | 不接入，避免第三方 Cookie 与隐私披露 | 产品负责人 | 9.4、9.1、9.5 | P5 部署前 |
-| Q10 | 剩余 48 篇的发布节奏与审核责任人 | 由内容负责人按批次排期，逐篇经 13.2 清单 + 人工审核后发布 | 内容负责人 | 4.8、P4 之后扩展 | V1.0 上线后 |
+| Q10 | 后续新增知识点的发布节奏与审核责任人 | 由内容负责人按批次排期，逐篇经 13.2 清单 + 人工审核后发布 | 内容负责人 | 4.8、P4 之后扩展 | V1.0 上线后 |
 | Q11 | 是否开启 GitHub Discussions / Issue 反馈入口 | 默认关闭，仅保留仓库 Issue 作为内部反馈 | 项目负责人 | 产品范围 2.2 | P5 部署前 |
 | Q12 | 依赖版本与许可证复核 | `package-lock.json` 已锁定；第三方许可证清单仍待复核 | 前端负责人 | 8.1、14.1 | 发布前 |
 
@@ -1361,18 +1363,19 @@ PID：
 
 ---
 
-# 15. 当前实现状态（截至 2026-12-27）
+# 15. 当前实现状态（截至 2026-12-28）
 
 | 范围 | 当前实现 |
 |---|---|
 | Web 应用 | React + TypeScript + Vite 单页应用；首页、分类、全部知识、详情、搜索、收藏、计划中占位与 404 路由已实现。 |
 | 用户功能 | 搜索已发布知识点；收藏与最近浏览保存在浏览器本地；未发布条目显示占位状态。 |
-| 内容 | 60 个知识点使用 Markdown/YAML Frontmatter 维护，12 篇已发布、48 篇草稿；已发布文章已补充可追溯参考资料。发布状态不代表无需再做人工技术审核。 |
-| 内容构建 | `scripts/build-content.mjs` 校验条目数、领域分配、元数据、日期、关联/推荐 ID、参考资料 URL 与已发布文章必需章节，并为已发布条目强制至少一条参考资料；构建生成搜索目录，正文按需加载。URL 格式校验不等同于持续的在线可用性监控。 |
+| 内容 | 99 个知识点使用 Markdown/YAML Frontmatter 维护，现已全部发布并具备可追溯参考资料；人工技术审核仍需补做。 |
+| 内容构建 | `scripts/build-content.mjs` 校验条目数、领域分配、元数据、日期、关联/推荐 ID、参考资料 URL 与已发布文章必需章节，并为已发布条目强制至少一条参考资料；构建生成搜索目录与 `public/sitemap.xml`，正文按需加载。URL 格式校验不等同于持续的在线可用性监控。 |
 | UI 与文章渲染 | 复用设计 Token；详情支持 Markdown、GFM、数学公式/KaTeX、延伸阅读及参考资料；已验证窄屏文章不产生页面横向溢出。 |
 | 本地验证 | `npm run content:check`、`npm run typecheck`、`npm run lint`、`npm run build` 已通过；浏览器验证了搜索、文章公式、待发布占位和移动端布局。深层路由通过 GitHub Pages 的 404 回退脚本恢复。 |
-| 发布 | `.github/workflows/deploy.yml` 已配置为推送 `main` 后构建并部署 GitHub Pages；是否首次部署成功以 GitHub Actions 运行状态为准。当前没有独立 PR 校验工作流。 |
-| 待完成 | GitHub Pages 首次部署验收、剩余 48 篇内容撰写与审核、全站 SEO 元数据/站点地图/robots、Lighthouse 与性能预算自动化，以及完整的人工技术复核。 |
+| SEO | `scripts/prerender.mjs` 将 99 篇已发布文章预渲染为静态页（title / description / canonical / OG / JSON-LD）；构建生成 `sitemap.xml`；`public/robots.txt` 已提交；站点地址集中在 `scripts/site-config.mjs`。领域列表页尚未预渲染，Lighthouse 与 SEO 自动校验未实现。 |
+| 发布 | `.github/workflows/deploy.yml` 已配置为推送 `main` 后构建并部署 GitHub Pages；是否首次部署成功以 GitHub Actions 运行状态为准。已新增 `.github/workflows/ci.yml` 对 Pull Request 运行校验与构建。 |
+| 待完成 | 预渲染上线后的 GitHub Pages 部署回归验收、Lighthouse 与性能预算自动化、第三方许可证清单复核，以及 99 篇内容的人工技术复核。 |
 
 以上为实现记录，不替代本 PRD 的产品验收标准；未实现或未经人工验收的需求仍按待办处理。
 

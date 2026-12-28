@@ -7,8 +7,20 @@
     "en": "Mathematics",
     "icon": "Sigma",
     "grad": "g1",
-    "desc": "理解机器人运动分析、状态估计、控制算法和人工智能所需的数学基础。",
-    "knowledgeIds": ["vector", "matrix", "calculus", "probability", "optimization"]
+    "desc": "机器人要回答三件事——物体在哪、机器人相信什么、如何决策与运动；本领域收录支撑这三问的几何、概率与优化数学基础。",
+    "knowledgeIds": [
+      "vector",
+      "matrix",
+      "rotation-matrix",
+      "quaternion",
+      "homogeneous-transform",
+      "calculus",
+      "probability",
+      "optimization",
+      "least-squares",
+      "eigenvalue-decomposition",
+      "graph-theory"
+    ]
   },
   {
     "id": "mechanics",
@@ -19,7 +31,16 @@
     "icon": "Bot",
     "grad": "g2",
     "desc": "认识机器人的基本结构、运动形式和机械运动规律。",
-    "knowledgeIds": ["dof", "joint", "link", "kinematics", "dynamics"]
+    "knowledgeIds": [
+      "dof",
+      "joint",
+      "link",
+      "kinematics",
+      "dynamics",
+      "reducer",
+      "end-effector",
+      "singularity"
+    ]
   },
   {
     "id": "embedded",
@@ -30,7 +51,16 @@
     "icon": "Cpu",
     "grad": "g3",
     "desc": "了解机器人底层电子系统、控制芯片和通信接口。",
-    "knowledgeIds": ["mcu", "adc", "pwm", "gpio", "can"]
+    "knowledgeIds": [
+      "mcu",
+      "adc",
+      "pwm",
+      "gpio",
+      "can",
+      "interrupt",
+      "i2c",
+      "spi"
+    ]
   },
   {
     "id": "motors",
@@ -41,7 +71,16 @@
     "icon": "Fan",
     "grad": "g4",
     "desc": "理解机器人如何通过电机和驱动系统产生运动。",
-    "knowledgeIds": ["servo-motor", "bldc", "encoder", "foc", "motor-drive"]
+    "knowledgeIds": [
+      "servo-motor",
+      "bldc",
+      "encoder",
+      "foc",
+      "motor-drive",
+      "stepper-motor",
+      "torque",
+      "hall-sensor"
+    ]
   },
   {
     "id": "sensors",
@@ -52,7 +91,16 @@
     "icon": "Radio",
     "grad": "g5",
     "desc": "认识机器人获取环境信息和自身运动状态的方式。",
-    "knowledgeIds": ["rgb-camera", "depth-camera", "imu", "lidar", "force-torque-sensor"]
+    "knowledgeIds": [
+      "rgb-camera",
+      "depth-camera",
+      "imu",
+      "lidar",
+      "force-torque-sensor",
+      "gnss",
+      "ultrasonic-sensor",
+      "tactile-sensor"
+    ]
   },
   {
     "id": "perception",
@@ -63,7 +111,16 @@
     "icon": "Eye",
     "grad": "g1",
     "desc": "理解机器人如何从图像和感知数据中提取有用信息。",
-    "knowledgeIds": ["image-recognition", "object-detection", "image-segmentation", "point-cloud", "pose-estimation"]
+    "knowledgeIds": [
+      "image-recognition",
+      "object-detection",
+      "image-segmentation",
+      "point-cloud",
+      "pose-estimation",
+      "feature-matching",
+      "stereo-vision",
+      "optical-flow"
+    ]
   },
   {
     "id": "navigation",
@@ -74,7 +131,16 @@
     "icon": "MapPin",
     "grad": "g3",
     "desc": "理解机器人如何确定自身位置、建立地图并规划移动。",
-    "knowledgeIds": ["slam", "odometry", "mapping", "path-search", "obstacle-avoidance"]
+    "knowledgeIds": [
+      "slam",
+      "odometry",
+      "mapping",
+      "path-search",
+      "obstacle-avoidance",
+      "kalman-filter",
+      "particle-filter",
+      "costmap"
+    ]
   },
   {
     "id": "control",
@@ -85,7 +151,16 @@
     "icon": "SlidersHorizontal",
     "grad": "g2",
     "desc": "理解机器人如何从目标出发生成轨迹并执行控制。",
-    "knowledgeIds": ["pid", "mpc", "trajectory-planning", "impedance-control", "admittance-control"]
+    "knowledgeIds": [
+      "pid",
+      "mpc",
+      "trajectory-planning",
+      "impedance-control",
+      "admittance-control",
+      "visual-servo",
+      "force-control",
+      "lqr"
+    ]
   },
   {
     "id": "ai",
@@ -96,7 +171,16 @@
     "icon": "Brain",
     "grad": "g4",
     "desc": "了解机器学习、深度学习和智能决策的基本方法。",
-    "knowledgeIds": ["machine-learning", "deep-learning", "reinforcement-learning", "imitation-learning", "neural-network"]
+    "knowledgeIds": [
+      "machine-learning",
+      "deep-learning",
+      "reinforcement-learning",
+      "imitation-learning",
+      "neural-network",
+      "cnn",
+      "loss-function",
+      "overfitting"
+    ]
   },
   {
     "id": "foundation-models",
@@ -107,7 +191,16 @@
     "icon": "Sparkles",
     "grad": "g6",
     "desc": "理解大模型如何参与机器人的感知、理解和行动。",
-    "knowledgeIds": ["llm", "vlm", "vla", "transformer", "diffusion-policy"]
+    "knowledgeIds": [
+      "llm",
+      "vlm",
+      "vla",
+      "transformer",
+      "diffusion-policy",
+      "prompt-engineering",
+      "rag",
+      "finetuning"
+    ]
   },
   {
     "id": "robot-development",
@@ -118,7 +211,16 @@
     "icon": "CodeXml",
     "grad": "g5",
     "desc": "了解机器人软件系统的开发框架、描述格式和工具链。",
-    "knowledgeIds": ["ros2", "moveit2", "urdf", "tf", "rviz"]
+    "knowledgeIds": [
+      "ros2",
+      "moveit2",
+      "urdf",
+      "tf",
+      "rviz",
+      "nav2",
+      "ros2-control",
+      "dds"
+    ]
   },
   {
     "id": "simulation",
@@ -129,6 +231,15 @@
     "icon": "MonitorPlay",
     "grad": "g1",
     "desc": "理解机器人在虚拟环境中的建模、仿真、训练与现实迁移。",
-    "knowledgeIds": ["mujoco", "isaac-sim", "sim2real", "domain-randomization", "digital-twin"]
+    "knowledgeIds": [
+      "mujoco",
+      "isaac-sim",
+      "sim2real",
+      "domain-randomization",
+      "digital-twin",
+      "gazebo",
+      "physics-engine",
+      "synthetic-data"
+    ]
   }
 ]

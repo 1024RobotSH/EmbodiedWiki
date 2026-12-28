@@ -11,7 +11,7 @@ import {
   type KeyboardEvent,
   type ReactNode,
 } from 'react'
-import Fuse from 'fuse.js'
+import Fuse, { type IFuseOptions } from 'fuse.js'
 const ArticlePage = lazy(() => import('./components/ArticlePage'))
 import {
   ArrowRight,
@@ -45,9 +45,11 @@ import {
   useLocation,
   useNavigate,
   useOutletContext,
+  useParams,
   useSearchParams,
 } from 'react-router-dom'
 import { getCatalog, loadArticle } from './data/catalog'
+import { DIFFICULTY_LABELS, TYPE_LABELS } from './lib/labels'
 import {
   readFavorites,
   readRecent,
@@ -76,18 +78,24 @@ const CATEGORY_ICONS: Record<string, LucideIcon> = {
   'robot-development': CodeXml,
   simulation: MonitorPlay,
 }
-const TYPE_LABELS: Record<string, string> = {
-  'basic-concept': '基础概念',
-  algorithm: '算法',
-  technology: '技术',
-  hardware: '硬件',
-  framework: '开发框架',
-  platform: '软件平台',
+
+const SEARCH_FUSE_OPTIONS: IFuseOptions<KnowledgeItem> = {
+  ignoreLocation: true,
+  threshold: 0.38,
+  keys: [
+    { name: 'title', weight: 0.35 },
+    { name: 'english', weight: 0.25 },
+    { name: 'abbreviation', weight: 0.2 },
+    { name: 'keywords', weight: 0.15 },
+    { name: 'summary', weight: 0.05 },
+  ],
 }
-const DIFFICULTY_LABELS: Record<string, string> = {
-  beginner: '入门',
-  intermediate: '进阶',
-  advanced: '高级',
+
+function usePublishedSearchIndex() {
+  const { items } = useCatalog()
+  const published = useMemo(() => items.filter((item) => item.published), [items])
+  const fuse = useMemo(() => new Fuse(published, SEARCH_FUSE_OPTIONS), [published])
+  return { published, fuse }
 }
 
 function useCatalog(): Catalog {
@@ -130,7 +138,7 @@ export default function App() {
 }
 
 function SiteLayout() {
-  const { items } = useCatalog()
+  const { categories, items } = useCatalog()
   const publishedIds = usePublishedIds()
   const favorites = useFavorites(publishedIds)
   const location = useLocation()
@@ -205,7 +213,10 @@ function SiteLayout() {
           <strong>具知 Embodied Wiki</strong>
           <span>具身智能通识百科 · 让复杂的知识变得简单易懂</span>
           <span className="spacer" />
-          <span>12 个领域 · 60 个知识点 · 12 篇样板文章</span>
+          <span>
+            {categories.length} 个领域 · {items.length} 个知识点 ·{' '}
+            {items.filter((item) => item.published).length} 篇已发布
+          </span>
           <span>V1.0</span>
         </div>
       </footer>
@@ -214,31 +225,16 @@ function SiteLayout() {
 }
 
 function NavSearch() {
-  const { items, categories } = useCatalog()
+  const { categories } = useCatalog()
   const navigate = useNavigate()
   const [query, setQuery] = useState('')
   const [debouncedQuery, setDebouncedQuery] = useState('')
   const [activeIndex, setActiveIndex] = useState(-1)
   const [open, setOpen] = useState(false)
-  const published = useMemo(() => items.filter((item) => item.published), [items])
+  const { fuse } = usePublishedSearchIndex()
   const categoryNames = useMemo(
     () => new Map(categories.map((category) => [category.id, category.name])),
     [categories],
-  )
-  const fuse = useMemo(
-    () =>
-      new Fuse(published, {
-        ignoreLocation: true,
-        threshold: 0.36,
-        keys: [
-          { name: 'title', weight: 0.35 },
-          { name: 'english', weight: 0.25 },
-          { name: 'abbreviation', weight: 0.2 },
-          { name: 'keywords', weight: 0.15 },
-          { name: 'summary', weight: 0.05 },
-        ],
-      }),
-    [published],
   )
 
   useEffect(() => {
@@ -485,11 +481,11 @@ function CategoriesPage() {
     <div className="wrap">
       <PageHeader
         title="知识分类"
-        description="按 12 个一级领域组织具身智能知识体系；每个领域收录 5 个核心知识点。"
+        description={`按 ${categories.length} 个一级领域组织具身智能知识体系，共收录 ${items.length} 个核心知识点。`}
         tags={[
-          ['12 个领域', 'tag-brand'],
-          ['60 个知识点目录', 'tag-green'],
-          [`${items.filter((item) => item.published).length} 篇已发布样板`, 'tag-warm'],
+          [`${categories.length} 个领域`, 'tag-brand'],
+          [`${items.length} 个知识点目录`, 'tag-green'],
+          [`${items.filter((item) => item.published).length} 篇已发布`, 'tag-warm'],
         ]}
       />
       <div className="grid-4">
@@ -511,7 +507,7 @@ function CategoriesPage() {
 }
 
 function CategoryPage() {
-  const { categoryId = '' } = useParamsSafe()
+  const { categoryId = '' } = useParams<{ categoryId: string }>()
   const { categories, items } = useCatalog()
   const category = categories.find((entry) => entry.id === categoryId)
   if (!category) return <NotFoundPage />
@@ -551,6 +547,7 @@ function AllKnowledgePage() {
     (item) => filter === 'all' || item.category === filter,
   )
   const publishedCount = items.filter((item) => item.published).length
+  const pendingCount = items.length - publishedCount
 
   function selectFilter(id: string) {
     if (id === 'all') setSearchParams({})
@@ -562,15 +559,25 @@ function AllKnowledgePage() {
       <Breadcrumbs current="全部知识" />
       <PageHeader
         title="全部知识"
-        description="跨领域浏览全部 60 个知识点目录。已发布文章可直接阅读，待发布条目可进入内容占位页。"
-        tags={[
-          [`已发布 ${publishedCount}`, 'tag-green'],
-          [`待发布 ${items.length - publishedCount}`, 'tag-slate'],
-        ]}
+        description={
+          pendingCount > 0
+            ? `跨领域浏览全部 ${items.length} 个知识点目录。已发布文章可直接阅读，待发布条目可进入内容占位页。`
+            : `跨领域浏览全部 ${items.length} 个知识点目录，全部条目均已发布，可直接阅读完整正文。`
+        }
+        tags={
+          pendingCount > 0
+            ? [
+                [`已发布 ${publishedCount}`, 'tag-green'],
+                [`待发布 ${pendingCount}`, 'tag-slate'],
+              ]
+            : [[`已发布 ${publishedCount}`, 'tag-green']]
+        }
         action={
-          <Link className="btn btn-soft" to="/planned">
-            浏览全部待发布占位页 →
-          </Link>
+          pendingCount > 0 ? (
+            <Link className="btn btn-soft" to="/planned">
+              浏览全部待发布占位页 →
+            </Link>
+          ) : undefined
         }
       />
       <div className="filter-bar" aria-label="按知识领域筛选">
@@ -588,7 +595,7 @@ function AllKnowledgePage() {
             type="button"
             onClick={() => selectFilter(category.id)}
           >
-            {category.name} · 5
+            {category.name} · {items.filter((item) => item.category === category.id).length}
           </button>
         ))}
       </div>
@@ -607,7 +614,7 @@ function AllKnowledgePage() {
 }
 
 function KnowledgePage() {
-  const { id = '' } = useParamsSafe()
+  const { id = '' } = useParams<{ id: string }>()
   const { categories, items } = useCatalog()
   const item = items.find((entry) => entry.id === id)
   const publishedIds = usePublishedIds()
@@ -647,6 +654,22 @@ function KnowledgePage() {
       active = false
     }
   }, [item, recordRecent])
+
+  useEffect(() => {
+    if (!item) return
+    const previousTitle = document.title
+    document.title = `${item.title}（${item.english}） · 具知 Embodied Wiki`
+    const cleanups = [
+      setMeta('name', 'description', item.summary),
+      setMeta('property', 'og:title', item.title),
+      setMeta('property', 'og:description', item.summary),
+      setMeta('property', 'og:url', window.location.href),
+    ]
+    return () => {
+      document.title = previousTitle
+      for (const cleanup of cleanups) cleanup()
+    }
+  }, [item])
 
   if (!item || !category) return <NotFoundPage />
   if (!item.published) return <PlannedPage item={item} category={category} />
@@ -699,25 +722,10 @@ function KnowledgePage() {
 }
 
 function SearchPage() {
-  const { items, categories } = useCatalog()
+  const { categories } = useCatalog()
   const [searchParams, setSearchParams] = useSearchParams()
   const query = searchParams.get('q') || ''
-  const published = useMemo(() => items.filter((item) => item.published), [items])
-  const fuse = useMemo(
-    () =>
-      new Fuse(published, {
-        ignoreLocation: true,
-        threshold: 0.38,
-        keys: [
-          { name: 'title', weight: 0.35 },
-          { name: 'english', weight: 0.25 },
-          { name: 'abbreviation', weight: 0.2 },
-          { name: 'keywords', weight: 0.15 },
-          { name: 'summary', weight: 0.05 },
-        ],
-      }),
-    [published],
-  )
+  const { fuse } = usePublishedSearchIndex()
   const results = query ? fuse.search(query).map((result) => result.item) : []
 
   function submit(event: FormEvent<HTMLFormElement>) {
@@ -791,7 +799,7 @@ function SearchPage() {
           action={
             <>
               <Link className="btn btn-primary" to="/categories">
-                浏览 12 个领域
+                浏览 {categories.length} 个领域
               </Link>
               <Link className="btn btn-soft" to="/">
                 返回首页
@@ -865,7 +873,7 @@ function PlannedIndexPage() {
         description="这些知识点已收录于目录，文章正在编写与审核中；正式发布后会自动开放阅读。"
         tags={[
           [`${pendingItems.length} 个占位页`, 'tag-slate'],
-          ['12 个知识领域', 'tag-brand'],
+          [`${categories.length} 个知识领域`, 'tag-brand'],
         ]}
       />
       <div className="grid-3">
@@ -891,7 +899,10 @@ function PlannedIndexPage() {
                 ))}
               </div>
               <div className="domain-foot">
-                <span>待发布 <strong>{pending.length}</strong> / 目录 5</span>
+                <span>
+                  待发布 <strong>{pending.length}</strong> / 目录{' '}
+                  {items.filter((entry) => entry.category === category.id).length}
+                </span>
                 <Link to={`/category/${category.id}`}>查看领域 →</Link>
               </div>
             </section>
@@ -1172,12 +1183,37 @@ function Stat({ value, label }: { value: number; label: string }) {
   )
 }
 
+function setMeta(
+  attr: 'name' | 'property',
+  key: string,
+  content: string,
+): () => void {
+  let el = document.head.querySelector<HTMLMetaElement>(`meta[${attr}="${key}"]`)
+  let created = false
+  if (!el) {
+    el = document.createElement('meta')
+    el.setAttribute(attr, key)
+    document.head.appendChild(el)
+    created = true
+  }
+  const previous = el.getAttribute('content')
+  el.setAttribute('content', content)
+  return () => {
+    if (created) el.remove()
+    else if (previous !== null) el.setAttribute('content', previous)
+  }
+}
+
 function useFavorites(publishedIds: Set<string>): string[] {
   const [favorites, setFavorites] = useState(() => readFavorites(publishedIds))
   useEffect(() => {
     const update = () => setFavorites(readFavorites(publishedIds))
     window.addEventListener('favorites-change', update)
-    return () => window.removeEventListener('favorites-change', update)
+    window.addEventListener('storage', update)
+    return () => {
+      window.removeEventListener('favorites-change', update)
+      window.removeEventListener('storage', update)
+    }
   }, [publishedIds])
   return favorites
 }
@@ -1203,7 +1239,11 @@ function useRecent(): RecentKnowledge[] {
   useEffect(() => {
     const update = () => setRecent(readRecent(publishedIds))
     window.addEventListener('recent-change', update)
-    return () => window.removeEventListener('recent-change', update)
+    window.addEventListener('storage', update)
+    return () => {
+      window.removeEventListener('recent-change', update)
+      window.removeEventListener('storage', update)
+    }
   }, [publishedIds])
   return recent
 }
@@ -1222,15 +1262,6 @@ function useRecordRecent(publishedIds: Set<string>) {
     },
     [publishedIds],
   )
-}
-
-function useParamsSafe(): { id?: string; categoryId?: string } {
-  const location = useLocation()
-  const segments = location.pathname.split('/').filter(Boolean)
-  return {
-    categoryId: segments[0] === 'category' ? segments[1] : undefined,
-    id: segments[0] === 'knowledge' ? segments[1] : undefined,
-  }
 }
 
 function itemGrad(id: string): string {

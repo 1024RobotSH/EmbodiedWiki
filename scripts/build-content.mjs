@@ -1,11 +1,16 @@
-import { readdir, readFile, writeFile } from 'node:fs/promises'
+import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises'
 import { dirname, join, relative, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import matter from 'gray-matter'
+import { SITE_BASE, SITE_ORIGIN } from './site-config.mjs'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const contentRoot = resolve(root, 'content')
 const generatedFile = resolve(root, 'src/data/generated-catalog.json')
+const articlesDir = resolve(root, 'src/data/articles')
+const sitemapFile = resolve(root, 'public/sitemap.xml')
+// Keep in sync with the `base` in vite.config.ts; vite.config.ts reads the same values.
+const siteUrl = SITE_ORIGIN + SITE_BASE.slice(0, -1)
 const categories = JSON.parse(
   await readFile(resolve(root, 'src/data/categories.json'), 'utf8'),
 )
@@ -135,8 +140,13 @@ for (const file of await collectMarkdown(contentRoot)) {
         fail(file, `published article requires the "## ${heading}" section`)
       }
     }
+    const firstHeading = parsed.content.search(/^##\s/m)
+    const preamble = firstHeading === -1 ? parsed.content : parsed.content.slice(0, firstHeading)
+    if (preamble.trim()) {
+      fail(file, 'published article body must start with a "## " section (text before the first heading is not rendered)')
+    }
   }
-  articles.push({ ...metadata, published: metadata.status === 'published' })
+  articles.push({ ...metadata, body: parsed.content, published: metadata.status === 'published' })
 }
 
 const ids = new Set()
@@ -144,23 +154,31 @@ for (const article of articles) {
   if (ids.has(article.id)) fail(resolve(contentRoot, `${article.id}.md`), `duplicate ID "${article.id}"`)
   ids.add(article.id)
 }
-if (articles.length !== 60) errors.push(`content/: expected 60 Markdown entries, found ${articles.length}`)
+const expectedTotal = categories.reduce(
+  (sum, category) => sum + (Array.isArray(category.knowledgeIds) ? category.knowledgeIds.length : 0),
+  0,
+)
+if (articles.length !== expectedTotal) {
+  errors.push(`content/: expected ${expectedTotal} Markdown entries (sum of category knowledgeIds), found ${articles.length}`)
+}
 for (const category of categories) {
   const categoryArticles = articles.filter((article) => article.category === category.id)
   const count = categoryArticles.length
-  if (count !== 5) errors.push(`${category.id}: expected 5 entries, found ${count}`)
-  if (!Array.isArray(category.knowledgeIds) || category.knowledgeIds.length !== 5) {
-    errors.push(`${category.id}: category config must define its five knowledge IDs`)
-  } else {
-    for (const id of category.knowledgeIds) {
-      if (!categoryArticles.some((article) => article.id === id)) {
-        errors.push(`${category.id}: configured knowledge ID "${id}" is missing or belongs to another category`)
-      }
+  if (!Array.isArray(category.knowledgeIds) || category.knowledgeIds.length === 0) {
+    errors.push(`${category.id}: category config must define at least one knowledge ID`)
+    continue
+  }
+  if (count !== category.knowledgeIds.length) {
+    errors.push(`${category.id}: expected ${category.knowledgeIds.length} entries, found ${count}`)
+  }
+  for (const id of category.knowledgeIds) {
+    if (!categoryArticles.some((article) => article.id === id)) {
+      errors.push(`${category.id}: configured knowledge ID "${id}" is missing or belongs to another category`)
     }
   }
 }
 const published = articles.filter((article) => article.published)
-if (published.length !== 12) errors.push(`content/: expected 12 published articles, found ${published.length}`)
+if (published.length < 12) errors.push(`content/: expected at least 12 published articles, found ${published.length}`)
 for (const article of articles) {
   for (const relatedId of article.related || []) {
     if (relatedId === article.id) {
@@ -205,5 +223,26 @@ if (errors.length) {
     published: isPublished,
   }))
   await writeFile(generatedFile, `${JSON.stringify(metadata, null, 2)}\n`, 'utf8')
+
+  // Ship only published bodies to the client so draft content never enters the bundle.
+  await rm(articlesDir, { recursive: true, force: true })
+  await mkdir(articlesDir, { recursive: true })
+  for (const article of published) {
+    await writeFile(join(articlesDir, `${article.id}.md`), article.body.trimStart(), 'utf8')
+  }
+
+  const staticRoutes = ['', 'categories', 'all', 'planned']
+  const urls = [
+    ...staticRoutes.map((route) => `  <url><loc>${siteUrl}/${route}</loc></url>`),
+    ...published.map(
+      (article) =>
+        `  <url><loc>${siteUrl}/knowledge/${article.id}</loc><lastmod>${article.updatedAt}</lastmod></url>`,
+    ),
+  ]
+  await writeFile(
+    sitemapFile,
+    `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`,
+    'utf8',
+  )
   console.log(`Content validation passed: ${articles.length} entries, ${published.length} published.`)
 }
