@@ -29,15 +29,15 @@
   <g font-size="12.5" font-weight="700" fill="#161d2e">
     <rect x="118" y="23" width="140" height="30" rx="9" fill="url(#pid-node)" stroke="#d8a3cb" />
     <text x="130" y="36">P 比例<tspan font-weight="400" font-size="10.5" fill="#7c879d"> · 看当下</tspan></text>
-    <text x="130" y="48" font-size="10" font-weight="400" fill="#7c879d">差得越多，用力越猛</text>
+    <text x="130" y="48" font-size="10.5" font-weight="400" fill="#7c879d">差得越多，用力越猛</text>
 
     <rect x="118" y="59" width="140" height="30" rx="9" fill="url(#pid-node)" stroke="#d8a3cb" />
     <text x="130" y="72">I 积分<tspan font-weight="400" font-size="10.5" fill="#7c879d"> · 看历史</tspan></text>
-    <text x="130" y="84" font-size="10" font-weight="400" fill="#7c879d">长期偏差，累计补齐</text>
+    <text x="130" y="84" font-size="10.5" font-weight="400" fill="#7c879d">长期偏差，累计补齐</text>
 
     <rect x="118" y="95" width="140" height="30" rx="9" fill="url(#pid-node)" stroke="#d8a3cb" />
     <text x="130" y="108">D 微分<tspan font-weight="400" font-size="10.5" fill="#7c879d"> · 看趋势</tspan></text>
-    <text x="130" y="120" font-size="10" font-weight="400" fill="#7c879d">快冲过头，提前收手</text>
+    <text x="130" y="120" font-size="10.5" font-weight="400" fill="#7c879d">快冲过头，提前收手</text>
   </g>
 
   <!-- 三项求和 -->
@@ -50,7 +50,7 @@
   <line x1="311" y1="74" x2="330" y2="74" stroke="#a63a86" stroke-width="2" marker-end="url(#pid-arrow)" />
   <rect x="334" y="44" width="140" height="60" rx="12" fill="url(#pid-node)" stroke="#d8a3cb" />
   <text x="404" y="68" font-size="13.5" font-weight="700" fill="#161d2e" text-anchor="middle">机器人本体</text>
-  <text x="404" y="86" font-size="10" fill="#7c879d" text-anchor="middle">电机 / 关节 / 无人机</text>
+  <text x="404" y="86" font-size="10.5" fill="#7c879d" text-anchor="middle">电机 / 关节 / 无人机</text>
 
   <!-- 反馈回路：标签置于回读线上方，不遮挡曲线 -->
   <text x="478" y="58" font-size="10.5" font-weight="600" fill="#7c879d">实际值 y</text>
@@ -59,5 +59,5 @@
   <rect x="226" y="172" width="176" height="30" rx="9" fill="#fffdf9" stroke="#e6d3a3" />
   <text x="314" y="191" font-size="11" font-weight="600" fill="#8a5a13" text-anchor="middle">编码器 / IMU 实时回读</text>
 
-  <text x="16" y="238" font-size="10" fill="#7c879d">闭环三拍：测量 → 比较 → 修正；三项各管一维，加权求和成输出</text>
+  <text x="16" y="238" font-size="10.5" fill="#7c879d">闭环三拍：测量 → 比较 → 修正；三项各管一维，加权求和成输出</text>
 </svg>
