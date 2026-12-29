@@ -95,10 +95,6 @@ main {
   font-weight: 800;
 }
 
-.section-tight {
-  padding-top: 8px;
-}
-
 .head-action {
   margin-top: 14px;
 }
@@ -340,10 +336,6 @@ main {
   .nav-search {
     width: 180px;
   }
-
-  .spec-grid {
-    grid-template-columns: 1fr;
-  }
 }
 
 @media (max-width: 680px) {
@@ -457,9 +449,7 @@ main {
   }
 
   .grid-4,
-  .grid-3,
-  .grid-2,
-  .spec-grid {
+  .grid-3 {
     grid-template-columns: 1fr;
   }
 

@@ -23,7 +23,7 @@ npm run build
 
 - `src/`：React + TypeScript 页面、组件、路由和本地存储逻辑。
 - `content/`：按领域目录存放 Markdown 文章及 YAML Frontmatter；12 个领域共 121 个知识点，文章已全部发布。
-- `design/`：视觉设计指南、设计 Token 和交互原型。
+- `design/`：视觉设计指南、设计 Token 和交互原型（`assets/design-tokens.css` 同时被产品样式引用；`assets/design-studio.css` 只服务评审预览页，不进应用产物）。
 - `docs/`：产品需求与知识内容规范。
 - `public/`：静态资源（`favicon.svg`、`robots.txt`）；知识配图按 PRD 约定存放于 `public/images/<category-id>/`，当前尚无配图。
 

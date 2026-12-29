@@ -102,52 +102,6 @@ button { cursor: pointer; border: none; background: none; }
 mark.hit { background: #ffe7a8; color: #7a4700; font-weight: 700; border-radius: 4px; padding: 0 3px; }
 
 /* ============================================================
-   设计稿工作台（仅用于评审，不属于产品界面）
-   ============================================================ */
-.studio {
-  position: sticky; top: 0; z-index: 200;
-  background: #1b2236;
-  color: #e9edf8;
-  padding: 10px 20px;
-  display: flex; align-items: center; gap: 14px;
-  font-size: 12.5px;
-  border-bottom: 1px solid #303a56;
-}
-.studio-title { font-weight: 700; letter-spacing: .02em; white-space: nowrap; }
-.studio-title span { color: #96a6d6; font-weight: 400; margin-left: 6px; }
-.studio-tabs { display: flex; gap: 5px; overflow-x: auto; flex: 1; scrollbar-width: none; }
-.studio-tabs::-webkit-scrollbar { display: none; }
-.studio-tabs button {
-  color: #b9c4e2; padding: 5px 11px; border-radius: 7px; white-space: nowrap;
-  font-size: 12px; transition: all .18s;
-}
-.studio-tabs button:hover { background: #2b3552; color: #fff; }
-.studio-tabs button.on { background: var(--grad-btn); color: #fff; font-weight: 700; }
-.studio-vp { display: flex; gap: 4px; background: #2b3552; padding: 3px; border-radius: 8px; }
-.studio-vp button { color: #b9c4e2; padding: 4px 9px; border-radius: 6px; font-size: 11.5px; white-space: nowrap; }
-.studio-vp button.on { background: #eef1ff; color: #26325b; font-weight: 700; }
-.studio-route { color: #9fb0e0; font-family: var(--font-en); white-space: nowrap; font-size: 11.5px; }
-
-.stage {
-  padding: 24px 16px 72px;
-  display: flex; justify-content: center;
-  background:
-    radial-gradient(600px 300px at 12% 0%, rgba(69, 88, 232, .07), transparent 70%),
-    #e0e6f2;
-  min-height: calc(100vh - 46px);
-}
-.canvas {
-  width: 100%; max-width: 1440px; min-height: 900px;
-  border-radius: 18px; overflow: hidden;
-  box-shadow: var(--sh-lg);
-  background: linear-gradient(178deg, var(--bg-page-top) 0%, var(--bg-page) 52%, var(--bg-page-bottom) 100%);
-  transition: max-width .28s ease;
-  position: relative;
-}
-.canvas.tablet { max-width: 768px; }
-.canvas.mobile { max-width: 390px; }
-
-/* ============================================================
    产品界面 · 顶部导航
    ============================================================ */
 .nav {

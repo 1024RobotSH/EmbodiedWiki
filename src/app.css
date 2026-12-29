@@ -64,10 +64,6 @@
   align-items: center;
 }
 
-.article-sec .compare-item strong {
-  color: var(--brand-deep);
-}
-
 .sidebar .toc-list a {
   display: block;
 }
@@ -690,8 +686,7 @@
 
 /* 配色降噪：文章内嵌区块改为半透明白，只保留文章主卡自身的淡渐变 */
 .callout-intro,
-.advanced-fold,
-.compare-item {
+.advanced-fold {
   background: rgba(255, 255, 255, 0.7);
 }
 
