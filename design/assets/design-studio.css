@@ -45,3 +45,105 @@
 }
 .canvas.tablet { max-width: 768px; }
 .canvas.mobile { max-width: 390px; }
+
+
+.txt-strong { font-weight: 700; color: var(--ink-1); }
+
+
+.txt-brand { font-weight: 700; color: var(--brand-deep); }
+
+
+.formula-box {
+  background: var(--grad-panel); border: 1px solid var(--line);
+  border-radius: var(--r-md); padding: 18px 22px; margin: 14px 0;
+  font-family: var(--font-en); font-size: 17px; font-weight: 600;
+  color: var(--brand-deep); text-align: center; overflow-x: auto;
+}
+
+
+.var-list { display: grid; gap: 6px; margin: 12px 0; }
+
+
+.var-row { font-size: 13.5px; color: var(--ink-2); }
+
+
+.var-row code { color: var(--brand-deep); font-weight: 700; font-family: var(--font-en); background: var(--brand-soft); padding: 1px 6px; border-radius: 5px; margin-right: 6px; }
+
+
+.callout-tip {
+  margin-top: 14px; padding: 14px 18px; border-radius: var(--r-md);
+  background: var(--grad-card-6); border: 1px solid rgba(232, 178, 122, .5);
+  font-size: 13.5px; color: #6b4216;
+}
+
+
+.callout-tip b { color: var(--accent-warm); }
+
+
+.compare-box { display: grid; gap: 10px; }
+
+
+.compare-item { padding: 13px 16px; border-radius: var(--r-md); background: var(--grad-panel); border: 1px solid var(--line); }
+
+
+.compare-item b { color: var(--brand-deep); font-weight: 700; }
+
+
+.compare-item span { color: var(--ink-2); font-size: 13.5px; margin-left: 8px; }
+
+
+
+/* ============================================================
+   设计规范页（Token / 组件 / 跳转图）
+   ============================================================ */
+.spec-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+
+
+.spec-card { padding: 22px 24px; }
+
+
+.spec-card h3 { font-size: 16px; font-weight: 800; margin-bottom: 14px; color: var(--ink-1); }
+
+
+.swatch-row { display: flex; align-items: center; gap: 10px; margin-bottom: 9px; font-size: 12.5px; }
+
+
+.swatch { width: 42px; height: 28px; border-radius: 7px; border: 1px solid var(--line); flex-shrink: 0; }
+
+
+.swatch-row code { font-family: var(--font-en); color: var(--brand-deep); font-weight: 700; font-size: 11.5px; }
+
+
+.swatch-row span { color: var(--ink-2); }
+
+
+.spec-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+
+
+.spec-table th, .spec-table td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+
+
+.spec-table th { color: var(--ink-3); font-weight: 700; font-size: 11.5px; }
+
+
+.spec-table td b { color: var(--brand-deep); }
+
+
+.spec-note { font-size: 12.5px; color: var(--ink-2); margin-top: 10px; line-height: 1.7; }
+
+
+.spec-note strong { color: var(--brand-deep); }
+
+
+.sitemap-svg { width: 100%; height: auto; display: block; }
+
+
+.canvas.tablet .spec-grid { grid-template-columns: 1fr; }
+
+
+
+/* 原型工作台辅助：在窄屏评审时保留横向切换入口 */
+.studio-tabs button,
+.studio-vp button {
+  min-height: 28px;
+}
