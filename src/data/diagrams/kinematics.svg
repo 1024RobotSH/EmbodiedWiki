@@ -1,0 +1,92 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="正运动学示意：左边是六行 DH 参数表，每行 a、alpha、d、theta 四个数描定一个关节，六个连杆矩阵依次连乘后得到末端位姿；右边说明同一个目标位姿逆解最多八组，受关节限位过滤后通常只剩一两组" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="kin-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#b8651b" />
+    </marker>
+  </defs>
+
+  <text x="14" y="26" font-size="12.5" font-weight="700" fill="#161d2e">DH 四参数 → 六个矩阵 → 末端位姿</text>
+  <text x="14" y="44" font-size="10.5" fill="#7c879d">每行 4 个数定死一个关节，6 行就是整条臂</text>
+
+  <!-- DH 参数表 -->
+  <rect x="20" y="52" width="148" height="16" fill="#f7ece0" stroke="#e4c9a8" stroke-width="1.5" />
+  <text x="39" y="63" font-size="10.5" font-weight="700" fill="#8a4a10" text-anchor="middle">a</text>
+  <text x="76" y="63" font-size="10.5" font-weight="700" fill="#8a4a10" text-anchor="middle">α</text>
+  <text x="112" y="63" font-size="10.5" font-weight="700" fill="#8a4a10" text-anchor="middle">d</text>
+  <text x="149" y="63" font-size="10.5" font-weight="700" fill="#8a4a10" text-anchor="middle">θ</text>
+
+  <line x1="57.5" y1="52" x2="57.5" y2="188" stroke="#ecd9c2" stroke-width="1.5" />
+  <line x1="94" y1="52" x2="94" y2="188" stroke="#ecd9c2" stroke-width="1.5" />
+  <line x1="131.5" y1="52" x2="131.5" y2="188" stroke="#ecd9c2" stroke-width="1.5" />
+
+  <rect x="20" y="70" width="148" height="18" fill="#fdf7f0" stroke="#ecd9c2" stroke-width="1.5" />
+  <text x="39" y="83" font-size="10.5" fill="#161d2e" text-anchor="middle">0.15</text>
+  <text x="76" y="83" font-size="10.5" fill="#161d2e" text-anchor="middle">−90°</text>
+  <text x="112" y="83" font-size="10.5" fill="#161d2e" text-anchor="middle">0.40</text>
+  <text x="149" y="83" font-size="10.5" fill="#8a4a10" text-anchor="middle">θ1</text>
+
+  <rect x="20" y="90" width="148" height="18" fill="#fdf7f0" stroke="#ecd9c2" stroke-width="1.5" />
+  <text x="39" y="103" font-size="10.5" fill="#161d2e" text-anchor="middle">0.32</text>
+  <text x="76" y="103" font-size="10.5" fill="#161d2e" text-anchor="middle">0°</text>
+  <text x="112" y="103" font-size="10.5" fill="#161d2e" text-anchor="middle">0</text>
+  <text x="149" y="103" font-size="10.5" fill="#8a4a10" text-anchor="middle">θ2</text>
+
+  <rect x="20" y="110" width="148" height="18" fill="#fdf7f0" stroke="#ecd9c2" stroke-width="1.5" />
+  <text x="39" y="123" font-size="10.5" fill="#161d2e" text-anchor="middle">0.10</text>
+  <text x="76" y="123" font-size="10.5" fill="#161d2e" text-anchor="middle">−90°</text>
+  <text x="112" y="123" font-size="10.5" fill="#161d2e" text-anchor="middle">0.36</text>
+  <text x="149" y="123" font-size="10.5" fill="#8a4a10" text-anchor="middle">θ3</text>
+
+  <rect x="20" y="130" width="148" height="18" fill="#fdf7f0" stroke="#ecd9c2" stroke-width="1.5" />
+  <text x="39" y="143" font-size="10.5" fill="#161d2e" text-anchor="middle">0</text>
+  <text x="76" y="143" font-size="10.5" fill="#161d2e" text-anchor="middle">90°</text>
+  <text x="112" y="143" font-size="10.5" fill="#161d2e" text-anchor="middle">0.32</text>
+  <text x="149" y="143" font-size="10.5" fill="#8a4a10" text-anchor="middle">θ4</text>
+
+  <rect x="20" y="150" width="148" height="18" fill="#fdf7f0" stroke="#ecd9c2" stroke-width="1.5" />
+  <text x="39" y="163" font-size="10.5" fill="#161d2e" text-anchor="middle">0</text>
+  <text x="76" y="163" font-size="10.5" fill="#161d2e" text-anchor="middle">−90°</text>
+  <text x="112" y="163" font-size="10.5" fill="#161d2e" text-anchor="middle">0</text>
+  <text x="149" y="163" font-size="10.5" fill="#8a4a10" text-anchor="middle">θ5</text>
+
+  <rect x="20" y="170" width="148" height="18" fill="#fdf7f0" stroke="#ecd9c2" stroke-width="1.5" />
+  <text x="39" y="183" font-size="10.5" fill="#161d2e" text-anchor="middle">0</text>
+  <text x="76" y="183" font-size="10.5" fill="#161d2e" text-anchor="middle">0°</text>
+  <text x="112" y="183" font-size="10.5" fill="#161d2e" text-anchor="middle">0.08</text>
+  <text x="149" y="183" font-size="10.5" fill="#8a4a10" text-anchor="middle">θ6</text>
+
+  <!-- 连乘 -->
+  <line x1="168" y1="120" x2="186" y2="120" stroke="#b8651b" stroke-width="2" marker-end="url(#kin-arrow)" />
+  <rect x="190" y="84" width="72" height="72" rx="9" fill="#fdf7f0" stroke="#b8651b" stroke-width="2" />
+  <text x="226" y="104" font-size="11" fill="#161d2e" text-anchor="middle">T1 · T2</text>
+  <text x="226" y="122" font-size="11" fill="#161d2e" text-anchor="middle">T3 · T4</text>
+  <text x="226" y="140" font-size="11" fill="#161d2e" text-anchor="middle">T5 · T6</text>
+
+  <line x1="262" y1="120" x2="280" y2="120" stroke="#b8651b" stroke-width="2" marker-end="url(#kin-arrow)" />
+  <rect x="284" y="96" width="52" height="48" rx="9" fill="#f7ece0" stroke="#b8651b" stroke-width="2" />
+  <text x="310" y="116" font-size="11.5" font-weight="700" fill="#161d2e" text-anchor="middle">末端</text>
+  <text x="310" y="134" font-size="11.5" font-weight="700" fill="#161d2e" text-anchor="middle">位姿</text>
+
+  <text x="14" y="208" font-size="10.5" fill="#7c879d">位姿 = 位置 3 个 + 姿态 3 个，共 6 个数</text>
+  <text x="14" y="228" font-size="10.5" fill="#7c879d">表里 6 行 × 4 列 ＝ 24 个数定一条臂</text>
+
+  <!-- 右侧说明面板 -->
+  <rect x="348" y="12" width="198" height="226" rx="14" fill="#fdf7f0" stroke="#ecd9c2" />
+  <text x="362" y="36" font-size="12.5" font-weight="700" fill="#161d2e">反解：8 组里挑 1 组</text>
+
+  <circle cx="366" cy="60" r="5" fill="#b8651b" stroke="#b8651b" stroke-width="1.5" />
+  <circle cx="388" cy="60" r="5" fill="#b8651b" stroke="#b8651b" stroke-width="1.5" />
+  <circle cx="410" cy="60" r="5" fill="#fffdf9" stroke="#cbb49a" stroke-width="1.5" />
+  <circle cx="432" cy="60" r="5" fill="#fffdf9" stroke="#cbb49a" stroke-width="1.5" />
+  <circle cx="454" cy="60" r="5" fill="#fffdf9" stroke="#cbb49a" stroke-width="1.5" />
+  <circle cx="476" cy="60" r="5" fill="#fffdf9" stroke="#cbb49a" stroke-width="1.5" />
+  <circle cx="498" cy="60" r="5" fill="#fffdf9" stroke="#cbb49a" stroke-width="1.5" />
+  <circle cx="520" cy="60" r="5" fill="#fffdf9" stroke="#cbb49a" stroke-width="1.5" />
+
+  <text x="362" y="88" font-size="11" fill="#4c5770">8 组解：数学上都成立</text>
+  <text x="362" y="112" font-size="11" fill="#8a4a10">1~2 组：限位内真能用</text>
+  <text x="362" y="136" font-size="11" fill="#7c879d">限位、碰撞、自碰撞逐条筛</text>
+  <text x="362" y="160" font-size="11" fill="#7c879d">多解按「离现在最近」挑一个</text>
+  <text x="362" y="184" font-size="11" fill="#7c879d">挑错就原地大甩一圈</text>
+  <text x="362" y="208" font-size="11" fill="#8a4a10">同一目标，臂能摆出 8 种姿势</text>
+</svg>

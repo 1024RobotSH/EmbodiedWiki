@@ -1,0 +1,64 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="掌内操作的指步三拍：第一拍三根手指同时捏稳方块，第二拍中间手指抬起把方块往前推，第三拍另一根手指补上重新咬合；方块每次只挪两三毫米，用抓取那套稳定判据检验就会误判成纹丝不动" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="ih-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#7c879d" />
+    </marker>
+  </defs>
+
+  <text x="14" y="26" font-size="12.5" font-weight="700" fill="#161d2e">指步：三根手指轮流倒手</text>
+
+  <text x="53" y="50" font-size="10.5" font-weight="700" fill="#b8651b" text-anchor="middle">① 稳住</text>
+  <text x="169" y="50" font-size="10.5" font-weight="700" fill="#b8651b" text-anchor="middle">② 推动</text>
+  <text x="285" y="50" font-size="10.5" font-weight="700" fill="#b8651b" text-anchor="middle">③ 换指</text>
+
+  <!-- 第一拍：三指捏紧 -->
+  <rect x="10" y="58" width="86" height="96" rx="10" fill="#fdf7f0" stroke="#ecd9c2" stroke-width="1.6" />
+  <rect x="18" y="64" width="70" height="12" rx="3" fill="#f6e3cf" stroke="#b8651b" stroke-width="2" />
+  <rect x="24" y="78" width="9" height="26" rx="2" fill="#f6e3cf" stroke="#b8651b" stroke-width="2" />
+  <rect x="46" y="78" width="9" height="26" rx="2" fill="#f6e3cf" stroke="#b8651b" stroke-width="2" />
+  <rect x="68" y="78" width="9" height="26" rx="2" fill="#f6e3cf" stroke="#b8651b" stroke-width="2" />
+  <rect x="32" y="108" width="42" height="36" rx="3" fill="#f6e3cf" stroke="#b8651b" stroke-width="2.2" />
+
+  <!-- 第二拍：中间手指抬起，方块前推 -->
+  <rect x="126" y="58" width="86" height="96" rx="10" fill="#fdf7f0" stroke="#ecd9c2" stroke-width="1.6" />
+  <rect x="134" y="64" width="70" height="12" rx="3" fill="#f6e3cf" stroke="#b8651b" stroke-width="2" />
+  <rect x="140" y="78" width="9" height="26" rx="2" fill="#f6e3cf" stroke="#b8651b" stroke-width="2" />
+  <rect x="162" y="78" width="9" height="16" rx="2" fill="#fdf7f0" stroke="#b8651b" stroke-width="2" />
+  <rect x="184" y="78" width="9" height="26" rx="2" fill="#f6e3cf" stroke="#b8651b" stroke-width="2" />
+  <rect x="148" y="110" width="42" height="36" rx="3" fill="#f6e3cf" stroke="#b8651b" stroke-width="2.2" />
+
+  <!-- 第三拍：换一根手指补上 -->
+  <rect x="242" y="58" width="86" height="96" rx="10" fill="#fdf7f0" stroke="#ecd9c2" stroke-width="1.6" />
+  <rect x="250" y="64" width="70" height="12" rx="3" fill="#f6e3cf" stroke="#b8651b" stroke-width="2" />
+  <rect x="256" y="78" width="9" height="14" rx="2" fill="#fdf7f0" stroke="#b8651b" stroke-width="2" />
+  <rect x="278" y="78" width="9" height="26" rx="2" fill="#f6e3cf" stroke="#b8651b" stroke-width="2" />
+  <rect x="300" y="78" width="9" height="26" rx="2" fill="#f6e3cf" stroke="#b8651b" stroke-width="2" />
+  <rect x="264" y="112" width="42" height="36" rx="3" fill="#f6e3cf" stroke="#b8651b" stroke-width="2.2" />
+
+  <line x1="100" y1="106" x2="122" y2="106" stroke="#7c879d" stroke-width="2" marker-end="url(#ih-arrow)" />
+  <line x1="216" y1="106" x2="238" y2="106" stroke="#7c879d" stroke-width="2" marker-end="url(#ih-arrow)" />
+
+  <text x="53" y="172" font-size="10.5" fill="#7c879d" text-anchor="middle">三指同时捏紧</text>
+  <text x="169" y="172" font-size="10.5" fill="#7c879d" text-anchor="middle">中间指松，往前推</text>
+  <text x="285" y="172" font-size="10.5" fill="#7c879d" text-anchor="middle">另一指补上咬合</text>
+
+  <text x="14" y="196" font-size="10.5" font-weight="600" fill="#8a4a10">一次指步只挪两三毫米，多一点就滑</text>
+  <text x="14" y="216" font-size="10.5" fill="#8a4a10">抓取那套稳定判据搬过来，方块纹丝不动</text>
+  <text x="14" y="236" font-size="10.5" fill="#7c879d">一掉手，任务就得从头再来</text>
+
+  <!-- 右侧说明面板 -->
+  <rect x="342" y="24" width="204" height="214" rx="14" fill="#fdf7f0" stroke="#ecd9c2" stroke-width="1.6" />
+  <text x="356" y="48" font-size="12.5" font-weight="700" fill="#b8651b">为什么只挪两三毫米</text>
+  <line x1="356" y1="60" x2="532" y2="60" stroke="#ecd9c2" stroke-width="1.6" />
+
+  <text x="356" y="88" font-size="20" font-weight="800" fill="#8a4a10">2~3</text>
+  <text x="400" y="86" font-size="11" fill="#4c5770">毫米 / 一步</text>
+
+  <text x="356" y="120" font-size="20" font-weight="800" fill="#8a4a10">3</text>
+  <text x="378" y="118" font-size="11" fill="#4c5770">根手指轮流</text>
+
+  <text x="356" y="152" font-size="10.5" fill="#4c5770">三根手指轮着松</text>
+  <text x="356" y="176" font-size="10.5" fill="#4c5770">松的那根先离开方块</text>
+  <text x="356" y="200" font-size="10.5" fill="#4c5770">方块落在剩下两指之间</text>
+  <text x="356" y="224" font-size="10.5" font-weight="600" fill="#8a4a10">挪多了手指够不着，方块就掉</text>
+</svg>

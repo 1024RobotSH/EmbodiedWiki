@@ -1,0 +1,54 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="灵巧手正视图：四指加拇指共 24 个关节，却只有 20 个驱动自由度，多出来的关节靠腱绳联动；右侧把单根手指放大，画出三节指骨与两个关节，说明腱绳预紧掉了会出现空载正常、一捏硬物指尖下塌" xmlns="http://www.w3.org/2000/svg">
+  <text x="14" y="26" font-size="12.5" font-weight="700" fill="#161d2e">24 个关节，只有 20 个主动自由度</text>
+
+  <!-- 手掌正视 -->
+  <rect x="34" y="116" width="18" height="44" rx="8" fill="#f6e3cf" stroke="#b8651b" stroke-width="2" />
+  <rect x="58" y="62" width="13" height="50" rx="4" fill="#f6e3cf" stroke="#b8651b" stroke-width="2" />
+  <rect x="75" y="54" width="13" height="58" rx="4" fill="#f6e3cf" stroke="#b8651b" stroke-width="2" />
+  <rect x="92" y="58" width="13" height="54" rx="4" fill="#f6e3cf" stroke="#b8651b" stroke-width="2" />
+  <rect x="109" y="70" width="13" height="42" rx="4" fill="#f6e3cf" stroke="#b8651b" stroke-width="2" />
+  <rect x="56" y="112" width="66" height="56" rx="8" fill="#fdf7f0" stroke="#b8651b" stroke-width="2.4" />
+  <line x1="58" y1="80" x2="71" y2="80" stroke="#b8651b" stroke-width="1.6" />
+  <line x1="58" y1="98" x2="71" y2="98" stroke="#b8651b" stroke-width="1.6" />
+  <line x1="75" y1="74" x2="88" y2="74" stroke="#b8651b" stroke-width="1.6" />
+  <line x1="75" y1="94" x2="88" y2="94" stroke="#b8651b" stroke-width="1.6" />
+  <line x1="92" y1="78" x2="105" y2="78" stroke="#b8651b" stroke-width="1.6" />
+  <line x1="92" y1="96" x2="105" y2="96" stroke="#b8651b" stroke-width="1.6" />
+  <line x1="109" y1="90" x2="122" y2="90" stroke="#b8651b" stroke-width="1.6" />
+  <text x="89" y="146" font-size="10.5" fill="#7c879d" text-anchor="middle">手掌</text>
+  <text x="78" y="192" font-size="10.5" fill="#7c879d" text-anchor="middle">正视：四指 + 拇指</text>
+
+  <!-- 单指放大：三节两关节 -->
+  <text x="250" y="52" font-size="10.5" font-weight="600" fill="#8a4a10">腱绳走中间</text>
+  <rect x="196" y="52" width="46" height="40" rx="6" fill="#f6e3cf" stroke="#b8651b" stroke-width="2.2" />
+  <circle cx="219" cy="96" r="5" fill="#b8651b" />
+  <rect x="196" y="100" width="46" height="38" rx="6" fill="#f6e3cf" stroke="#b8651b" stroke-width="2.2" />
+  <circle cx="219" cy="142" r="4.5" fill="#b8651b" />
+  <rect x="196" y="146" width="46" height="34" rx="6" fill="#f6e3cf" stroke="#b8651b" stroke-width="2.2" />
+  <line x1="232" y1="58" x2="232" y2="176" stroke="#8a4a10" stroke-width="1.6" stroke-dasharray="5 4" />
+  <text x="250" y="74" font-size="10.5" fill="#7c879d">近节</text>
+  <text x="250" y="120" font-size="10.5" fill="#7c879d">中节</text>
+  <text x="250" y="166" font-size="10.5" fill="#7c879d">远节</text>
+  <text x="219" y="196" font-size="10.5" fill="#7c879d" text-anchor="middle">单指三关节</text>
+
+  <text x="14" y="214" font-size="10.5" fill="#7c879d">24 关节只配 20 个电机，手指得共用几路</text>
+  <text x="14" y="234" font-size="10.5" font-weight="600" fill="#8a4a10">腱绳一松，指尖先垮，力控跟着失准</text>
+
+  <!-- 右侧说明面板 -->
+  <rect x="342" y="24" width="204" height="214" rx="14" fill="#fdf7f0" stroke="#ecd9c2" stroke-width="1.6" />
+  <text x="356" y="48" font-size="12.5" font-weight="700" fill="#b8651b">腱绳驱动的软肋</text>
+  <line x1="356" y1="60" x2="532" y2="60" stroke="#ecd9c2" stroke-width="1.6" />
+
+  <text x="356" y="88" font-size="20" font-weight="800" fill="#8a4a10">24</text>
+  <text x="388" y="86" font-size="11" fill="#4c5770">关节</text>
+
+  <text x="356" y="120" font-size="20" font-weight="800" fill="#8a4a10">20</text>
+  <text x="388" y="118" font-size="11" fill="#4c5770">驱动电机</text>
+
+  <rect x="352" y="140" width="184" height="78" rx="10" fill="#fffdf9" stroke="#ecd9c2" stroke-width="1.6" />
+  <text x="366" y="162" font-size="11" font-weight="700" fill="#8a4a10">腱绳预紧掉了</text>
+  <text x="366" y="182" font-size="10.5" fill="#4c5770">空载时一切正常</text>
+  <text x="366" y="202" font-size="10.5" fill="#4c5770">一捏硬物，指尖就下塌</text>
+
+  <text x="356" y="232" font-size="10.5" fill="#7c879d">预紧松一点，位置就差一大截</text>
+</svg>

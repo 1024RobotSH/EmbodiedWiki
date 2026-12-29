@@ -1,0 +1,53 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="转动关节剖面示意：外壳里装两套轴承支撑转轴，轴端伸出输出臂，上方两个限位挡块把转角卡在正负一百七十度；右侧换算回差一弧分在一米臂长上等于零点二九毫米" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="joint-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#b8651b" />
+    </marker>
+  </defs>
+
+  <text x="14" y="26" font-size="12.5" font-weight="700" fill="#161d2e">转动关节剖面：轴、轴承、挡块</text>
+  <text x="14" y="44" font-size="10.5" fill="#7c879d">减速机把高转速换成大力矩，挡块负责兜底</text>
+
+  <!-- 限位挡块 -->
+  <text x="24" y="80" font-size="10.5" font-weight="600" fill="#8a4a10">限位挡块</text>
+  <rect x="28" y="86" width="12" height="10" fill="#b8651b" stroke="#8a4a10" stroke-width="1.5" />
+  <rect x="110" y="86" width="12" height="10" fill="#b8651b" stroke="#8a4a10" stroke-width="1.5" />
+
+  <!-- 外壳 -->
+  <rect x="24" y="96" width="100" height="58" fill="#fdf7f0" stroke="#b8651b" stroke-width="2.4" />
+  <!-- 两套轴承 -->
+  <rect x="34" y="104" width="14" height="42" fill="#f0dcc4" stroke="#b8651b" stroke-width="1.5" />
+  <rect x="96" y="104" width="14" height="42" fill="#f0dcc4" stroke="#b8651b" stroke-width="1.5" />
+  <!-- 转轴 -->
+  <rect x="34" y="120" width="80" height="10" fill="#e8d3b8" stroke="#b8651b" stroke-width="2" />
+  <!-- 输出臂 -->
+  <rect x="114" y="112" width="84" height="26" fill="#f7ece0" stroke="#b8651b" stroke-width="2" />
+
+  <!-- 转动方向 -->
+  <path d="M52 166 A 34 34 0 0 1 96 160" fill="none" stroke="#b8651b" stroke-width="1.6" marker-end="url(#joint-arrow)" />
+  <text x="110" y="170" font-size="10.5" fill="#8a4a10">±170°</text>
+
+  <text x="24" y="190" font-size="10.5" fill="#7c879d">外壳 / 定子</text>
+  <text x="90" y="190" font-size="10.5" fill="#7c879d">轴承 ×2</text>
+  <text x="140" y="190" font-size="10.5" fill="#7c879d">输出臂</text>
+
+  <text x="14" y="212" font-size="10.5" fill="#7c879d">限位 ±170°：挡块一碰就断电</text>
+  <text x="14" y="232" font-size="10.5" fill="#7c879d">回差 1 弧分 × 1 米臂长 ≈ 0.29 毫米</text>
+
+  <!-- 右侧说明面板 -->
+  <rect x="348" y="12" width="198" height="226" rx="14" fill="#fdf7f0" stroke="#ecd9c2" />
+  <text x="362" y="36" font-size="12.5" font-weight="700" fill="#161d2e">回差被臂长放大</text>
+
+  <text x="362" y="70" font-size="20" font-weight="800" fill="#8a4a10">±170°</text>
+  <text x="426" y="68" font-size="11" fill="#4c5770">机械限位</text>
+
+  <text x="362" y="104" font-size="20" font-weight="800" fill="#8a4a10">1 弧分</text>
+  <text x="426" y="102" font-size="11" fill="#4c5770">减速机回差</text>
+
+  <text x="362" y="138" font-size="20" font-weight="800" fill="#8a4a10">0.29 mm</text>
+  <text x="444" y="136" font-size="11" fill="#4c5770">1 米外放大后</text>
+
+  <text x="362" y="170" font-size="11" fill="#7c879d">臂越长，同样的回差越要命</text>
+  <text x="362" y="194" font-size="11" fill="#8a4a10">双编码器能测到，但补不掉</text>
+  <text x="362" y="218" font-size="11" fill="#7c879d">回差是死区，不是延迟</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="PWM 示意图：三组等宽方波分别表示 25%、50%、75% 占空比，下方标出对应的等效电压，右侧说明舵机脉宽与供电电压的换算" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pwm-panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f9f8ff" />
+      <stop offset="1" stop-color="#f0edfd" />
+    </linearGradient>
+  </defs>
+
+  <!-- 25% -->
+  <rect x="26" y="56" width="86" height="76" rx="8" fill="#fbfaff" stroke="#ddd6f8" />
+  <path d="M32 116 V84 H42 V116 H72 V84 H82 V116 H106" fill="none" stroke="#5b4fc4" stroke-width="2.2" />
+  <text x="69" y="152" font-size="12" font-weight="700" fill="#161d2e" text-anchor="middle">25%</text>
+  <text x="69" y="172" font-size="11" fill="#4c5770" text-anchor="middle">6 V</text>
+
+  <!-- 50% -->
+  <rect x="128" y="56" width="86" height="76" rx="8" fill="#fbfaff" stroke="#ddd6f8" />
+  <path d="M134 116 V84 H154 V116 H174 V84 H194 V116 H208" fill="none" stroke="#5b4fc4" stroke-width="2.2" />
+  <text x="171" y="152" font-size="12" font-weight="700" fill="#161d2e" text-anchor="middle">50%</text>
+  <text x="171" y="172" font-size="11" fill="#4c5770" text-anchor="middle">12 V</text>
+
+  <!-- 75% -->
+  <rect x="230" y="56" width="86" height="76" rx="8" fill="#fbfaff" stroke="#ddd6f8" />
+  <path d="M236 116 V84 H266 V116 H276 V84 H306 V116 H310" fill="none" stroke="#5b4fc4" stroke-width="2.2" />
+  <text x="273" y="152" font-size="12" font-weight="700" fill="#161d2e" text-anchor="middle">75%</text>
+  <text x="273" y="172" font-size="11" fill="#4c5770" text-anchor="middle">18 V</text>
+
+  <text x="26" y="204" font-size="11" fill="#7c879d">24 V 供电下，占空比就是「通电时间占比」</text>
+  <text x="26" y="226" font-size="11" fill="#7c879d">频率固定，改的是每周期里高电平的宽度</text>
+
+  <!-- 右侧说明 -->
+  <rect x="332" y="34" width="214" height="184" rx="14" fill="url(#pwm-panel)" stroke="#ddd6f8" />
+  <text x="348" y="58" font-size="12.5" font-weight="700" fill="#161d2e">舵机看脉宽</text>
+  <text x="348" y="80" font-size="11.5" fill="#4c5770">50 Hz = 每 20 ms 一次</text>
+  <text x="348" y="102" font-size="11.5" fill="#4c5770">脉宽 1~2 ms 对应满行程</text>
+  <line x1="348" y1="118" x2="530" y2="118" stroke="#e5dffa" />
+  <text x="348" y="140" font-size="11.5" fill="#4c5770">电机看平均电压</text>
+  <text x="348" y="162" font-size="19" font-weight="800" fill="#3b2fa8">24 V × 50%</text>
+  <text x="348" y="184" font-size="11.5" fill="#4c5770">≈ 12 V 等效输出</text>
+  <text x="348" y="206" font-size="10.5" fill="#7c879d">软件定时抖动，舵机会嗡嗡来回蹭</text>
+</svg>

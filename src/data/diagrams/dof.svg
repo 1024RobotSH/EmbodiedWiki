@@ -1,0 +1,72 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="六轴机械臂的关节链示意：从底座到末端工具串起六个转动关节，每个关节能独立转一个角度，一共六个自由度；旁边对比四足机器人十二个关节、灵巧手二十多个关节，并说明球铰一个顶三个自由度" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="dof-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#b8651b" />
+    </marker>
+  </defs>
+
+  <text x="14" y="26" font-size="12.5" font-weight="700" fill="#161d2e">六轴臂：六个独立运动怎么来的</text>
+  <text x="14" y="44" font-size="10.5" fill="#7c879d">关节链上每转一个关节，末端就多一个方向</text>
+
+  <!-- 底座 -->
+  <rect x="22" y="150" width="30" height="10" fill="#f0dcc4" stroke="#b8651b" stroke-width="2" />
+
+  <!-- 连杆链 -->
+  <line x1="38" y1="150" x2="76" y2="118" stroke="#b8651b" stroke-width="2.4" />
+  <line x1="76" y1="118" x2="112" y2="98" stroke="#b8651b" stroke-width="2.4" />
+  <line x1="112" y1="98" x2="148" y2="86" stroke="#b8651b" stroke-width="2.4" />
+  <line x1="148" y1="86" x2="182" y2="76" stroke="#b8651b" stroke-width="2.4" />
+  <line x1="182" y1="76" x2="214" y2="70" stroke="#b8651b" stroke-width="2.4" />
+  <line x1="214" y1="70" x2="246" y2="64" stroke="#b8651b" stroke-width="2" />
+
+  <!-- 六个关节 -->
+  <circle cx="76" cy="118" r="5" fill="#fdf7f0" stroke="#b8651b" stroke-width="2" />
+  <circle cx="112" cy="98" r="5" fill="#fdf7f0" stroke="#b8651b" stroke-width="2" />
+  <circle cx="148" cy="86" r="5" fill="#fdf7f0" stroke="#b8651b" stroke-width="2" />
+  <circle cx="182" cy="76" r="5" fill="#fdf7f0" stroke="#b8651b" stroke-width="2" />
+  <circle cx="214" cy="70" r="5" fill="#fdf7f0" stroke="#b8651b" stroke-width="2" />
+  <circle cx="246" cy="64" r="4" fill="#8a4a10" />
+
+  <!-- 每个关节的独立转动 -->
+  <path d="M65 113 A 12 12 0 0 1 77 106" fill="none" stroke="#b8651b" stroke-width="1.6" marker-end="url(#dof-arrow)" />
+  <path d="M101 93 A 12 12 0 0 1 113 86" fill="none" stroke="#b8651b" stroke-width="1.6" marker-end="url(#dof-arrow)" />
+  <path d="M137 81 A 12 12 0 0 1 149 74" fill="none" stroke="#b8651b" stroke-width="1.6" marker-end="url(#dof-arrow)" />
+  <path d="M171 71 A 12 12 0 0 1 183 64" fill="none" stroke="#b8651b" stroke-width="1.6" marker-end="url(#dof-arrow)" />
+  <path d="M203 65 A 12 12 0 0 1 215 58" fill="none" stroke="#b8651b" stroke-width="1.6" marker-end="url(#dof-arrow)" />
+  <path d="M256 58 A 12 12 0 0 1 240 72" fill="none" stroke="#b8651b" stroke-width="1.6" marker-end="url(#dof-arrow)" />
+
+  <text x="76" y="134" font-size="10.5" font-weight="600" fill="#8a4a10" text-anchor="middle">J1</text>
+  <text x="112" y="114" font-size="10.5" font-weight="600" fill="#8a4a10" text-anchor="middle">J2</text>
+  <text x="148" y="102" font-size="10.5" font-weight="600" fill="#8a4a10" text-anchor="middle">J3</text>
+  <text x="182" y="92" font-size="10.5" font-weight="600" fill="#8a4a10" text-anchor="middle">J4</text>
+  <text x="214" y="86" font-size="10.5" font-weight="600" fill="#8a4a10" text-anchor="middle">J5</text>
+  <text x="240" y="52" font-size="10.5" font-weight="600" fill="#8a4a10" text-anchor="middle">J6 末端</text>
+
+  <text x="20" y="190" font-size="10.5" fill="#7c879d">从底座数到末端，6 个转动各算一个自由度</text>
+
+  <!-- 对比：别拿关节数当自由度 -->
+  <rect x="20" y="198" width="96" height="30" rx="8" fill="#fdf7f0" stroke="#ecd9c2" stroke-width="1.5" />
+  <text x="68" y="217" font-size="11" font-weight="600" fill="#161d2e" text-anchor="middle">六轴臂 6</text>
+  <rect x="124" y="198" width="96" height="30" rx="8" fill="#fdf7f0" stroke="#ecd9c2" stroke-width="1.5" />
+  <text x="172" y="217" font-size="11" font-weight="600" fill="#161d2e" text-anchor="middle">四足 12 关节</text>
+  <rect x="228" y="198" width="96" height="30" rx="8" fill="#fdf7f0" stroke="#ecd9c2" stroke-width="1.5" />
+  <text x="276" y="217" font-size="11" font-weight="600" fill="#161d2e" text-anchor="middle">灵巧手 20+</text>
+
+  <!-- 右侧说明面板 -->
+  <rect x="348" y="12" width="198" height="226" rx="14" fill="#fdf7f0" stroke="#ecd9c2" />
+  <text x="362" y="36" font-size="12.5" font-weight="700" fill="#161d2e">数电机，会数错</text>
+  <line x1="362" y1="46" x2="532" y2="46" stroke="#ecd9c2" stroke-width="1.5" />
+
+  <text x="362" y="72" font-size="20" font-weight="800" fill="#8a4a10">6</text>
+  <text x="382" y="70" font-size="11" fill="#4c5770">个独立运动（轴数）</text>
+
+  <text x="362" y="106" font-size="20" font-weight="800" fill="#8a4a10">12</text>
+  <text x="392" y="104" font-size="11" fill="#4c5770">四足的关节数</text>
+
+  <text x="362" y="140" font-size="20" font-weight="800" fill="#8a4a10">20+</text>
+  <text x="404" y="138" font-size="11" fill="#4c5770">灵巧手的关节数</text>
+
+  <text x="362" y="172" font-size="11" fill="#8a4a10">球铰一个顶三：它自己 3 个 DOF</text>
+  <text x="362" y="196" font-size="11" fill="#7c879d">按电机个数数会数错</text>
+  <text x="362" y="220" font-size="11" fill="#7c879d">自由度 = 独立运动数</text>
+</svg>

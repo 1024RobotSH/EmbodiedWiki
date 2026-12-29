@@ -1,0 +1,53 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="轮询与中断对比示意：一个 10 微秒的窄脉冲正好落在两次 1 毫秒轮询之间被漏掉；中断则能被脉冲立刻打断主循环，但进中断本身也有十几微秒延迟，中断里打印会让控制周期抖动" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="irq-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#5b4fc4" />
+    </marker>
+    <marker id="irq-arrow-soft" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#8a7fd8" />
+    </marker>
+  </defs>
+
+  <rect x="14" y="12" width="326" height="226" rx="14" fill="#f6f4fd" stroke="#ddd6f8" />
+  <text x="28" y="32" font-size="11.5" font-weight="700" fill="#5b4fc4">轮询 vs 中断：急事插队</text>
+  <text x="28" y="44" font-size="10.5" fill="#7c879d">外部来的窄脉冲</text>
+
+  <!-- 事件：一个 10 微秒的窄脉冲 -->
+  <path d="M30 64 H160 L163 48 L166 64 H320" fill="none" stroke="#5b4fc4" stroke-width="2" />
+  <text x="172" y="56" font-size="10.5" font-weight="600" fill="#3b2fa8">10 µs 脉冲</text>
+
+  <!-- 轮询：每 1 ms 看一眼 -->
+  <text x="30" y="88" font-size="10.5" fill="#4c5770">每 1 ms 采一次</text>
+  <line x1="30" y1="100" x2="320" y2="100" stroke="#8a7fd8" stroke-width="2" />
+  <g stroke="#5b4fc4" stroke-width="1.6">
+    <line x1="40" y1="95" x2="40" y2="105" /><line x1="80" y1="95" x2="80" y2="105" />
+    <line x1="120" y1="95" x2="120" y2="105" /><line x1="200" y1="95" x2="200" y2="105" />
+    <line x1="240" y1="95" x2="240" y2="105" /><line x1="280" y1="95" x2="280" y2="105" />
+  </g>
+  <text x="30" y="116" font-size="10.5" font-weight="600" fill="#c13c4a">正好落在两次轮询中间，漏掉</text>
+
+  <!-- 中断：主循环被切开 -->
+  <text x="30" y="152" font-size="10.5" font-weight="600" fill="#4c5770">主循环</text>
+  <rect x="30" y="160" width="130" height="14" rx="4" fill="#e6e2fa" stroke="#b8afe8" />
+  <rect x="160" y="160" width="60" height="24" rx="6" fill="#5b4fc4" />
+  <text x="190" y="175.5" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">中断服务</text>
+  <rect x="220" y="160" width="110" height="14" rx="4" fill="#e6e2fa" stroke="#b8afe8" />
+
+  <text x="30" y="202" font-size="10.5" fill="#4c5770">进中断要十几微秒，脉冲再窄就赶不上</text>
+  <text x="30" y="224" font-size="10.5" fill="#7c879d">主循环里打印一行日志，就更慢了</text>
+  <line x1="270" y1="212" x2="306" y2="212" stroke="#8a7fd8" stroke-width="1.6" marker-end="url(#irq-arrow-soft)" />
+
+  <!-- 右侧说明面板 -->
+  <rect x="350" y="12" width="196" height="226" rx="14" fill="#f6f4fd" stroke="#ddd6f8" />
+  <text x="364" y="34" font-size="11.5" font-weight="700" fill="#5b4fc4">慢在哪儿</text>
+
+  <text x="364" y="60" font-size="10.5" fill="#4c5770">115200 波特，发 40 字节</text>
+  <text x="364" y="88" font-size="19" font-weight="800" fill="#3b2fa8">3 ms</text>
+  <text x="416" y="86" font-size="10.5" fill="#4c5770">才发完一行</text>
+  <line x1="364" y1="102" x2="532" y2="102" stroke="#ddd6f8" />
+
+  <text x="364" y="126" font-size="10.5" fill="#4c5770">中断里打印，主循环就停下</text>
+  <text x="364" y="148" font-size="10.5" fill="#7c879d">控制周期跟着抖</text>
+  <text x="364" y="172" font-size="10.5" font-weight="600" fill="#3b2fa8">中断延迟十几微秒</text>
+  <text x="364" y="196" font-size="10.5" fill="#4c5770">10 µs 的脉冲，轮询看不见</text>
+</svg>
