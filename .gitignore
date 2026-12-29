@@ -26,3 +26,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# IDE 生成的临时分享包 / 截图
+.trae-html-share-packages/
+.screenshots/
