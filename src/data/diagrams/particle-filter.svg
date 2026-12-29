@@ -1,0 +1,55 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="粒子滤波三帧递进示意：粒子先撒满整层楼，经激光打分与重采样逐步收敛成一簇；AMCL 常用几百到几千个粒子，粒子耗尽后会锁死在错位，再多激光也拉不回来" xmlns="http://www.w3.org/2000/svg">
+  <rect x="14" y="12" width="326" height="226" rx="14" fill="#f4faf7" stroke="#cfe4dc" />
+  <text x="28" y="36" font-size="11.5" font-weight="600" fill="#2f7f6f">撒点 → 加权 → 重采样</text>
+
+  <rect x="20" y="50" width="96" height="104" rx="8" fill="#ffffff" stroke="#cfe4dc" />
+  <rect x="129" y="50" width="96" height="104" rx="8" fill="#ffffff" stroke="#cfe4dc" />
+  <rect x="238" y="50" width="96" height="104" rx="8" fill="#ffffff" stroke="#cfe4dc" />
+
+  <rect x="26" y="56" width="84" height="92" fill="#f9fdfb" stroke="#d8ece4" />
+  <rect x="135" y="56" width="84" height="92" fill="#f9fdfb" stroke="#d8ece4" />
+  <rect x="244" y="56" width="84" height="92" fill="#f9fdfb" stroke="#d8ece4" />
+
+  <g fill="#2f7f6f">
+    <circle cx="34" cy="70" r="2" /><circle cx="56" cy="64" r="2" /><circle cx="82" cy="72" r="2" /><circle cx="100" cy="66" r="2" />
+    <circle cx="30" cy="90" r="2" /><circle cx="48" cy="86" r="2" /><circle cx="70" cy="92" r="2" /><circle cx="96" cy="88" r="2" />
+    <circle cx="38" cy="112" r="2" /><circle cx="60" cy="108" r="2" /><circle cx="84" cy="114" r="2" /><circle cx="104" cy="104" r="2" />
+    <circle cx="32" cy="130" r="2" /><circle cx="54" cy="134" r="2" /><circle cx="78" cy="128" r="2" /><circle cx="98" cy="134" r="2" />
+  </g>
+  <g fill="#2f7f6f">
+    <circle cx="160" cy="86" r="2" /><circle cx="172" cy="80" r="2" /><circle cx="186" cy="88" r="2" /><circle cx="196" cy="96" r="2" />
+    <circle cx="166" cy="100" r="2" /><circle cx="180" cy="98" r="2" /><circle cx="192" cy="106" r="2" />
+    <circle cx="158" cy="114" r="2" /><circle cx="174" cy="112" r="2" /><circle cx="188" cy="118" r="2" />
+    <circle cx="168" cy="126" r="2" /><circle cx="182" cy="126" r="2" />
+  </g>
+  <g fill="#1c7f5c">
+    <circle cx="280" cy="96" r="2.4" /><circle cx="290" cy="94" r="2.4" /><circle cx="284" cy="101" r="2.4" /><circle cx="292" cy="103" r="2.4" />
+    <circle cx="286" cy="106" r="2.4" /><circle cx="278" cy="102" r="2.4" /><circle cx="294" cy="98" r="2.4" />
+  </g>
+
+  <text x="68" y="170" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">① 撒满整层</text>
+  <text x="177" y="170" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">② 逐渐收敛</text>
+  <text x="286" y="170" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">③ 锁成一簇</text>
+
+  <text x="68" y="190" font-size="10.5" fill="#7c879d" text-anchor="middle">几千个候选位姿</text>
+  <text x="177" y="190" font-size="10.5" fill="#7c879d" text-anchor="middle">权重高的留下</text>
+  <text x="286" y="190" font-size="10.5" fill="#7c879d" text-anchor="middle">落到真位置</text>
+
+  <text x="28" y="214" font-size="10.5" fill="#7c879d">粒子撒满整层，一帧一帧筛</text>
+
+  <rect x="350" y="12" width="196" height="226" rx="14" fill="#f4faf7" stroke="#cfe4dc" />
+  <text x="364" y="36" font-size="11.5" font-weight="700" fill="#2f7f6f">AMCL 怎么收敛</text>
+
+  <text x="364" y="66" font-size="18" font-weight="800" fill="#1c7f5c">500~5000</text>
+  <text x="364" y="90" font-size="10.5" fill="#7c879d">一层的粒子数（AMCL）</text>
+
+  <line x1="364" y1="104" x2="532" y2="104" stroke="#d9ece5" />
+
+  <text x="364" y="128" font-size="10.5" fill="#161d2e">激光打分，弱的淘汰</text>
+  <text x="364" y="150" font-size="10.5" fill="#161d2e">重采样向真位置收拢</text>
+  <text x="364" y="174" font-size="10.5" fill="#7c879d">撒得越散，收敛越慢</text>
+
+  <rect x="356" y="186" width="184" height="46" rx="10" fill="#fdf6e7" stroke="#e2c48c" />
+  <text x="366" y="204" font-size="10.5" fill="#8a5a13">粒子耗尽会锁死在错位</text>
+  <text x="366" y="222" font-size="10.5" fill="#8a5a13">再多激光也拉不回来</text>
+</svg>

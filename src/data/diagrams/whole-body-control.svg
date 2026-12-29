@@ -1,0 +1,54 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="全身控制的任务优先级栈：末端任务优先级最高，质心任务只能在它的零空间里挑方向，姿态任务再往下让路，最后叠加成一条关节指令；右侧标出 1 kHz 求解频率与权重失衡的后果" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="wbc-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#4558e8" />
+    </marker>
+    <linearGradient id="wbc-node" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6f9ff" />
+      <stop offset="1" stop-color="#e6ecff" />
+    </linearGradient>
+  </defs>
+
+  <text x="26" y="26" font-size="12.5" font-weight="700" fill="#161d2e">任务优先级：上层优先，下层让路</text>
+
+  <rect x="40" y="44" width="180" height="36" rx="10" fill="url(#wbc-node)" stroke="#aab8ea" stroke-width="1.6" />
+  <text x="54" y="62" font-size="12" font-weight="700" fill="#161d2e">末端任务 · 夹爪</text>
+  <text x="54" y="76" font-size="10.5" fill="#7c879d">优先级最高，独占方向</text>
+
+  <line x1="130" y1="80" x2="130" y2="102" stroke="#4558e8" stroke-width="2" marker-end="url(#wbc-arrow)" />
+
+  <rect x="40" y="102" width="180" height="36" rx="10" fill="url(#wbc-node)" stroke="#aab8ea" stroke-width="1.6" />
+  <text x="54" y="120" font-size="12" font-weight="700" fill="#161d2e">质心任务</text>
+  <text x="54" y="134" font-size="10.5" fill="#7c879d">在上层剩下的方向里找</text>
+
+  <line x1="130" y1="138" x2="130" y2="160" stroke="#4558e8" stroke-width="2" marker-end="url(#wbc-arrow)" />
+
+  <rect x="40" y="160" width="180" height="36" rx="10" fill="url(#wbc-node)" stroke="#aab8ea" stroke-width="1.6" />
+  <text x="54" y="178" font-size="12" font-weight="700" fill="#161d2e">姿态任务</text>
+  <text x="54" y="192" font-size="10.5" fill="#7c879d">最后才轮到，只做微调</text>
+
+  <line x1="130" y1="196" x2="130" y2="218" stroke="#4558e8" stroke-width="2" marker-end="url(#wbc-arrow)" />
+
+  <!-- 零空间投影 -->
+  <line x1="240" y1="58" x2="240" y2="102" stroke="#4558e8" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#wbc-arrow)" />
+  <text x="252" y="86" font-size="10.5" fill="#4c5770">零空间投影</text>
+  <line x1="240" y1="116" x2="240" y2="160" stroke="#4558e8" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#wbc-arrow)" />
+  <text x="252" y="144" font-size="10.5" fill="#4c5770">投影后再叠加</text>
+
+  <rect x="40" y="218" width="180" height="26" rx="9" fill="#eef2ff" stroke="#aab8ea" stroke-width="1.6" />
+  <text x="130" y="235" font-size="11" font-weight="600" fill="#161d2e" text-anchor="middle">叠加成一条关节指令</text>
+
+  <!-- 右侧说明 -->
+  <rect x="348" y="36" width="198" height="192" rx="14" fill="#f5f7fc" stroke="#d8e0ee" />
+  <text x="362" y="60" font-size="12.5" font-weight="700" fill="#161d2e">1 kHz 的硬实时</text>
+
+  <text x="362" y="98" font-size="20" font-weight="800" fill="#2f3fc4">1 kHz</text>
+  <text x="426" y="96" font-size="11.5" fill="#4c5770">每秒解一千次</text>
+
+  <text x="362" y="136" font-size="20" font-weight="800" fill="#2f3fc4">1 ms</text>
+  <text x="412" y="134" font-size="11.5" fill="#4c5770">解一次就用掉</text>
+
+  <rect x="360" y="152" width="176" height="62" rx="10" fill="#fff8ea" stroke="#e2c48c" stroke-width="1.6" />
+  <text x="370" y="176" font-size="11" font-weight="600" fill="#8a5a13">末端权重调大 10 倍</text>
+  <text x="370" y="196" font-size="11" fill="#8a5a13">质心被顶到支撑面边缘</text>
+</svg>

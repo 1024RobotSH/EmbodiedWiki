@@ -1,0 +1,52 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="卡尔曼滤波三步示意：先用 IMU 每秒一千次预测，协方差椭圆变大；再用激光观测把椭圆压小；融合后椭圆最小。过程噪声设太小就会过度自信，越走越偏" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="kf-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2f7f6f" />
+    </marker>
+  </defs>
+
+  <rect x="14" y="12" width="326" height="226" rx="14" fill="#f4faf7" stroke="#cfe4dc" />
+  <text x="28" y="38" font-size="11.5" font-weight="600" fill="#2f7f6f">卡尔曼滤波：不确定度一路收窄</text>
+
+  <rect x="25" y="56" width="88" height="150" rx="10" fill="#ffffff" stroke="#cfe4dc" />
+  <rect x="133" y="56" width="88" height="150" rx="10" fill="#ffffff" stroke="#cfe4dc" />
+  <rect x="241" y="56" width="88" height="150" rx="10" fill="#ffffff" stroke="#cfe4dc" />
+
+  <text x="69" y="80" font-size="11.5" font-weight="700" fill="#161d2e" text-anchor="middle">① 预测</text>
+  <text x="177" y="80" font-size="11.5" font-weight="700" fill="#161d2e" text-anchor="middle">② 观测</text>
+  <text x="285" y="80" font-size="11.5" font-weight="700" fill="#161d2e" text-anchor="middle">③ 更新</text>
+
+  <ellipse cx="69" cy="130" rx="30" ry="22" fill="#2f7f6f" fill-opacity="0.14" stroke="#2f7f6f" stroke-width="2" />
+  <ellipse cx="69" cy="130" rx="18" ry="13" fill="none" stroke="#7c879d" stroke-width="1.6" stroke-dasharray="4 3" />
+  <circle cx="69" cy="130" r="3" fill="#1c7f5c" />
+
+  <ellipse cx="177" cy="130" rx="30" ry="22" fill="none" stroke="#7c879d" stroke-width="1.6" stroke-dasharray="4 3" />
+  <ellipse cx="177" cy="130" rx="21" ry="15" fill="#2f7f6f" fill-opacity="0.14" stroke="#2f7f6f" stroke-width="2" />
+  <circle cx="177" cy="130" r="3" fill="#1c7f5c" />
+
+  <ellipse cx="285" cy="130" rx="21" ry="15" fill="none" stroke="#7c879d" stroke-width="1.6" stroke-dasharray="4 3" />
+  <ellipse cx="285" cy="130" rx="12" ry="9" fill="#2f7f6f" fill-opacity="0.2" stroke="#2f7f6f" stroke-width="2" />
+  <circle cx="285" cy="130" r="3" fill="#1c7f5c" />
+
+  <text x="69" y="192" font-size="10.5" fill="#7c879d" text-anchor="middle">椭圆放大</text>
+  <text x="177" y="192" font-size="10.5" fill="#7c879d" text-anchor="middle">椭圆压小</text>
+  <text x="285" y="192" font-size="10.5" fill="#7c879d" text-anchor="middle">收敛最小</text>
+
+  <line x1="113" y1="130" x2="133" y2="130" stroke="#2f7f6f" stroke-width="2" marker-end="url(#kf-arrow)" />
+  <line x1="221" y1="130" x2="241" y2="130" stroke="#2f7f6f" stroke-width="2" marker-end="url(#kf-arrow)" />
+
+  <text x="177" y="224" font-size="10.5" fill="#7c879d" text-anchor="middle">预测 → 观测 → 更新，椭圆越收越小</text>
+
+  <rect x="350" y="12" width="196" height="226" rx="14" fill="#f4faf7" stroke="#cfe4dc" />
+  <text x="364" y="36" font-size="11.5" font-weight="700" fill="#2f7f6f">谁的话更可信</text>
+
+  <text x="364" y="64" font-size="10.5" fill="#161d2e">IMU 1 kHz 预测</text>
+  <text x="364" y="86" font-size="10.5" fill="#161d2e">+ 激光 10 Hz 修正</text>
+
+  <line x1="364" y1="100" x2="532" y2="100" stroke="#d9ece5" />
+
+  <text x="364" y="126" font-size="10.5" fill="#161d2e">过程噪声设太小</text>
+  <text x="364" y="148" font-size="10.5" font-weight="600" fill="#b8862b">= 过度自信，越走越偏</text>
+  <text x="364" y="176" font-size="10.5" fill="#7c879d">设太大：跟着噪声抖</text>
+  <text x="364" y="200" font-size="10.5" fill="#7c879d">每帧都在问：我更信谁</text>
+</svg>

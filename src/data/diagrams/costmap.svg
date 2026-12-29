@@ -1,0 +1,88 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="分层代价地图示意：静态层、障碍层、膨胀层依次叠加得到最终代价格，每格 5 厘米，膨胀半径 0.2 到 1.2 米；颜色越深代价越高，膨胀填太小路径就会贴着墙根擦过去" xmlns="http://www.w3.org/2000/svg">
+  <rect x="14" y="12" width="326" height="226" rx="14" fill="#f4faf7" stroke="#cfe4dc" />
+  <text x="28" y="36" font-size="11.5" font-weight="600" fill="#2f7f6f">分层代价地图：四层叠出一张</text>
+
+  <text x="60" y="64" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">① 静态层</text>
+  <text x="138" y="64" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">② 障碍层</text>
+  <text x="216" y="64" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">③ 膨胀层</text>
+  <text x="294" y="64" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">④ 最终代价</text>
+
+  <rect x="26" y="76" width="68" height="68" fill="#f4faf7" stroke="#cfe4dc" />
+  <rect x="104" y="76" width="68" height="68" fill="#f4faf7" stroke="#cfe4dc" />
+  <rect x="182" y="76" width="68" height="68" fill="#f4faf7" stroke="#cfe4dc" />
+  <rect x="260" y="76" width="68" height="68" fill="#f4faf7" stroke="#cfe4dc" />
+
+  <g fill="#b8d8cc">
+    <rect x="26" y="76" width="17" height="17" /><rect x="43" y="76" width="17" height="17" />
+    <rect x="60" y="76" width="17" height="17" /><rect x="77" y="76" width="17" height="17" />
+    <rect x="26" y="93" width="17" height="17" /><rect x="26" y="110" width="17" height="17" />
+    <rect x="26" y="127" width="17" height="17" />
+  </g>
+
+  <g fill="#2f7f6f">
+    <rect x="138" y="93" width="17" height="17" /><rect x="138" y="110" width="17" height="17" />
+    <rect x="121" y="110" width="17" height="17" />
+  </g>
+
+  <g fill="#efe3c6">
+    <rect x="199" y="76" width="17" height="17" /><rect x="233" y="76" width="17" height="17" />
+    <rect x="199" y="127" width="17" height="17" /><rect x="233" y="127" width="17" height="17" />
+  </g>
+  <g fill="#d9c08a">
+    <rect x="216" y="76" width="17" height="17" /><rect x="216" y="127" width="17" height="17" />
+    <rect x="199" y="93" width="17" height="17" /><rect x="233" y="93" width="17" height="17" />
+    <rect x="199" y="110" width="17" height="17" /><rect x="233" y="110" width="17" height="17" />
+  </g>
+  <g fill="#b8862b">
+    <rect x="216" y="93" width="17" height="17" /><rect x="216" y="110" width="17" height="17" />
+  </g>
+
+  <g fill="#dcece5">
+    <rect x="294" y="76" width="17" height="17" /><rect x="294" y="127" width="17" height="17" />
+    <rect x="277" y="76" width="17" height="17" /><rect x="311" y="76" width="17" height="17" />
+    <rect x="277" y="127" width="17" height="17" /><rect x="311" y="127" width="17" height="17" />
+  </g>
+  <g fill="#8fc3b4">
+    <rect x="277" y="93" width="17" height="17" /><rect x="311" y="93" width="17" height="17" />
+    <rect x="277" y="110" width="17" height="17" /><rect x="311" y="110" width="17" height="17" />
+  </g>
+  <g fill="#2f7f6f">
+    <rect x="294" y="93" width="17" height="17" /><rect x="294" y="110" width="17" height="17" />
+  </g>
+
+  <g fill="none" stroke="#d8ece4">
+    <path d="M26 93 H94 M26 110 H94 M26 127 H94 M43 76 V144 M60 76 V144 M77 76 V144" />
+    <path d="M104 93 H172 M104 110 H172 M104 127 H172 M121 76 V144 M138 76 V144 M155 76 V144" />
+    <path d="M182 93 H250 M182 110 H250 M182 127 H250 M199 76 V144 M216 76 V144 M233 76 V144" />
+    <path d="M260 93 H328 M260 110 H328 M260 127 H328 M277 76 V144 M294 76 V144 M311 76 V144" />
+  </g>
+
+  <text x="99" y="113" font-size="12" font-weight="700" fill="#7c879d" text-anchor="middle">+</text>
+  <text x="177" y="113" font-size="12" font-weight="700" fill="#7c879d" text-anchor="middle">+</text>
+  <text x="255" y="113" font-size="12" font-weight="700" fill="#7c879d" text-anchor="middle">=</text>
+
+  <text x="60" y="162" font-size="10.5" fill="#7c879d" text-anchor="middle">墙 / 空地</text>
+  <text x="138" y="162" font-size="10.5" fill="#7c879d" text-anchor="middle">看到的障碍</text>
+  <text x="216" y="162" font-size="10.5" fill="#7c879d" text-anchor="middle">往外扩一圈</text>
+  <text x="294" y="162" font-size="10.5" fill="#7c879d" text-anchor="middle">颜色越深越贵</text>
+
+  <text x="28" y="190" font-size="10.5" font-weight="600" fill="#1c7f5c">5 厘米一格</text>
+  <text x="28" y="216" font-size="10.5" fill="#7c879d">静态 + 障碍 + 膨胀 = 最终代价格</text>
+
+  <rect x="350" y="12" width="196" height="226" rx="14" fill="#f4faf7" stroke="#cfe4dc" />
+  <text x="364" y="36" font-size="11.5" font-weight="700" fill="#2f7f6f">为什么不能贴墙走</text>
+
+  <text x="364" y="66" font-size="16" font-weight="800" fill="#1c7f5c">5 cm</text>
+  <text x="404" y="66" font-size="10.5" fill="#161d2e">一格 · 地图分辨率</text>
+
+  <line x1="364" y1="82" x2="532" y2="82" stroke="#d9ece5" />
+
+  <text x="364" y="106" font-size="10.5" fill="#161d2e">膨胀半径 0.2~1.2 米</text>
+  <text x="364" y="128" font-size="10.5" fill="#7c879d">按机器人半径再多留一圈</text>
+  <text x="364" y="150" font-size="10.5" fill="#7c879d">格越小越精细，算得越慢</text>
+
+  <rect x="356" y="164" width="184" height="68" rx="10" fill="#fdf6e7" stroke="#e2c48c" />
+  <text x="366" y="186" font-size="10.5" fill="#8a5a13">膨胀填太小</text>
+  <text x="366" y="208" font-size="10.5" fill="#8a5a13">路径贴着墙根擦过去</text>
+  <text x="366" y="226" font-size="10.5" fill="#8a5a13">一点误差就撞上</text>
+</svg>

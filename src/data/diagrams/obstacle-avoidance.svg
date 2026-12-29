@@ -1,0 +1,69 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="局部避障的速度采样示意：横轴为线速度、纵轴为角速度的采样空间里排着一片候选点，每个候选点对应一条候选轨迹，多数轨迹直接撞进两侧墙里，只有一条穿过路缝并且打分最高；右侧说明控制周期 50 毫秒、每拍算 100 条候选，车宽 0.6 米两侧各留 0.4 米时 1.2 米通道被判成死路" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="oa-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2f7f6f" />
+    </marker>
+  </defs>
+
+  <rect x="14" y="12" width="318" height="226" rx="14" fill="#fbfdfc" stroke="#cfe4dc" />
+
+  <!-- 左半：速度采样空间 -->
+  <text x="28" y="34" font-size="11.5" font-weight="700" fill="#2f7f6f">速度采样空间</text>
+  <line x1="46" y1="166" x2="186" y2="166" stroke="#b9c9c4" stroke-width="1.6" />
+  <line x1="46" y1="166" x2="46" y2="56" stroke="#b9c9c4" stroke-width="1.6" />
+
+  <g fill="#9db4ae">
+    <circle cx="76" cy="70" r="3" /><circle cx="106" cy="70" r="3" /><circle cx="136" cy="70" r="3" /><circle cx="166" cy="70" r="3" />
+    <circle cx="76" cy="96" r="3" /><circle cx="106" cy="96" r="3" /><circle cx="136" cy="96" r="3" /><circle cx="166" cy="96" r="3" />
+    <circle cx="76" cy="122" r="3" /><circle cx="106" cy="122" r="3" /><circle cx="166" cy="122" r="3" />
+    <circle cx="76" cy="148" r="3" /><circle cx="106" cy="148" r="3" /><circle cx="136" cy="148" r="3" /><circle cx="166" cy="148" r="3" />
+  </g>
+  <circle cx="136" cy="122" r="6.5" fill="none" stroke="#2f7f6f" stroke-width="2.4" />
+  <circle cx="136" cy="122" r="3.4" fill="#2f7f6f" />
+
+  <text x="46" y="184" font-size="10.5" fill="#7c879d">横轴 线速度 v（米/秒）</text>
+  <text x="46" y="200" font-size="10.5" fill="#7c879d">纵轴 角速度 ω（弧度/秒）</text>
+
+  <!-- 右半：候选轨迹 -->
+  <text x="194" y="34" font-size="11.5" font-weight="700" fill="#2f7f6f">候选轨迹</text>
+
+  <rect x="196" y="112" width="26" height="12" rx="2" fill="#c8d4d0" />
+  <rect x="292" y="112" width="20" height="12" rx="2" fill="#c8d4d0" />
+
+  <g fill="none" stroke="#9db4ae" stroke-width="2" stroke-dasharray="4 3" stroke-linecap="round">
+    <path d="M255 154 C 240 132, 224 122, 208 116" />
+    <path d="M255 154 C 272 132, 290 124, 302 118" />
+    <path d="M255 154 C 252 126, 246 100, 240 74" />
+  </g>
+  <g fill="#b8862b">
+    <circle cx="208" cy="116" r="3" />
+    <circle cx="302" cy="118" r="3" />
+  </g>
+  <circle cx="240" cy="74" r="3" fill="#9db4ae" />
+
+  <path d="M255 154 C 262 132, 268 106, 270 78" fill="none" stroke="#2f7f6f" stroke-width="2.4" stroke-linecap="round" marker-end="url(#oa-arrow)" />
+  <rect x="247" y="158" width="16" height="12" rx="3" fill="#2f7f6f" />
+
+  <text x="196" y="184" font-size="10.5" fill="#7c879d">虚线：候选多撞墙</text>
+  <text x="196" y="200" font-size="10.5" fill="#7c879d">实线：打分最高那条</text>
+
+  <!-- 右侧说明面板 -->
+  <rect x="338" y="12" width="208" height="226" rx="14" fill="#f4faf7" stroke="#cfe4dc" />
+  <text x="352" y="36" font-size="12.5" font-weight="700" fill="#161d2e">一拍之内三件事</text>
+  <line x1="352" y1="48" x2="534" y2="48" stroke="#e6f1ec" />
+
+  <text x="352" y="64" font-size="11" fill="#2f7f6f">控制周期 50 ms</text>
+  <text x="352" y="86" font-size="15" font-weight="700" fill="#1c7f5c">100 条候选</text>
+  <text x="352" y="102" font-size="10.5" fill="#7c879d">每条推演未来 1.5 秒</text>
+
+  <line x1="352" y1="116" x2="534" y2="116" stroke="#e6f1ec" />
+
+  <text x="352" y="134" font-size="11" fill="#b8862b">1.2 米通道</text>
+  <text x="352" y="152" font-size="10.5" fill="#7c879d">车宽 0.6 米 + 两侧 0.4 米</text>
+  <text x="352" y="168" font-size="10.5" fill="#7c879d">正好卡满，模型判死路</text>
+
+  <line x1="352" y1="182" x2="534" y2="182" stroke="#e6f1ec" />
+
+  <text x="352" y="200" font-size="10.5" fill="#7c879d">保守的代价：能过的门变墙</text>
+  <text x="352" y="216" font-size="10.5" fill="#7c879d">放宽 0.1 米就能挤过去</text>
+</svg>

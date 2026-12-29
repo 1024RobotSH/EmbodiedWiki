@@ -1,0 +1,49 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="栅格建图累加示意：同一张栅格被多次观测时，命中格越叠越深、未命中格越叠越浅，两帧叠加后只出现过一次的假墙被压得很淡；右侧说明 4000×4000 格的地图要占 16 MB，只扫两圈就走会在图上留下毛边" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="mp-grid" width="20" height="20" patternUnits="userSpaceOnUse" x="34" y="52">
+      <path d="M20 0 H0 V20" fill="none" stroke="#dcece6" />
+    </pattern>
+  </defs>
+
+  <rect x="14" y="12" width="318" height="226" rx="14" fill="#fbfdfc" stroke="#cfe4dc" />
+
+  <!-- 未知格 -->
+  <rect x="34" y="52" width="220" height="140" fill="#dfe7ea" />
+  <!-- 扫空的可通行区域（未命中 → 变浅） -->
+  <rect x="34" y="52" width="120" height="120" fill="#f4faf7" />
+  <rect x="152" y="52" width="52" height="120" fill="#f4faf7" />
+  <!-- 反复命中的真墙 -->
+  <rect x="134" y="52" width="18" height="120" fill="#2f7f6f" />
+  <!-- 只出现一帧的假墙 -->
+  <rect x="162" y="72" width="18" height="60" fill="#cfe6de" stroke="#b8862b" stroke-width="1.6" stroke-dasharray="4 3" />
+
+  <rect x="34" y="52" width="220" height="140" fill="url(#mp-grid)" stroke="#dbeae4" />
+
+  <text x="28" y="34" font-size="11.5" font-weight="700" fill="#2f7f6f">同一张栅格 · 反复叠加</text>
+  <text x="166" y="34" font-size="10.5" fill="#7c879d">深 = 命中 · 浅 = 没打到</text>
+  <text x="143" y="47" font-size="10.5" fill="#4c7f72" text-anchor="middle">真墙</text>
+  <text x="171" y="64" font-size="10.5" font-weight="600" fill="#b8862b" text-anchor="middle">假墙</text>
+
+  <rect x="34" y="204" width="218" height="24" rx="8" fill="#fff8ea" stroke="#e2c48c" />
+  <text x="143" y="220" font-size="10.5" font-weight="600" fill="#8a5a13" text-anchor="middle">两帧同格叠加，假墙被压浅</text>
+
+  <!-- 右侧说明面板 -->
+  <rect x="338" y="12" width="208" height="226" rx="14" fill="#f4faf7" stroke="#cfe4dc" />
+  <text x="352" y="36" font-size="12.5" font-weight="700" fill="#161d2e">地图到底有多大</text>
+  <line x1="352" y1="48" x2="534" y2="48" stroke="#e6f1ec" />
+
+  <text x="352" y="64" font-size="11" fill="#2f7f6f">4000 × 4000 格</text>
+  <text x="352" y="86" font-size="15" font-weight="700" fill="#1c7f5c">16 MB</text>
+  <text x="352" y="102" font-size="10.5" fill="#7c879d">一格一个概率，只增不减</text>
+
+  <line x1="352" y1="116" x2="534" y2="116" stroke="#e6f1ec" />
+
+  <text x="352" y="134" font-size="11" fill="#b8862b">只扫两圈就走</text>
+  <text x="352" y="152" font-size="10.5" fill="#7c879d">边缘没扫透，图上留毛边</text>
+  <text x="352" y="168" font-size="10.5" fill="#7c879d">毛边会让规划器犹豫</text>
+
+  <line x1="352" y1="182" x2="534" y2="182" stroke="#e6f1ec" />
+
+  <text x="352" y="202" font-size="10.5" fill="#7c879d">同一格多看几次，错的观测</text>
+  <text x="352" y="218" font-size="10.5" fill="#7c879d">会被正确的次数压过去</text>
+</svg>

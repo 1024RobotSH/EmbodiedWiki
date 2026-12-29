@@ -1,0 +1,56 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="A* 路径搜索示意：在 200×200 格栅格地图上，开集里的格子被逐圈点亮成浅色块向外扩张，绕过一段竖墙后连成一条加粗的最终路径通向终点；右侧说明默认启发约 5 毫秒出解，把启发函数乘 1.5 后 2 毫秒就出解，代价是路径多绕四米" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="ps-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2f7f6f" />
+    </marker>
+    <pattern id="ps-grid" width="18" height="18" patternUnits="userSpaceOnUse" x="34" y="52">
+      <path d="M18 0 H0 V18" fill="none" stroke="#dcece6" />
+    </pattern>
+  </defs>
+
+  <rect x="14" y="12" width="318" height="226" rx="14" fill="#fbfdfc" stroke="#cfe4dc" />
+
+  <!-- 开集扩张的浅块 -->
+  <rect x="34" y="160" width="162" height="54" fill="#d9ebe5" />
+  <rect x="34" y="106" width="90" height="54" fill="#e2f1ec" />
+  <rect x="160" y="52" width="54" height="54" fill="#e2f1ec" />
+
+  <!-- 障碍：一段竖墙 -->
+  <rect x="142" y="52" width="18" height="108" fill="#b9c9c4" />
+
+  <!-- 栅格线（浅灰绿） -->
+  <rect x="34" y="52" width="252" height="162" fill="url(#ps-grid)" stroke="#dbeae4" />
+
+  <!-- 最终路径 -->
+  <path d="M61 187 H169 V79 H259" fill="none" stroke="#2f7f6f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ps-arrow)" />
+
+  <circle cx="61" cy="187" r="6" fill="#fff" stroke="#2f7f6f" stroke-width="2.4" />
+  <circle cx="61" cy="187" r="2.2" fill="#2f7f6f" />
+  <circle cx="259" cy="79" r="6" fill="#1c7f5c" stroke="#fbfdfc" stroke-width="2" />
+
+  <text x="28" y="34" font-size="11.5" font-weight="700" fill="#2f7f6f">A* 在 200 × 200 格图上扩张</text>
+  <text x="151" y="47" font-size="10.5" fill="#7c879d" text-anchor="middle">墙</text>
+  <text x="61" y="171" font-size="10.5" font-weight="600" fill="#2f7f6f" text-anchor="middle">起点</text>
+  <text x="259" y="63" font-size="10.5" font-weight="600" fill="#1c7f5c" text-anchor="middle">终点</text>
+  <text x="36" y="152" font-size="10.5" fill="#4c7f72">开集浅块</text>
+
+  <!-- 右侧说明面板 -->
+  <rect x="338" y="12" width="208" height="226" rx="14" fill="#f4faf7" stroke="#cfe4dc" />
+  <text x="352" y="36" font-size="12.5" font-weight="700" fill="#161d2e">A* 的两次尝试</text>
+  <line x1="352" y1="48" x2="534" y2="48" stroke="#e6f1ec" />
+
+  <text x="352" y="64" font-size="11" fill="#2f7f6f">默认启发 · 200 × 200 格</text>
+  <text x="352" y="86" font-size="15" font-weight="700" fill="#1c7f5c">5 ms 出解</text>
+  <text x="352" y="102" font-size="10.5" fill="#7c879d">最短 41 步，够用就行</text>
+
+  <line x1="352" y1="114" x2="534" y2="114" stroke="#e6f1ec" />
+
+  <text x="352" y="134" font-size="11" fill="#b8862b">启发权重 × 1.5</text>
+  <text x="352" y="156" font-size="15" font-weight="700" fill="#1c7f5c">2 ms</text>
+  <text x="352" y="172" font-size="10.5" fill="#7c879d">快了，但要绕 4 米</text>
+
+  <line x1="352" y1="186" x2="534" y2="186" stroke="#e6f1ec" />
+
+  <text x="352" y="204" font-size="10.5" fill="#7c879d">开集 = 还没定论的格子</text>
+  <text x="352" y="220" font-size="10.5" fill="#7c879d">按 代价 + 启发 排队</text>
+</svg>

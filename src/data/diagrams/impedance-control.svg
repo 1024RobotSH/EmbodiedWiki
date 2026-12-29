@@ -1,0 +1,51 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="阻抗控制流程：位置偏差经刚度与阻尼换成力修正，叠加到力矩指令；刚度 500 N/m 时推 10 N 退 2 厘米，刚度 5000 N/m 只退 2 毫米，2 kg 打磨头不补重力等于凭空多 20 N" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="imp-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#4558e8" />
+    </marker>
+    <linearGradient id="imp-node" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6f9ff" />
+      <stop offset="1" stop-color="#e6ecff" />
+    </linearGradient>
+  </defs>
+
+  <!-- 右侧说明面板 -->
+  <rect x="326" y="24" width="226" height="200" rx="14" fill="#f5f7fc" stroke="#d8e0ee" />
+  <text x="342" y="52" font-size="12.5" font-weight="700" fill="#161d2e">阻抗：先让位，再用力</text>
+  <line x1="342" y1="64" x2="536" y2="64" stroke="#d8e0ee" stroke-width="1.5" />
+  <text x="342" y="88" font-size="11" fill="#4c5770">位置差多少，就按刚度换成力</text>
+  <text x="342" y="108" font-size="11" fill="#4c5770">K 小像弹簧垫，一受力就退一截</text>
+  <text x="342" y="128" font-size="11" fill="#4c5770">K 大像铁块，几乎不动也不让</text>
+  <text x="342" y="148" font-size="11" fill="#4c5770">力修正是叠加量，不动位置指令</text>
+  <text x="342" y="172" font-size="11" fill="#b8862b">同一条外力，刚度越大退得越少</text>
+  <text x="342" y="196" font-size="10.5" fill="#7c879d">刚度选定后，接触力就由位置差决定</text>
+
+  <!-- 主链路：偏差 → 刚度/阻尼 → 力修正 → 力矩指令 -->
+  <rect x="14" y="28" width="88" height="32" rx="9" fill="url(#imp-node)" stroke="#aab8ea" />
+  <text x="58" y="48" font-size="11.5" font-weight="700" fill="#161d2e" text-anchor="middle">位置偏差</text>
+  <line x1="102" y1="44" x2="126" y2="44" stroke="#4558e8" stroke-width="2" marker-end="url(#imp-arrow)" />
+
+  <rect x="126" y="28" width="88" height="32" rx="9" fill="url(#imp-node)" stroke="#aab8ea" />
+  <text x="170" y="48" font-size="11.5" font-weight="700" fill="#161d2e" text-anchor="middle">刚度 / 阻尼</text>
+  <line x1="214" y1="44" x2="238" y2="44" stroke="#4558e8" stroke-width="2" marker-end="url(#imp-arrow)" />
+
+  <rect x="238" y="28" width="68" height="32" rx="9" fill="url(#imp-node)" stroke="#aab8ea" />
+  <text x="272" y="48" font-size="11.5" font-weight="700" fill="#161d2e" text-anchor="middle">力修正</text>
+  <line x1="272" y1="60" x2="272" y2="84" stroke="#4558e8" stroke-width="2" marker-end="url(#imp-arrow)" />
+
+  <rect x="168" y="84" width="138" height="32" rx="9" fill="#eef2ff" stroke="#aab8ea" />
+  <text x="237" y="104" font-size="11.5" font-weight="700" fill="#2f3fc4" text-anchor="middle">叠加到力矩指令</text>
+
+  <!-- 两档刚度对比 -->
+  <rect x="14" y="130" width="145" height="76" rx="10" fill="#f5f7fc" stroke="#d8e0ee" />
+  <text x="26" y="152" font-size="13" font-weight="700" fill="#2f3fc4">500 N/m</text>
+  <text x="26" y="174" font-size="11" fill="#4c5770">推 10 N，退 2 厘米</text>
+  <text x="26" y="192" font-size="10.5" fill="#7c879d">软一点，退得多</text>
+
+  <rect x="171" y="130" width="145" height="76" rx="10" fill="#f5f7fc" stroke="#d8e0ee" />
+  <text x="183" y="152" font-size="13" font-weight="700" fill="#2f3fc4">5000 N/m</text>
+  <text x="183" y="174" font-size="11" fill="#4c5770">推 10 N，退 2 毫米</text>
+  <text x="183" y="192" font-size="10.5" fill="#7c879d">硬一点，几乎不动</text>
+
+  <text x="14" y="226" font-size="11" font-weight="600" fill="#b8862b">2 kg 打磨头不补重力 = 凭空多 20 N</text>
+</svg>
