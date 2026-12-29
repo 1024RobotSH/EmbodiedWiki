@@ -615,6 +615,41 @@
   }
 }
 
+/* 图解动效：雷达扫描扇区旋转、卷积窗口滑动。
+   动效只表达「随时间变化」，其余图解保持静态；减弱动效偏好下全部静止。 */
+@media (prefers-reduced-motion: no-preference) {
+  .article-diagram .anim-sweep {
+    transform-box: view-box;
+    transform-origin: 78px 130px;
+    animation: diagram-sweep 4s linear infinite;
+  }
+
+  .article-diagram .anim-kernel {
+    animation: diagram-kernel 5s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes diagram-sweep {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes diagram-kernel {
+  from {
+    transform: translate(0, 0);
+  }
+
+  to {
+    transform: translate(75px, 75px);
+  }
+}
+
+.article-diagram .anim-sweep,
+.article-diagram .anim-kernel {
+  transform-box: view-box;
+}
+
 /* ============ 布局与排版微调 ============ */
 /* 首页大标题：随视口收缩，避免中等宽度被裁切、换行后出现孤字 */
 .hero h1 {
