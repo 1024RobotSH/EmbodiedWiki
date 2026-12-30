@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="仿真与真机对比：仿真参数理想可无限重试，真机有噪声延迟磨损和摔坏风险" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 560 250" role="img" aria-label="仿真与真机对比：仿真参数理想可无限重试，真机有噪声延迟磨损和摔坏风险" xmlns="http://www.w3.org/2000/svg" data-layout="columns">
   <defs>
     <marker id="sim2real-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
       <path d="M0 0 L10 5 L0 10 z" fill="#2f7f6f" />
@@ -7,31 +7,6 @@
 
   <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">仿真到真机：那道跨不过去的沟</text>
   <text x="16" y="45" font-size="10.5" fill="#7c879d">仿真里练成的策略，搬到真机上常常第一步就失效</text>
-
-  <rect x="16" y="60" width="252" height="124" rx="12" fill="#eef7f3" stroke="#c9e4db" stroke-width="1.5" />
-  <text x="142" y="84" font-size="13" font-weight="700" fill="#1d5a4d" text-anchor="middle">仿真里</text>
-  <line x1="28" y1="94" x2="256" y2="94" stroke="#c9e4db" stroke-width="1.5" />
-  <circle cx="32" cy="109.8" r="2.5" fill="#2f7f6f" />
-  <text x="42" y="113" font-size="11" fill="#4c5770">物理参数理想、可无限重试</text>
-  <circle cx="32" cy="129.8" r="2.5" fill="#2f7f6f" />
-  <text x="42" y="133" font-size="11" fill="#4c5770">摩擦质量光照都能设</text>
-  <circle cx="32" cy="149.8" r="2.5" fill="#2f7f6f" />
-  <text x="42" y="153" font-size="11" fill="#4c5770">并行采数据，便宜</text>
-  <circle cx="32" cy="169.8" r="2.5" fill="#2f7f6f" />
-  <text x="42" y="173" font-size="11" fill="#4c5770">没有磨损，没有延迟</text>
-  <rect x="292" y="60" width="252" height="124" rx="12" fill="#eef7f3" stroke="#c9e4db" stroke-width="1.5" />
-  <text x="418" y="84" font-size="13" font-weight="700" fill="#1d5a4d" text-anchor="middle">真机上</text>
-  <line x1="304" y1="94" x2="532" y2="94" stroke="#c9e4db" stroke-width="1.5" />
-  <circle cx="308" cy="109.8" r="2.5" fill="#2f7f6f" />
-  <text x="318" y="113" font-size="11" fill="#4c5770">参数带误差、会漂移</text>
-  <circle cx="308" cy="129.8" r="2.5" fill="#2f7f6f" />
-  <text x="318" y="133" font-size="11" fill="#4c5770">有噪声、延迟与磨损</text>
-  <circle cx="308" cy="149.8" r="2.5" fill="#2f7f6f" />
-  <text x="318" y="153" font-size="11" fill="#4c5770">试错一次可能摔坏</text>
-  <circle cx="308" cy="169.8" r="2.5" fill="#2f7f6f" />
-  <text x="318" y="173" font-size="11" fill="#4c5770">传感器读数也不干净</text>
-
-  <rect x="16" y="196" width="528" height="26" rx="9" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
-  <text x="280" y="213" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">差距写在参数里：摩擦、质量、延迟、噪声，一样样补</text>
+<rect x="16" y="58" width="252" height="126" rx="12" fill="#eef5f3" stroke="#d1e3df" stroke-width="1.5" /><text x="142" y="84" font-size="13" font-weight="700" fill="#20564b" text-anchor="middle">仿真里</text><line x1="30" y1="94" x2="254" y2="94" stroke="#d1e3df" stroke-width="1.5" /><circle cx="34" cy="108.2" r="2.5" fill="#2f7f6f" /><text x="44" y="112" font-size="10.5" fill="#4c5770">物理参数理想、可无限重试</text><circle cx="34" cy="128.2" r="2.5" fill="#2f7f6f" /><text x="44" y="132" font-size="10.5" fill="#4c5770">摩擦质量光照都能设</text><circle cx="34" cy="148.2" r="2.5" fill="#2f7f6f" /><text x="44" y="152" font-size="10.5" fill="#4c5770">并行采数据，便宜</text><circle cx="34" cy="168.2" r="2.5" fill="#2f7f6f" /><text x="44" y="172" font-size="10.5" fill="#4c5770">没有磨损，没有延迟</text><rect x="292" y="58" width="252" height="126" rx="12" fill="#eef5f3" stroke="#d1e3df" stroke-width="1.5" /><text x="418" y="84" font-size="13" font-weight="700" fill="#20564b" text-anchor="middle">真机上</text><line x1="306" y1="94" x2="530" y2="94" stroke="#d1e3df" stroke-width="1.5" /><circle cx="310" cy="108.2" r="2.5" fill="#2f7f6f" /><text x="320" y="112" font-size="10.5" fill="#4c5770">参数带误差、会漂移</text><circle cx="310" cy="128.2" r="2.5" fill="#2f7f6f" /><text x="320" y="132" font-size="10.5" fill="#4c5770">有噪声、延迟与磨损</text><circle cx="310" cy="148.2" r="2.5" fill="#2f7f6f" /><text x="320" y="152" font-size="10.5" fill="#4c5770">试错一次可能摔坏</text><circle cx="310" cy="168.2" r="2.5" fill="#2f7f6f" /><text x="320" y="172" font-size="10.5" fill="#4c5770">传感器读数也不干净</text><circle cx="280" cy="121" r="11" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" /><text x="280" y="124.6" font-size="10.5" font-weight="700" fill="#4c5770" text-anchor="middle">VS</text><rect x="16" y="194" width="528" height="26" rx="9" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" /><text x="280" y="211" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">差距写在参数里：摩擦、质量、延迟、噪声，一样样补</text>
   <text x="16" y="238" font-size="10.5" fill="#7c879d">域随机化、系统辨识与真实数据微调，是填沟的三把铲子</text>
 </svg>

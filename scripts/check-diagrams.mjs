@@ -314,6 +314,49 @@ for (const id of svgFiles) {
   auditSvg(id, svg)
 }
 
+/* ---------------- 版面分布（防同质化闸门） ---------------- */
+const LAYOUTS = new Set([
+  'flow',
+  'loop',
+  'timeline',
+  'grid',
+  'steps',
+  'cutaway',
+  'columns',
+  'table',
+  'stack',
+  'tiers',
+  'curve',
+  'chart',
+])
+const SHARE_WARN = 0.35
+const SHARE_FAIL = 0.5
+const layoutCounts = new Map()
+let labeled = 0
+for (const id of svgFiles) {
+  const svg = fs.readFileSync(path.join(diagramsDir, `${id}.svg`), 'utf8')
+  const m = svg.match(/\bdata-layout="([^"]+)"/)
+  if (!m) continue
+  if (!LAYOUTS.has(m[1])) errors.push(`${id}.svg 的 data-layout="${m[1]}" 不在约定版面列表内`)
+  labeled++
+  layoutCounts.set(m[1], (layoutCounts.get(m[1]) || 0) + 1)
+}
+if (labeled > 0) {
+  const ranked = [...layoutCounts].sort((a, b) => b[1] - a[1])
+  console.log(
+    `版面分布（${labeled} 张标注 / 共 ${svgFiles.size} 张）：` +
+      ranked.map(([k, v]) => `${k} ${v}（${((v / labeled) * 100).toFixed(0)}%）`).join('、'),
+  )
+  for (const [k, v] of ranked) {
+    const share = v / labeled
+    if (share > SHARE_FAIL) {
+      errors.push(`版面「${k}」占已标注图解的 ${(share * 100).toFixed(0)}%，超过 ${SHARE_FAIL * 100}%，同质化严重`)
+    } else if (share > SHARE_WARN) {
+      warnings.push(`版面「${k}」占已标注图解的 ${(share * 100).toFixed(0)}%，超过 ${SHARE_WARN * 100}%，建议分流到其他版面`)
+    }
+  }
+}
+
 console.log(`图解校验：${Object.keys(registry).length} 张已登记 / ${catalogIds.size} 篇文章；SVG ${svgFiles.size} 个。`)
 for (const w of warnings) console.warn(`警告：${w}`)
 if (errors.length) {

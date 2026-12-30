@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="传感器融合示意：多路观测各自带不确定度，按分数加权合并，输出更稳的状态" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 560 250" role="img" aria-label="传感器融合示意：多路观测各自带不确定度，按分数加权合并，输出更稳的状态" xmlns="http://www.w3.org/2000/svg" data-layout="chart">
   <defs>
     <marker id="sensor-fusion-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
       <path d="M0 0 L10 5 L0 10 z" fill="#1f7a8c" />
@@ -7,34 +7,6 @@
 
   <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">传感器融合：让各路专管擅长的时段</text>
   <text x="16" y="45" font-size="10.5" fill="#7c879d">每个传感器不只给读数，还说明自己有多不确定</text>
-
-  <circle cx="72.3" cy="62" r="10" fill="#1f7a8c" />
-  <text x="72.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
-  <rect x="16" y="78" width="112.5" height="64" rx="10" fill="#eef7f9" stroke="#c6e1e7" stroke-width="1.5" />
-  <text x="72.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">多路观测</text>
-  <text x="72.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">里程计、IMU、相机</text>
-  <line x1="130.5" y1="110" x2="152.5" y2="110" stroke="#1f7a8c" stroke-width="2" marker-end="url(#sensor-fusion-arrow)" />
-  <circle cx="210.8" cy="62" r="10" fill="#1f7a8c" />
-  <text x="210.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
-  <rect x="154.5" y="78" width="112.5" height="64" rx="10" fill="#eef7f9" stroke="#c6e1e7" stroke-width="1.5" />
-  <text x="210.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">各自打分</text>
-  <text x="210.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">带上不确定度</text>
-  <line x1="269" y1="110" x2="291" y2="110" stroke="#1f7a8c" stroke-width="2" marker-end="url(#sensor-fusion-arrow)" />
-  <circle cx="349.3" cy="62" r="10" fill="#1f7a8c" />
-  <text x="349.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
-  <rect x="293" y="78" width="112.5" height="64" rx="10" fill="#eef7f9" stroke="#c6e1e7" stroke-width="1.5" />
-  <text x="349.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">加权合并</text>
-  <text x="349.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">按分数加权合并</text>
-  <line x1="407.5" y1="110" x2="429.5" y2="110" stroke="#1f7a8c" stroke-width="2" marker-end="url(#sensor-fusion-arrow)" />
-  <circle cx="487.8" cy="62" r="10" fill="#1f7a8c" />
-  <text x="487.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
-  <rect x="431.5" y="78" width="112.5" height="64" rx="10" fill="#eef7f9" stroke="#c6e1e7" stroke-width="1.5" />
-  <text x="487.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">状态输出</text>
-  <text x="487.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">更稳的位置与姿态</text>
-
-  <rect x="16" y="152" width="528" height="62" rx="10" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
-  <text x="30" y="174" font-size="11.5" font-weight="700" fill="#145260">融合的前提</text>
-  <text x="30" y="193" font-size="10.5" fill="#4c5770">每个传感器都要如实给出不确定度，权重标错就会一路错到底。</text>
-  <text x="30" y="209" font-size="10.5" fill="#4c5770">它救不了坏传感器，但一份冗余就是一层安全垫。</text>
+<line x1="60" y1="196" x2="342" y2="196" stroke="#1f7a8c" stroke-width="1.8" marker-end="url(#sensor-fusion-arrow)" /><line x1="60" y1="196" x2="60" y2="74" stroke="#1f7a8c" stroke-width="1.8" marker-end="url(#sensor-fusion-arrow)" /><text x="336" y="212" font-size="10.5" fill="#7c879d" text-anchor="end">噪声比 σ₂/σ₁</text><text x="60" y="66" font-size="10.5" fill="#7c879d">融合权重 w</text><path d="M 64 97.8 C 65.1 100, 68.5 107, 70.8 110.8 C 73.1 114.5, 75.3 117.5, 77.6 120.4 C 79.9 123.2, 82.1 125.6, 84.4 127.8 C 86.7 130, 88.9 131.9, 91.2 133.7 C 93.5 135.5, 95.7 137, 98 138.5 C 100.3 140, 102.5 141.3, 104.8 142.5 C 107.1 143.7, 109.3 144.8, 111.6 145.9 C 113.9 146.9, 116.1 147.8, 118.4 148.7 C 120.7 149.6, 122.9 150.4, 125.2 151.2 C 127.5 152, 129.7 152.7, 132 153.4 C 134.3 154.1, 136.5 154.7, 138.8 155.3 C 141.1 155.9, 143.3 156.5, 145.6 157 C 147.9 157.5, 150.1 158, 152.4 158.5 C 154.7 159, 156.9 159.4, 159.2 159.9 C 161.5 160.3, 163.7 160.7, 166 161.1 C 168.3 161.5, 170.5 161.9, 172.8 162.2 C 175.1 162.6, 177.3 162.9, 179.6 163.2 C 181.9 163.6, 184.1 163.9, 186.4 164.2 C 188.7 164.5, 190.9 164.7, 193.2 165 C 195.5 165.3, 197.7 165.6, 200 165.8 C 202.3 166.1, 204.5 166.3, 206.8 166.5 C 209.1 166.8, 211.3 167, 213.6 167.2 C 215.9 167.4, 218.1 167.7, 220.4 167.9 C 222.7 168.1, 224.9 168.3, 227.2 168.4 C 229.5 168.6, 231.7 168.8, 234 169 C 236.3 169.2, 238.5 169.3, 240.8 169.5 C 243.1 169.7, 245.3 169.8, 247.6 170 C 249.9 170.2, 252.1 170.3, 254.4 170.5 C 256.7 170.6, 258.9 170.7, 261.2 170.9 C 263.5 171, 265.7 171.2, 268 171.3 C 270.3 171.4, 272.5 171.6, 274.8 171.7 C 277.1 171.8, 279.3 171.9, 281.6 172 C 283.9 172.2, 286.1 172.3, 288.4 172.4 C 290.7 172.5, 292.9 172.6, 295.2 172.7 C 297.5 172.8, 299.7 172.9, 302 173 C 304.3 173.1, 306.5 173.2, 308.8 173.3 C 311.1 173.4, 313.3 173.5, 315.6 173.6 C 317.9 173.7, 320.1 173.8, 322.4 173.9 C 324.7 174, 326.9 174, 329.2 174.1 C 331.5 174.2, 334.9 174.3, 336 174.4" fill="none" stroke="#1f7a8c" stroke-width="2.8" /><path d="M 64 138.1 L 336 138.1" fill="none" stroke="#84b6c0" stroke-width="1.6" stroke-dasharray="4 4" /><rect x="364" y="56" width="180" height="158" rx="12" fill="#edf4f6" stroke="#cee2e6" stroke-width="1.5" /><text x="378" y="78" font-size="11.5" font-weight="700" fill="#15535f">融合的前提</text><text x="378" y="98" font-size="10.5" fill="#4c5770">每个传感器都要如实给出不确定</text><text x="378" y="113.5" font-size="10.5" fill="#4c5770">度，权重标错就会一路错到底。</text><text x="378" y="132" font-size="10.5" fill="#4c5770">它救不了坏传感器，但一份冗余</text><text x="378" y="147.5" font-size="10.5" fill="#4c5770">就是一层安全垫。</text>
   <text x="16" y="238" font-size="10.5" fill="#7c879d">IMU 快而漂，里程计短时稳，卫星给绝对坐标，相机看清结构</text>
 </svg>

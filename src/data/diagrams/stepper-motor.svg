@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="步进电机示意：脉冲控制步距角、开环计数定位，过载会丢步且无报警" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 560 250" role="img" aria-label="步进电机示意：脉冲控制步距角、开环计数定位，过载会丢步且无报警" xmlns="http://www.w3.org/2000/svg" data-layout="chart">
   <defs>
     <marker id="stepper-motor-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
       <path d="M0 0 L10 5 L0 10 z" fill="#b8551f" />
@@ -7,34 +7,6 @@
 
   <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">步进电机：一个脉冲走一步</text>
   <text x="16" y="45" font-size="10.5" fill="#7c879d">位置由脉冲个数定，速度由脉冲频率定，不装编码器也能定位</text>
-
-  <circle cx="72.3" cy="62" r="10" fill="#b8551f" />
-  <text x="72.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
-  <rect x="16" y="78" width="112.5" height="64" rx="10" fill="#fdf3ec" stroke="#f2d8c5" stroke-width="1.5" />
-  <text x="72.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">发脉冲</text>
-  <text x="72.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">个数定位置</text>
-  <line x1="130.5" y1="110" x2="152.5" y2="110" stroke="#b8551f" stroke-width="2" marker-end="url(#stepper-motor-arrow)" />
-  <circle cx="210.8" cy="62" r="10" fill="#b8551f" />
-  <text x="210.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
-  <rect x="154.5" y="78" width="112.5" height="64" rx="10" fill="#fdf3ec" stroke="#f2d8c5" stroke-width="1.5" />
-  <text x="210.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">步距角</text>
-  <text x="210.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">混合式 1.8°</text>
-  <line x1="269" y1="110" x2="291" y2="110" stroke="#b8551f" stroke-width="2" marker-end="url(#stepper-motor-arrow)" />
-  <circle cx="349.3" cy="62" r="10" fill="#b8551f" />
-  <text x="349.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
-  <rect x="293" y="78" width="112.5" height="64" rx="10" fill="#fdf3ec" stroke="#f2d8c5" stroke-width="1.5" />
-  <text x="349.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">开环计数</text>
-  <text x="349.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">不装编码器</text>
-  <line x1="407.5" y1="110" x2="429.5" y2="110" stroke="#b8551f" stroke-width="2" marker-end="url(#stepper-motor-arrow)" />
-  <circle cx="487.8" cy="62" r="10" fill="#b8551f" />
-  <text x="487.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
-  <rect x="431.5" y="78" width="112.5" height="64" rx="10" fill="#fdf3ec" stroke="#f2d8c5" stroke-width="1.5" />
-  <text x="487.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">丢步风险</text>
-  <text x="487.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">过载就掉步</text>
-
-  <rect x="16" y="152" width="528" height="62" rx="10" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
-  <text x="30" y="174" font-size="11.5" font-weight="700" fill="#7d3a12">短板出在开环</text>
-  <text x="30" y="193" font-size="10.5" fill="#4c5770">负载太重或加速太猛，转子跟不上磁场就丢步，控制器毫不知情。</text>
-  <text x="30" y="209" font-size="10.5" fill="#4c5770">断电后保持力消失，轴能被手推动，上电得先回零。</text>
+<line x1="60" y1="196" x2="342" y2="196" stroke="#b8551f" stroke-width="1.8" marker-end="url(#stepper-motor-arrow)" /><line x1="60" y1="196" x2="60" y2="74" stroke="#b8551f" stroke-width="1.8" marker-end="url(#stepper-motor-arrow)" /><text x="336" y="212" font-size="10.5" fill="#7c879d" text-anchor="end">脉冲数</text><text x="60" y="66" font-size="10.5" fill="#7c879d">转子角度</text><circle cx="77.6" cy="171.9" r="2.8" fill="#b8551f" /><circle cx="116.5" cy="158.4" r="2.8" fill="#b8551f" /><circle cx="155.3" cy="144.9" r="2.8" fill="#b8551f" /><circle cx="194.2" cy="131.3" r="2.8" fill="#b8551f" /><circle cx="233" cy="117.8" r="2.8" fill="#b8551f" /><circle cx="271.9" cy="104.3" r="2.8" fill="#b8551f" /><circle cx="310.7" cy="90.8" r="2.8" fill="#b8551f" /><path d="M 64 185.4 L 77.6 185.4 L 77.6 171.9 L 102.9 171.9 L 116.5 171.9 L 116.5 158.4 L 141.7 158.4 L 155.3 158.4 L 155.3 144.9 L 180.6 144.9 L 194.2 144.9 L 194.2 131.3 L 219.4 131.3 L 233 131.3 L 233 117.8 L 258.3 117.8 L 271.9 117.8 L 271.9 104.3 L 297.1 104.3 L 310.7 104.3 L 310.7 90.8 L 336 90.8" fill="none" stroke="#b8551f" stroke-width="2.4" /><rect x="364" y="56" width="180" height="158" rx="12" fill="#f9f1ed" stroke="#efdace" stroke-width="1.5" /><text x="378" y="78" font-size="11.5" font-weight="700" fill="#7d3a15">短板出在开环</text><text x="378" y="98" font-size="10.5" fill="#4c5770">负载太重或加速太猛，转子跟不</text><text x="378" y="113.5" font-size="10.5" fill="#4c5770">上磁场就丢步，控制器毫不知情</text><text x="378" y="129" font-size="10.5" fill="#4c5770">。</text><text x="378" y="147.5" font-size="10.5" fill="#4c5770">断电后保持力消失，轴能被手推</text><text x="378" y="163" font-size="10.5" fill="#4c5770">动，上电得先回零。</text>
   <text x="16" y="238" font-size="10.5" fill="#7c879d">加速度留余量、开工先回零，是成本最低的保险</text>
 </svg>

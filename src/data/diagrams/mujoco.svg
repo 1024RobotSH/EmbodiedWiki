@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="MuJoCo 流程：MJCF 模型描述质量与关节，约束求解算接触力，时间步进推进状态" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 560 250" role="img" aria-label="MuJoCo 流程：MJCF 模型描述质量与关节，约束求解算接触力，时间步进推进状态" xmlns="http://www.w3.org/2000/svg" data-layout="chart">
   <defs>
     <marker id="mujoco-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
       <path d="M0 0 L10 5 L0 10 z" fill="#2f7f6f" />
@@ -7,34 +7,6 @@
 
   <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">MuJoCo：为接触而生的物理引擎</text>
   <text x="16" y="45" font-size="10.5" fill="#7c879d">把关节、接触与约束写进统一方程，算得准也跑得快</text>
-
-  <circle cx="72.3" cy="62" r="10" fill="#2f7f6f" />
-  <text x="72.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
-  <rect x="16" y="78" width="112.5" height="64" rx="10" fill="#eef7f3" stroke="#c9e4db" stroke-width="1.5" />
-  <text x="72.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">MJCF 模型</text>
-  <text x="72.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">写清质量与关节</text>
-  <line x1="130.5" y1="110" x2="152.5" y2="110" stroke="#2f7f6f" stroke-width="2" marker-end="url(#mujoco-arrow)" />
-  <circle cx="210.8" cy="62" r="10" fill="#2f7f6f" />
-  <text x="210.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
-  <rect x="154.5" y="78" width="112.5" height="64" rx="10" fill="#eef7f3" stroke="#c9e4db" stroke-width="1.5" />
-  <text x="210.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">约束求解</text>
-  <text x="210.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">接触关节一起解</text>
-  <line x1="269" y1="110" x2="291" y2="110" stroke="#2f7f6f" stroke-width="2" marker-end="url(#mujoco-arrow)" />
-  <circle cx="349.3" cy="62" r="10" fill="#2f7f6f" />
-  <text x="349.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
-  <rect x="293" y="78" width="112.5" height="64" rx="10" fill="#eef7f3" stroke="#c9e4db" stroke-width="1.5" />
-  <text x="349.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">接触力</text>
-  <text x="349.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">算清法向与摩擦</text>
-  <line x1="407.5" y1="110" x2="429.5" y2="110" stroke="#2f7f6f" stroke-width="2" marker-end="url(#mujoco-arrow)" />
-  <circle cx="487.8" cy="62" r="10" fill="#2f7f6f" />
-  <text x="487.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
-  <rect x="431.5" y="78" width="112.5" height="64" rx="10" fill="#eef7f3" stroke="#c9e4db" stroke-width="1.5" />
-  <text x="487.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">时间步进</text>
-  <text x="487.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">积分出下一时刻状态</text>
-
-  <rect x="16" y="152" width="528" height="62" rx="10" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
-  <text x="30" y="174" font-size="11.5" font-weight="700" fill="#1d5a4d">参数不能随手抄</text>
-  <text x="30" y="193" font-size="10.5" fill="#4c5770">质量、惯量、碰撞几何、摩擦系数，一样都不能少。</text>
-  <text x="30" y="209" font-size="10.5" fill="#4c5770">参数随手抄一组过来，给出的答案现实中站不住。</text>
+<line x1="60" y1="196" x2="342" y2="196" stroke="#2f7f6f" stroke-width="1.8" marker-end="url(#mujoco-arrow)" /><line x1="60" y1="196" x2="60" y2="74" stroke="#2f7f6f" stroke-width="1.8" marker-end="url(#mujoco-arrow)" /><text x="336" y="212" font-size="10.5" fill="#7c879d" text-anchor="end">穿透深度 d</text><text x="60" y="66" font-size="10.5" fill="#7c879d">接触力 F</text><path d="M 64 187.6 C 65.1 186.8, 68.5 184.6, 70.8 183.1 C 73.1 181.6, 75.3 180.1, 77.6 178.6 C 79.9 177.1, 82.1 175.6, 84.4 174.1 C 86.7 172.6, 88.9 171.1, 91.2 169.6 C 93.5 168.1, 95.7 166.6, 98 165.1 C 100.3 163.5, 102.5 162, 104.8 160.5 C 107.1 159, 109.3 157.5, 111.6 156 C 113.9 154.5, 116.1 153, 118.4 151.5 C 120.7 150, 122.9 148.5, 125.2 147 C 127.5 145.5, 129.7 144, 132 142.5 C 134.3 141, 136.5 139.5, 138.8 138 C 141.1 136.5, 143.3 135, 145.6 133.5 C 147.9 132, 150.1 130.5, 152.4 129 C 154.7 127.5, 156.9 126, 159.2 124.5 C 161.5 123, 163.7 121.5, 166 120 C 168.3 118.4, 170.5 116.9, 172.8 115.4 C 175.1 113.9, 177.3 112.4, 179.6 110.9 C 181.9 109.4, 184.1 107.3, 186.4 106.4 C 188.7 105.6, 190.9 106, 193.2 105.8 C 195.5 105.6, 197.7 105.4, 200 105.2 C 202.3 105, 204.5 104.7, 206.8 104.5 C 209.1 104.3, 211.3 104.1, 213.6 103.9 C 215.9 103.7, 218.1 103.5, 220.4 103.3 C 222.7 103.1, 224.9 102.8, 227.2 102.6 C 229.5 102.4, 231.7 102.2, 234 102 C 236.3 101.8, 238.5 101.6, 240.8 101.4 C 243.1 101.2, 245.3 101, 247.6 100.8 C 249.9 100.5, 252.1 100.3, 254.4 100.1 C 256.7 99.9, 258.9 99.7, 261.2 99.5 C 263.5 99.3, 265.7 99.1, 268 98.9 C 270.3 98.7, 272.5 98.4, 274.8 98.2 C 277.1 98, 279.3 97.8, 281.6 97.6 C 283.9 97.4, 286.1 97.2, 288.4 97 C 290.7 96.8, 292.9 96.5, 295.2 96.3 C 297.5 96.1, 299.7 95.9, 302 95.7 C 304.3 95.5, 306.5 95.3, 308.8 95.1 C 311.1 94.9, 313.3 94.7, 315.6 94.5 C 317.9 94.2, 320.1 94, 322.4 93.8 C 324.7 93.6, 326.9 93.4, 329.2 93.2 C 331.5 93, 334.9 92.7, 336 92.6" fill="none" stroke="#2f7f6f" stroke-width="2.8" /><path d="M 186.4 186.5 C 186.4 170.6, 186.4 106.8, 186.4 90.8" fill="none" stroke="#8db9b0" stroke-width="1.6" stroke-dasharray="4 4" /><rect x="364" y="56" width="180" height="158" rx="12" fill="#eef5f3" stroke="#d1e3df" stroke-width="1.5" /><text x="378" y="78" font-size="11.5" font-weight="700" fill="#20564b">参数不能随手抄</text><text x="378" y="98" font-size="10.5" fill="#4c5770">质量、惯量、碰撞几何、摩擦系</text><text x="378" y="113.5" font-size="10.5" fill="#4c5770">数，一样都不能少。</text><text x="378" y="132" font-size="10.5" fill="#4c5770">参数随手抄一组过来，给出的答</text><text x="378" y="147.5" font-size="10.5" fill="#4c5770">案现实中站不住。</text>
   <text x="16" y="238" font-size="10.5" fill="#7c879d">它只是物理计算库，没有场景编辑器，也没有照片级画面</text>
 </svg>

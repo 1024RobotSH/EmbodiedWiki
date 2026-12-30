@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="强化学习流程：观察状态、策略选动作、环境给奖励与新状态、更新策略提高回报" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 560 250" role="img" aria-label="强化学习流程：观察状态、策略选动作、环境给奖励与新状态、更新策略提高回报" xmlns="http://www.w3.org/2000/svg" data-layout="loop">
   <defs>
     <marker id="reinforcement-learning-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
       <path d="M0 0 L10 5 L0 10 z" fill="#a63a6b" />
@@ -7,34 +7,6 @@
 
   <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">强化学习：在试错里学动作</text>
   <text x="16" y="45" font-size="10.5" fill="#7c879d">没有标准答案，只有环境给的奖励，靠反复试错把回报做大</text>
-
-  <circle cx="72.3" cy="62" r="10" fill="#a63a6b" />
-  <text x="72.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
-  <rect x="16" y="78" width="112.5" height="64" rx="10" fill="#fbf0f5" stroke="#eed3e0" stroke-width="1.5" />
-  <text x="72.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">状态</text>
-  <text x="72.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">看到的环境信息</text>
-  <line x1="130.5" y1="110" x2="152.5" y2="110" stroke="#a63a6b" stroke-width="2" marker-end="url(#reinforcement-learning-arrow)" />
-  <circle cx="210.8" cy="62" r="10" fill="#a63a6b" />
-  <text x="210.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
-  <rect x="154.5" y="78" width="112.5" height="64" rx="10" fill="#fbf0f5" stroke="#eed3e0" stroke-width="1.5" />
-  <text x="210.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">策略选动作</text>
-  <text x="210.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">按策略挑下一步</text>
-  <line x1="269" y1="110" x2="291" y2="110" stroke="#a63a6b" stroke-width="2" marker-end="url(#reinforcement-learning-arrow)" />
-  <circle cx="349.3" cy="62" r="10" fill="#a63a6b" />
-  <text x="349.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
-  <rect x="293" y="78" width="112.5" height="64" rx="10" fill="#fbf0f5" stroke="#eed3e0" stroke-width="1.5" />
-  <text x="349.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">环境给奖励</text>
-  <text x="349.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">新状态与得分</text>
-  <line x1="407.5" y1="110" x2="429.5" y2="110" stroke="#a63a6b" stroke-width="2" marker-end="url(#reinforcement-learning-arrow)" />
-  <circle cx="487.8" cy="62" r="10" fill="#a63a6b" />
-  <text x="487.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
-  <rect x="431.5" y="78" width="112.5" height="64" rx="10" fill="#fbf0f5" stroke="#eed3e0" stroke-width="1.5" />
-  <text x="487.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">更新策略</text>
-  <text x="487.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">高回报动作更常出</text>
-
-  <rect x="16" y="152" width="528" height="62" rx="10" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
-  <text x="30" y="174" font-size="11.5" font-weight="700" fill="#742544">慢且贵</text>
-  <text x="30" y="193" font-size="10.5" fill="#4c5770">得在环境里试成千上万次，真机上试错会把设备摔坏。</text>
-  <text x="30" y="209" font-size="10.5" fill="#4c5770">常见做法是先在高保真仿真里练，再用域随机化迁移到真机。</text>
+<rect x="16" y="56" width="160" height="52" rx="10" fill="#f8eff3" stroke="#ebd4de" stroke-width="1.5" /><circle cx="36" cy="74" r="9" fill="#a63a6b" /><text x="36" y="77.5" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">1</text><text x="50" y="78" font-size="11.5" font-weight="700" fill="#161d2e">状态</text><text x="28" y="97" font-size="10.5" fill="#4c5770">看到的环境信息</text><rect x="192" y="56" width="160" height="52" rx="10" fill="#f8eff3" stroke="#ebd4de" stroke-width="1.5" /><circle cx="212" cy="74" r="9" fill="#a63a6b" /><text x="212" y="77.5" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">2</text><text x="226" y="78" font-size="11.5" font-weight="700" fill="#161d2e">策略选动作</text><text x="204" y="97" font-size="10.5" fill="#4c5770">按策略挑下一步</text><rect x="192" y="128" width="160" height="52" rx="10" fill="#f8eff3" stroke="#ebd4de" stroke-width="1.5" /><circle cx="212" cy="146" r="9" fill="#a63a6b" /><text x="212" y="149.5" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">3</text><text x="226" y="150" font-size="11.5" font-weight="700" fill="#161d2e">环境给奖励</text><text x="204" y="169" font-size="10.5" fill="#4c5770">新状态与得分</text><rect x="16" y="128" width="160" height="52" rx="10" fill="#f8eff3" stroke="#ebd4de" stroke-width="1.5" /><circle cx="36" cy="146" r="9" fill="#a63a6b" /><text x="36" y="149.5" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">4</text><text x="50" y="150" font-size="11.5" font-weight="700" fill="#161d2e">更新策略</text><text x="28" y="169" font-size="10.5" fill="#4c5770">高回报动作更常出</text><line x1="176" y1="82" x2="192" y2="82" stroke="#a63a6b" stroke-width="2" marker-end="url(#reinforcement-learning-arrow)" /><line x1="272" y1="108" x2="272" y2="128" stroke="#a63a6b" stroke-width="2" marker-end="url(#reinforcement-learning-arrow)" /><line x1="192" y1="154" x2="176" y2="154" stroke="#a63a6b" stroke-width="2" marker-end="url(#reinforcement-learning-arrow)" /><line x1="96" y1="128" x2="96" y2="108" stroke="#a63a6b" stroke-width="2" marker-end="url(#reinforcement-learning-arrow)" /><text x="184" y="122" font-size="10.5" fill="#712749" text-anchor="middle">闭环：每步结果喂回下一步</text><rect x="364" y="56" width="180" height="158" rx="12" fill="#f8eff3" stroke="#ebd4de" stroke-width="1.5" /><text x="378" y="78" font-size="11.5" font-weight="700" fill="#712749">慢且贵</text><text x="378" y="98" font-size="10.5" fill="#4c5770">得在环境里试成千上万次，真机</text><text x="378" y="113.5" font-size="10.5" fill="#4c5770">上试错会把设备摔坏。</text><text x="378" y="132" font-size="10.5" fill="#4c5770">常见做法是先在高保真仿真里练</text><text x="378" y="147.5" font-size="10.5" fill="#4c5770">，再用域随机化迁移到真机。</text>
   <text x="16" y="238" font-size="10.5" fill="#7c879d">人只判断结果好坏，中间每一步该怎么做要它自己试出来</text>
 </svg>

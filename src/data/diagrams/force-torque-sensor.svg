@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="力/力矩传感器示意：弹性体受力求形变，应变片电阻变化经电桥放大并解耦成六维力" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 560 250" role="img" aria-label="力/力矩传感器示意：弹性体受力求形变，应变片电阻变化经电桥放大并解耦成六维力" xmlns="http://www.w3.org/2000/svg" data-layout="cutaway">
   <defs>
     <marker id="force-torque-sensor-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
       <path d="M0 0 L10 5 L0 10 z" fill="#1f7a8c" />
@@ -7,34 +7,6 @@
 
   <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">力/力矩传感器：摸到六个数</text>
   <text x="16" y="45" font-size="10.5" fill="#7c879d">三个方向的力加三个方向的力矩，让机器人知道碰得多重</text>
-
-  <circle cx="72.3" cy="62" r="10" fill="#1f7a8c" />
-  <text x="72.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
-  <rect x="16" y="78" width="112.5" height="64" rx="10" fill="#eef7f9" stroke="#c6e1e7" stroke-width="1.5" />
-  <text x="72.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">弹性体变形</text>
-  <text x="72.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">受力先微小形变</text>
-  <line x1="130.5" y1="110" x2="152.5" y2="110" stroke="#1f7a8c" stroke-width="2" marker-end="url(#force-torque-sensor-arrow)" />
-  <circle cx="210.8" cy="62" r="10" fill="#1f7a8c" />
-  <text x="210.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
-  <rect x="154.5" y="78" width="112.5" height="64" rx="10" fill="#eef7f9" stroke="#c6e1e7" stroke-width="1.5" />
-  <text x="210.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">应变片</text>
-  <text x="210.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">电阻随形变改变</text>
-  <line x1="269" y1="110" x2="291" y2="110" stroke="#1f7a8c" stroke-width="2" marker-end="url(#force-torque-sensor-arrow)" />
-  <circle cx="349.3" cy="62" r="10" fill="#1f7a8c" />
-  <text x="349.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
-  <rect x="293" y="78" width="112.5" height="64" rx="10" fill="#eef7f9" stroke="#c6e1e7" stroke-width="1.5" />
-  <text x="349.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">电桥放大</text>
-  <text x="349.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">把微小变化放大</text>
-  <line x1="407.5" y1="110" x2="429.5" y2="110" stroke="#1f7a8c" stroke-width="2" marker-end="url(#force-torque-sensor-arrow)" />
-  <circle cx="487.8" cy="62" r="10" fill="#1f7a8c" />
-  <text x="487.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
-  <rect x="431.5" y="78" width="112.5" height="64" rx="10" fill="#eef7f9" stroke="#c6e1e7" stroke-width="1.5" />
-  <text x="487.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">六维解耦</text>
-  <text x="487.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">解出三力三矩</text>
-
-  <rect x="16" y="152" width="528" height="62" rx="10" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
-  <text x="30" y="174" font-size="11.5" font-weight="700" fill="#145260">它和触觉怎么分工</text>
-  <text x="30" y="193" font-size="10.5" fill="#4c5770">触觉传感器看接触面上的分布，管「哪里碰」。</text>
-  <text x="30" y="209" font-size="10.5" fill="#4c5770">力传感器测整条传动链的合力，管「碰得多重」。</text>
+<rect x="196" y="58" width="168" height="96" rx="14" fill="#edf4f6" stroke="#cee2e6" stroke-width="1.5" /><circle cx="267" cy="94" r="5.2" fill="#1f7a8c" stroke="#1f7a8c" stroke-width="1.5" /><path d="M 267 81 A 13 13 0 0 1 267 107" fill="none" stroke="#1f7a8c" stroke-width="3" /><path d="M 267 73.4 A 20.6 20.6 0 0 1 267 114.6" fill="none" stroke="#1f7a8c" stroke-width="3" /><text x="280" y="140" font-size="10.5" font-weight="700" fill="#15535f" text-anchor="middle">力/力矩传感器</text><text x="16" y="72" font-size="11.5" font-weight="700" fill="#161d2e">弹性体变形</text><text x="16" y="88" font-size="10.5" fill="#4c5770">受力先微小形变</text><path d="M 97.5 68.5 C 121.5 68.5, 168 82, 196 82" fill="none" stroke="#1f7a8c" stroke-width="1.6" marker-end="url(#force-torque-sensor-arrow)" /><text x="16" y="140" font-size="11.5" font-weight="700" fill="#161d2e">应变片</text><text x="16" y="156" font-size="10.5" fill="#4c5770">电阻随形变改变</text><path d="M 97.5 136.5 C 121.5 136.5, 168 128, 196 128" fill="none" stroke="#1f7a8c" stroke-width="1.6" marker-end="url(#force-torque-sensor-arrow)" /><text x="384" y="72" font-size="11.5" font-weight="700" fill="#161d2e">电桥放大</text><text x="384" y="88" font-size="10.5" fill="#4c5770">把微小变化放大</text><path d="M 364 82 C 392 82, 352 68.5, 376 68.5" fill="none" stroke="#1f7a8c" stroke-width="1.6" marker-end="url(#force-torque-sensor-arrow)" /><text x="384" y="140" font-size="11.5" font-weight="700" fill="#161d2e">六维解耦</text><text x="384" y="156" font-size="10.5" fill="#4c5770">解出三力三矩</text><path d="M 364 128 C 392 128, 352 136.5, 376 136.5" fill="none" stroke="#1f7a8c" stroke-width="1.6" marker-end="url(#force-torque-sensor-arrow)" /><rect x="16" y="166" width="528" height="62" rx="10" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" /><text x="30" y="188" font-size="11.5" font-weight="700" fill="#15535f">它和触觉怎么分工</text><text x="30" y="205" font-size="10.5" fill="#4c5770">触觉传感器看接触面上的分布，管「哪里碰」。</text><text x="30" y="220" font-size="10.5" fill="#4c5770">力传感器测整条传动链的合力，管「碰得多重」。</text>
   <text x="16" y="238" font-size="10.5" fill="#7c879d">常见六维传感器分辨率 0.1 N 量级，采样能到 1 kHz</text>
 </svg>

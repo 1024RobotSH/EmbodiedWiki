@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="RGB 相机示意：镜头聚光、感光阵列记光强、彩色滤波还原红绿蓝三通道像素" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 560 250" role="img" aria-label="RGB 相机示意：镜头聚光、感光阵列记光强、彩色滤波还原红绿蓝三通道像素" xmlns="http://www.w3.org/2000/svg" data-layout="cutaway">
   <defs>
     <marker id="rgb-camera-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
       <path d="M0 0 L10 5 L0 10 z" fill="#1f7a8c" />
@@ -7,34 +7,6 @@
 
   <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">RGB 相机：把光变成彩色像素</text>
   <text x="16" y="45" font-size="10.5" fill="#7c879d">镜头聚光、感光阵列记强度、滤色阵列还原颜色</text>
-
-  <circle cx="72.3" cy="62" r="10" fill="#1f7a8c" />
-  <text x="72.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
-  <rect x="16" y="78" width="112.5" height="64" rx="10" fill="#eef7f9" stroke="#c6e1e7" stroke-width="1.5" />
-  <text x="72.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">镜头聚光</text>
-  <text x="72.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">把场景成像到芯片</text>
-  <line x1="130.5" y1="110" x2="152.5" y2="110" stroke="#1f7a8c" stroke-width="2" marker-end="url(#rgb-camera-arrow)" />
-  <circle cx="210.8" cy="62" r="10" fill="#1f7a8c" />
-  <text x="210.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
-  <rect x="154.5" y="78" width="112.5" height="64" rx="10" fill="#eef7f9" stroke="#c6e1e7" stroke-width="1.5" />
-  <text x="210.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">感光阵列</text>
-  <text x="210.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">每格记一个光强</text>
-  <line x1="269" y1="110" x2="291" y2="110" stroke="#1f7a8c" stroke-width="2" marker-end="url(#rgb-camera-arrow)" />
-  <circle cx="349.3" cy="62" r="10" fill="#1f7a8c" />
-  <text x="349.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
-  <rect x="293" y="78" width="112.5" height="64" rx="10" fill="#eef7f9" stroke="#c6e1e7" stroke-width="1.5" />
-  <text x="349.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">彩色滤波</text>
-  <text x="349.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">红绿蓝三通道</text>
-  <line x1="407.5" y1="110" x2="429.5" y2="110" stroke="#1f7a8c" stroke-width="2" marker-end="url(#rgb-camera-arrow)" />
-  <circle cx="487.8" cy="62" r="10" fill="#1f7a8c" />
-  <text x="487.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
-  <rect x="431.5" y="78" width="112.5" height="64" rx="10" fill="#eef7f9" stroke="#c6e1e7" stroke-width="1.5" />
-  <text x="487.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">像素矩阵</text>
-  <text x="487.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">一张二维彩色图</text>
-
-  <rect x="16" y="152" width="528" height="62" rx="10" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
-  <text x="30" y="174" font-size="11.5" font-weight="700" fill="#145260">拿到图之后缺什么</text>
-  <text x="30" y="193" font-size="10.5" fill="#4c5770">单张图没有绝对尺度，大而远和小而近，在像素上一模一样。</text>
-  <text x="30" y="209" font-size="10.5" fill="#4c5770">所以相机很少单干，通常配深度相机或激光雷达补距离。</text>
+<rect x="196" y="58" width="168" height="96" rx="14" fill="#edf4f6" stroke="#cee2e6" stroke-width="1.5" /><rect x="257.3" y="81" width="45.5" height="28.2" rx="5.4" fill="none" stroke="#1f7a8c" stroke-width="3" /><circle cx="280" cy="95.1" r="8.7" fill="none" stroke="#1f7a8c" stroke-width="1.5" /><rect x="271.3" y="74.9" width="13" height="6.5" rx="2.2" fill="#1f7a8c" /><text x="280" y="140" font-size="10.5" font-weight="700" fill="#15535f" text-anchor="middle">RGB 相机</text><text x="16" y="72" font-size="11.5" font-weight="700" fill="#161d2e">镜头聚光</text><text x="16" y="88" font-size="10.5" fill="#4c5770">把场景成像到芯片</text><path d="M 108 68.5 C 132 68.5, 168 82, 196 82" fill="none" stroke="#1f7a8c" stroke-width="1.6" marker-end="url(#rgb-camera-arrow)" /><text x="16" y="140" font-size="11.5" font-weight="700" fill="#161d2e">感光阵列</text><text x="16" y="156" font-size="10.5" fill="#4c5770">每格记一个光强</text><path d="M 97.5 136.5 C 121.5 136.5, 168 128, 196 128" fill="none" stroke="#1f7a8c" stroke-width="1.6" marker-end="url(#rgb-camera-arrow)" /><text x="384" y="72" font-size="11.5" font-weight="700" fill="#161d2e">彩色滤波</text><text x="384" y="88" font-size="10.5" fill="#4c5770">红绿蓝三通道</text><path d="M 364 82 C 392 82, 352 68.5, 376 68.5" fill="none" stroke="#1f7a8c" stroke-width="1.6" marker-end="url(#rgb-camera-arrow)" /><text x="384" y="140" font-size="11.5" font-weight="700" fill="#161d2e">像素矩阵</text><text x="384" y="156" font-size="10.5" fill="#4c5770">一张二维彩色图</text><path d="M 364 128 C 392 128, 352 136.5, 376 136.5" fill="none" stroke="#1f7a8c" stroke-width="1.6" marker-end="url(#rgb-camera-arrow)" /><rect x="16" y="166" width="528" height="62" rx="10" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" /><text x="30" y="188" font-size="11.5" font-weight="700" fill="#15535f">拿到图之后缺什么</text><text x="30" y="205" font-size="10.5" fill="#4c5770">单张图没有绝对尺度，大而远和小而近，在像素上一模一样。</text><text x="30" y="220" font-size="10.5" fill="#4c5770">所以相机很少单干，通常配深度相机或激光雷达补距离。</text>
   <text x="16" y="238" font-size="10.5" fill="#7c879d">颜色和纹理是分辨材质、认标识最便宜的一路信息</text>
 </svg>

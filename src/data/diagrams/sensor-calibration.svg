@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="传感器标定示意：摆棋盘格、多姿态采集、最小二乘求解内参外参、检查重投影误差" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 560 250" role="img" aria-label="传感器标定示意：摆棋盘格、多姿态采集、最小二乘求解内参外参、检查重投影误差" xmlns="http://www.w3.org/2000/svg" data-layout="timeline">
   <defs>
     <marker id="sensor-calibration-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
       <path d="M0 0 L10 5 L0 10 z" fill="#1f7a8c" />
@@ -7,34 +7,6 @@
 
   <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">传感器标定：先看标准答案</text>
   <text x="16" y="45" font-size="10.5" fill="#7c879d">动手干活之前，量出每个传感器自己的偏差和彼此的安装关系</text>
-
-  <circle cx="72.3" cy="62" r="10" fill="#1f7a8c" />
-  <text x="72.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
-  <rect x="16" y="78" width="112.5" height="64" rx="10" fill="#eef7f9" stroke="#c6e1e7" stroke-width="1.5" />
-  <text x="72.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">摆标准答案</text>
-  <text x="72.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">已知尺寸的棋盘格</text>
-  <line x1="130.5" y1="110" x2="152.5" y2="110" stroke="#1f7a8c" stroke-width="2" marker-end="url(#sensor-calibration-arrow)" />
-  <circle cx="210.8" cy="62" r="10" fill="#1f7a8c" />
-  <text x="210.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
-  <rect x="154.5" y="78" width="112.5" height="64" rx="10" fill="#eef7f9" stroke="#c6e1e7" stroke-width="1.5" />
-  <text x="210.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">多姿态采集</text>
-  <text x="210.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">换几十个角度拍</text>
-  <line x1="269" y1="110" x2="291" y2="110" stroke="#1f7a8c" stroke-width="2" marker-end="url(#sensor-calibration-arrow)" />
-  <circle cx="349.3" cy="62" r="10" fill="#1f7a8c" />
-  <text x="349.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
-  <rect x="293" y="78" width="112.5" height="64" rx="10" fill="#eef7f9" stroke="#c6e1e7" stroke-width="1.5" />
-  <text x="349.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">最小二乘求解</text>
-  <text x="349.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">解内参、畸变与外参</text>
-  <line x1="407.5" y1="110" x2="429.5" y2="110" stroke="#1f7a8c" stroke-width="2" marker-end="url(#sensor-calibration-arrow)" />
-  <circle cx="487.8" cy="62" r="10" fill="#1f7a8c" />
-  <text x="487.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
-  <rect x="431.5" y="78" width="112.5" height="64" rx="10" fill="#eef7f9" stroke="#c6e1e7" stroke-width="1.5" />
-  <text x="487.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">看重投影误差</text>
-  <text x="487.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">0.3 像素算漂亮</text>
-
-  <rect x="16" y="152" width="528" height="62" rx="10" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
-  <text x="30" y="174" font-size="11.5" font-weight="700" fill="#145260">什么时候必须重标</text>
-  <text x="30" y="193" font-size="10.5" fill="#4c5770">摔过、拆修过、换过支架，参数就不再可信，必须重来。</text>
-  <text x="30" y="209" font-size="10.5" fill="#4c5770">机器人身上好几只传感器互相牵连，换一只得重标一整组。</text>
+<line x1="44" y1="88" x2="44" y2="110" stroke="#1f7a8c" stroke-width="2" /><line x1="44" y1="130" x2="44" y2="152" stroke="#1f7a8c" stroke-width="2" /><line x1="44" y1="172" x2="44" y2="194" stroke="#1f7a8c" stroke-width="2" /><line x1="44" y1="214" x2="44" y2="224" stroke="#1f7a8c" stroke-width="2" marker-end="url(#sensor-calibration-arrow)" /><circle cx="44" cy="78" r="10" fill="#1f7a8c" /><text x="44" y="81.5" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">1</text><text x="82" y="82" font-size="11.5" font-weight="700" fill="#161d2e">摆标准答案</text><text x="196" y="82" font-size="10.5" fill="#4c5770">已知尺寸的棋盘格</text><circle cx="44" cy="120" r="10" fill="#1f7a8c" /><text x="44" y="123.5" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">2</text><text x="82" y="124" font-size="11.5" font-weight="700" fill="#161d2e">多姿态采集</text><text x="196" y="124" font-size="10.5" fill="#4c5770">换几十个角度拍</text><circle cx="44" cy="162" r="10" fill="#1f7a8c" /><text x="44" y="165.5" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">3</text><text x="82" y="166" font-size="11.5" font-weight="700" fill="#161d2e">最小二乘求解</text><text x="196" y="166" font-size="10.5" fill="#4c5770">解内参、畸变与外参</text><circle cx="44" cy="204" r="10" fill="#1f7a8c" /><text x="44" y="207.5" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">4</text><rect x="59" y="200" width="14" height="8.7" rx="1.7" fill="none" stroke="#1f7a8c" stroke-width="1.8" /><circle cx="66" cy="204.3" r="2.7" fill="none" stroke="#1f7a8c" stroke-width="1.5" /><rect x="63.3" y="198.1" width="4" height="2" rx="0.7" fill="#1f7a8c" /><text x="82" y="208" font-size="11.5" font-weight="700" fill="#161d2e">看重投影误差</text><text x="196" y="208" font-size="10.5" fill="#4c5770">0.3 像素算漂亮</text><rect x="364" y="56" width="180" height="158" rx="12" fill="#edf4f6" stroke="#cee2e6" stroke-width="1.5" /><text x="378" y="78" font-size="11.5" font-weight="700" fill="#15535f">什么时候必须重标</text><text x="378" y="98" font-size="10.5" fill="#4c5770">摔过、拆修过、换过支架，参数</text><text x="378" y="113.5" font-size="10.5" fill="#4c5770">就不再可信，必须重来。</text><text x="378" y="132" font-size="10.5" fill="#4c5770">机器人身上好几只传感器互相牵</text><text x="378" y="147.5" font-size="10.5" fill="#4c5770">连，换一只得重标一整组。</text>
   <text x="16" y="238" font-size="10.5" fill="#7c879d">不标的后果：测距偏、里程计漂、SLAM 建图扭曲</text>
 </svg>

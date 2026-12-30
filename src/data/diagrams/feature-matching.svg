@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="特征匹配流程：提取关键点与描述子、最近邻匹配加比值检验、RANSAC 剔除几何外点" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 560 250" role="img" aria-label="特征匹配流程：提取关键点与描述子、最近邻匹配加比值检验、RANSAC 剔除几何外点" xmlns="http://www.w3.org/2000/svg" data-layout="flow">
   <defs>
     <marker id="feature-matching-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
       <path d="M0 0 L10 5 L0 10 z" fill="#5b4fc4" />
@@ -7,34 +7,6 @@
 
   <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">特征匹配：认出两张图里的同一个点</text>
   <text x="16" y="45" font-size="10.5" fill="#7c879d">关键点加描述子，再把几何上说不通的配对剔掉</text>
-
-  <circle cx="72.3" cy="62" r="10" fill="#5b4fc4" />
-  <text x="72.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
-  <rect x="16" y="78" width="112.5" height="64" rx="10" fill="#f1effc" stroke="#d5d0f0" stroke-width="1.5" />
-  <text x="72.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">关键点</text>
-  <text x="72.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">角点与纹理交汇处</text>
-  <line x1="130.5" y1="110" x2="152.5" y2="110" stroke="#5b4fc4" stroke-width="2" marker-end="url(#feature-matching-arrow)" />
-  <circle cx="210.8" cy="62" r="10" fill="#5b4fc4" />
-  <text x="210.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
-  <rect x="154.5" y="78" width="112.5" height="64" rx="10" fill="#f1effc" stroke="#d5d0f0" stroke-width="1.5" />
-  <text x="210.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">描述子</text>
-  <text x="210.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">每个点一串数字</text>
-  <line x1="269" y1="110" x2="291" y2="110" stroke="#5b4fc4" stroke-width="2" marker-end="url(#feature-matching-arrow)" />
-  <circle cx="349.3" cy="62" r="10" fill="#5b4fc4" />
-  <text x="349.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
-  <rect x="293" y="78" width="112.5" height="64" rx="10" fill="#f1effc" stroke="#d5d0f0" stroke-width="1.5" />
-  <text x="349.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">最近邻匹配</text>
-  <text x="349.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">比值与交叉检验筛</text>
-  <line x1="407.5" y1="110" x2="429.5" y2="110" stroke="#5b4fc4" stroke-width="2" marker-end="url(#feature-matching-arrow)" />
-  <circle cx="487.8" cy="62" r="10" fill="#5b4fc4" />
-  <text x="487.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
-  <rect x="431.5" y="78" width="112.5" height="64" rx="10" fill="#f1effc" stroke="#d5d0f0" stroke-width="1.5" />
-  <text x="487.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">RANSAC</text>
-  <text x="487.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">剔掉几何外点</text>
-
-  <rect x="16" y="152" width="528" height="62" rx="10" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
-  <text x="30" y="174" font-size="11.5" font-weight="700" fill="#3b318f">纯色墙面是死穴</text>
-  <text x="30" y="193" font-size="10.5" fill="#4c5770">整面瓷砖墙匹配下来，五百个配对里内点可能只剩两成。</text>
-  <text x="30" y="209" font-size="10.5" fill="#4c5770">其余全是长得一模一样的砖缝，靠几何约束也救不回来。</text>
+<circle cx="72.3" cy="62" r="10" fill="#5b4fc4" /><text x="72.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">1</text><rect x="16" y="76" width="112.5" height="68" rx="10" fill="#f2f1fa" stroke="#dbd8f2" stroke-width="1.5" /><text x="72.3" y="108" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">关键点</text><text x="72.3" y="127" font-size="10.5" fill="#4c5770" text-anchor="middle">角点与纹理交汇处</text><line x1="131" y1="110" x2="151.5" y2="110" stroke="#5b4fc4" stroke-width="2" marker-end="url(#feature-matching-arrow)" /><circle cx="210.8" cy="62" r="10" fill="#5b4fc4" /><text x="210.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">2</text><rect x="154.5" y="76" width="112.5" height="68" rx="10" fill="#f2f1fa" stroke="#dbd8f2" stroke-width="1.5" /><text x="210.8" y="108" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">描述子</text><text x="210.8" y="127" font-size="10.5" fill="#4c5770" text-anchor="middle">每个点一串数字</text><line x1="269.5" y1="110" x2="290" y2="110" stroke="#5b4fc4" stroke-width="2" marker-end="url(#feature-matching-arrow)" /><circle cx="349.3" cy="62" r="10" fill="#5b4fc4" /><text x="349.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">3</text><rect x="293" y="76" width="112.5" height="68" rx="10" fill="#f2f1fa" stroke="#dbd8f2" stroke-width="1.5" /><text x="349.3" y="108" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">最近邻匹配</text><text x="349.3" y="127" font-size="10.5" fill="#4c5770" text-anchor="middle">比值与交叉检验筛</text><line x1="408" y1="110" x2="428.5" y2="110" stroke="#5b4fc4" stroke-width="2" marker-end="url(#feature-matching-arrow)" /><circle cx="487.8" cy="62" r="10" fill="#3e3685" /><text x="487.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">4</text><rect x="431.5" y="76" width="112.5" height="68" rx="10" fill="#5b4fc4" stroke="#5b4fc4" stroke-width="1.5" /><text x="487.8" y="108" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">RANSAC</text><text x="487.8" y="127" font-size="10.5" fill="#f0f2fc" text-anchor="middle">剔掉几何外点</text><rect x="16" y="152" width="528" height="62" rx="10" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" /><text x="30" y="175" font-size="11.5" font-weight="700" fill="#3e3685">纯色墙面是死穴</text><text x="30" y="194" font-size="10.5" fill="#4c5770">整面瓷砖墙匹配下来，五百个配对里内点可能只剩两成。</text><text x="30" y="210" font-size="10.5" fill="#4c5770">其余全是长得一模一样的砖缝，靠几何约束也救不回来。</text>
   <text x="16" y="238" font-size="10.5" fill="#7c879d">少了这层对应，单张图的像素既给不出运动，也立不起三维</text>
 </svg>

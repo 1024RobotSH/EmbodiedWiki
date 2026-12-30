@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="目标检测流程：候选区域、特征提取、分类与边框回归、非极大抑制筛掉重叠框" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 560 250" role="img" aria-label="目标检测流程：候选区域、特征提取、分类与边框回归、非极大抑制筛掉重叠框" xmlns="http://www.w3.org/2000/svg" data-layout="flow">
   <defs>
     <marker id="object-detection-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
       <path d="M0 0 L10 5 L0 10 z" fill="#5b4fc4" />
@@ -7,34 +7,6 @@
 
   <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">目标检测：框出在哪，再说是什么</text>
   <text x="16" y="45" font-size="10.5" fill="#7c879d">一张图里多个目标，每个都要位置框、类别和置信度</text>
-
-  <circle cx="72.3" cy="62" r="10" fill="#5b4fc4" />
-  <text x="72.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
-  <rect x="16" y="78" width="112.5" height="64" rx="10" fill="#f1effc" stroke="#d5d0f0" stroke-width="1.5" />
-  <text x="72.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">候选区域</text>
-  <text x="72.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">滑窗或区域建议</text>
-  <line x1="130.5" y1="110" x2="152.5" y2="110" stroke="#5b4fc4" stroke-width="2" marker-end="url(#object-detection-arrow)" />
-  <circle cx="210.8" cy="62" r="10" fill="#5b4fc4" />
-  <text x="210.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
-  <rect x="154.5" y="78" width="112.5" height="64" rx="10" fill="#f1effc" stroke="#d5d0f0" stroke-width="1.5" />
-  <text x="210.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">特征提取</text>
-  <text x="210.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">逐块过主干网络</text>
-  <line x1="269" y1="110" x2="291" y2="110" stroke="#5b4fc4" stroke-width="2" marker-end="url(#object-detection-arrow)" />
-  <circle cx="349.3" cy="62" r="10" fill="#5b4fc4" />
-  <text x="349.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
-  <rect x="293" y="78" width="112.5" height="64" rx="10" fill="#f1effc" stroke="#d5d0f0" stroke-width="1.5" />
-  <text x="349.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">分类加回归</text>
-  <text x="349.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">类别与边框偏移</text>
-  <line x1="407.5" y1="110" x2="429.5" y2="110" stroke="#5b4fc4" stroke-width="2" marker-end="url(#object-detection-arrow)" />
-  <circle cx="487.8" cy="62" r="10" fill="#5b4fc4" />
-  <text x="487.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
-  <rect x="431.5" y="78" width="112.5" height="64" rx="10" fill="#f1effc" stroke="#d5d0f0" stroke-width="1.5" />
-  <text x="487.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">非极大抑制</text>
-  <text x="487.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">重叠框只留最高分</text>
-
-  <rect x="16" y="152" width="528" height="62" rx="10" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
-  <text x="30" y="174" font-size="11.5" font-weight="700" fill="#3b318f">后处理很关键</text>
-  <text x="30" y="193" font-size="10.5" fill="#4c5770">同一目标会吐出十几个重叠框，NMS 按交并比阈值合并。</text>
-  <text x="30" y="209" font-size="10.5" fill="#4c5770">阈值太松框叠在一起，太紧则小目标与遮挡目标先被删掉。</text>
+<circle cx="72.3" cy="62" r="10" fill="#5b4fc4" /><text x="72.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">1</text><rect x="16" y="76" width="112.5" height="68" rx="10" fill="#f2f1fa" stroke="#dbd8f2" stroke-width="1.5" /><text x="72.3" y="108" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">候选区域</text><text x="72.3" y="127" font-size="10.5" fill="#4c5770" text-anchor="middle">滑窗或区域建议</text><line x1="131" y1="110" x2="151.5" y2="110" stroke="#5b4fc4" stroke-width="2" marker-end="url(#object-detection-arrow)" /><circle cx="210.8" cy="62" r="10" fill="#5b4fc4" /><text x="210.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">2</text><rect x="154.5" y="76" width="112.5" height="68" rx="10" fill="#f2f1fa" stroke="#dbd8f2" stroke-width="1.5" /><text x="210.8" y="108" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">特征提取</text><text x="210.8" y="127" font-size="10.5" fill="#4c5770" text-anchor="middle">逐块过主干网络</text><line x1="269.5" y1="110" x2="290" y2="110" stroke="#5b4fc4" stroke-width="2" marker-end="url(#object-detection-arrow)" /><circle cx="349.3" cy="62" r="10" fill="#5b4fc4" /><text x="349.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">3</text><rect x="293" y="76" width="112.5" height="68" rx="10" fill="#f2f1fa" stroke="#dbd8f2" stroke-width="1.5" /><text x="349.3" y="108" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">分类加回归</text><text x="349.3" y="127" font-size="10.5" fill="#4c5770" text-anchor="middle">类别与边框偏移</text><line x1="408" y1="110" x2="428.5" y2="110" stroke="#5b4fc4" stroke-width="2" marker-end="url(#object-detection-arrow)" /><circle cx="487.8" cy="62" r="10" fill="#3e3685" /><text x="487.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">4</text><rect x="431.5" y="76" width="112.5" height="68" rx="10" fill="#5b4fc4" stroke="#5b4fc4" stroke-width="1.5" /><text x="487.8" y="108" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">非极大抑制</text><text x="487.8" y="127" font-size="10.5" fill="#f0f2fc" text-anchor="middle">重叠框只留最高分</text><rect x="16" y="152" width="528" height="62" rx="10" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" /><text x="30" y="175" font-size="11.5" font-weight="700" fill="#3e3685">后处理很关键</text><text x="30" y="194" font-size="10.5" fill="#4c5770">同一目标会吐出十几个重叠框，NMS 按交并比阈值合并。</text><text x="30" y="210" font-size="10.5" fill="#4c5770">阈值太松框叠在一起，太紧则小目标与遮挡目标先被删掉。</text>
   <text x="16" y="238" font-size="10.5" fill="#7c879d">测的是图像坐标，要抓取还得靠深度与位姿估计</text>
 </svg>
