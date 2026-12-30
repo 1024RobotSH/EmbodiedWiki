@@ -1,0 +1,37 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="提示工程对比：随手一问信息不足，结构化提示写清角色、格式、示例与步骤" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="prompt-engineering-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#7a3fb8" />
+    </marker>
+  </defs>
+
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">提示工程：把话说明白</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">同一个模型，问法不同，答案质量能差出一大截</text>
+
+  <rect x="16" y="60" width="252" height="124" rx="12" fill="#f5effc" stroke="#e0d0f2" stroke-width="1.5" />
+  <text x="142" y="84" font-size="13" font-weight="700" fill="#552a82" text-anchor="middle">随手一问</text>
+  <line x1="28" y1="94" x2="256" y2="94" stroke="#e0d0f2" stroke-width="1.5" />
+  <circle cx="32" cy="109.8" r="2.5" fill="#7a3fb8" />
+  <text x="42" y="113" font-size="11" fill="#4c5770">只给一句话，没上下文</text>
+  <circle cx="32" cy="129.8" r="2.5" fill="#7a3fb8" />
+  <text x="42" y="133" font-size="11" fill="#4c5770">没说要什么格式</text>
+  <circle cx="32" cy="149.8" r="2.5" fill="#7a3fb8" />
+  <text x="42" y="153" font-size="11" fill="#4c5770">没给例子，模型猜意图</text>
+  <circle cx="32" cy="169.8" r="2.5" fill="#7a3fb8" />
+  <text x="42" y="173" font-size="11" fill="#4c5770">答偏了也不知道为什么</text>
+  <rect x="292" y="60" width="252" height="124" rx="12" fill="#f5effc" stroke="#e0d0f2" stroke-width="1.5" />
+  <text x="418" y="84" font-size="13" font-weight="700" fill="#552a82" text-anchor="middle">结构化提示</text>
+  <line x1="304" y1="94" x2="532" y2="94" stroke="#e0d0f2" stroke-width="1.5" />
+  <circle cx="308" cy="109.8" r="2.5" fill="#7a3fb8" />
+  <text x="318" y="113" font-size="11" fill="#4c5770">先给角色与任务边界</text>
+  <circle cx="308" cy="129.8" r="2.5" fill="#7a3fb8" />
+  <text x="318" y="133" font-size="11" fill="#4c5770">列清输出格式与约束</text>
+  <circle cx="308" cy="149.8" r="2.5" fill="#7a3fb8" />
+  <text x="318" y="153" font-size="11" fill="#4c5770">给一两个示例对齐风格</text>
+  <circle cx="308" cy="169.8" r="2.5" fill="#7a3fb8" />
+  <text x="318" y="173" font-size="11" fill="#4c5770">要求分步思考再下结论</text>
+
+  <rect x="16" y="196" width="528" height="26" rx="9" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
+  <text x="280" y="213" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">把任务、约束、示例和输出格式写清，稳定性立刻上来</text>
+  <text x="16" y="238" font-size="10.5" fill="#7c879d">复杂任务拆步骤、给工具、要求引用来源，比堆形容词管用</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="检索增强生成流程：文档切块、向量检索、拼进上下文、带依据作答" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="rag-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#7a3fb8" />
+    </marker>
+  </defs>
+
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">检索增强生成：先查资料再回答</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">模型参数里的知识会过时，把外部文档塞进上下文补上依据</text>
+
+  <circle cx="72.3" cy="62" r="10" fill="#7a3fb8" />
+  <text x="72.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <rect x="16" y="78" width="112.5" height="64" rx="10" fill="#f5effc" stroke="#e0d0f2" stroke-width="1.5" />
+  <text x="72.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">文档切块</text>
+  <text x="72.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">按段切成小块</text>
+  <line x1="130.5" y1="110" x2="152.5" y2="110" stroke="#7a3fb8" stroke-width="2" marker-end="url(#rag-arrow)" />
+  <circle cx="210.8" cy="62" r="10" fill="#7a3fb8" />
+  <text x="210.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <rect x="154.5" y="78" width="112.5" height="64" rx="10" fill="#f5effc" stroke="#e0d0f2" stroke-width="1.5" />
+  <text x="210.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">向量检索</text>
+  <text x="210.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">按相似度找回相关块</text>
+  <line x1="269" y1="110" x2="291" y2="110" stroke="#7a3fb8" stroke-width="2" marker-end="url(#rag-arrow)" />
+  <circle cx="349.3" cy="62" r="10" fill="#7a3fb8" />
+  <text x="349.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+  <rect x="293" y="78" width="112.5" height="64" rx="10" fill="#f5effc" stroke="#e0d0f2" stroke-width="1.5" />
+  <text x="349.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">拼进上下文</text>
+  <text x="349.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">问题加检索结果</text>
+  <line x1="407.5" y1="110" x2="429.5" y2="110" stroke="#7a3fb8" stroke-width="2" marker-end="url(#rag-arrow)" />
+  <circle cx="487.8" cy="62" r="10" fill="#7a3fb8" />
+  <text x="487.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+  <rect x="431.5" y="78" width="112.5" height="64" rx="10" fill="#f5effc" stroke="#e0d0f2" stroke-width="1.5" />
+  <text x="487.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">带依据作答</text>
+  <text x="487.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">答案附出处可核对</text>
+
+  <rect x="16" y="152" width="528" height="62" rx="10" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
+  <text x="30" y="174" font-size="11.5" font-weight="700" fill="#552a82">检索不好就白搭</text>
+  <text x="30" y="193" font-size="10.5" fill="#4c5770">切块太大，检索结果塞不进上下文；切得太碎，一句话被拆散丢语义。</text>
+  <text x="30" y="209" font-size="10.5" fill="#4c5770">召回错了，模型再强也只能照着错材料答。</text>
+  <text x="16" y="238" font-size="10.5" fill="#7c879d">它治的是知识过时与幻觉，不负责让模型变聪明</text>
+</svg>

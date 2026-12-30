@@ -1,0 +1,32 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="深度相机三类方案：结构光投图案、ToF 测往返时间、双目算视差，输出带距离的像素" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="depth-camera-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1f7a8c" />
+    </marker>
+  </defs>
+
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">深度相机：一次交出带距离的稠密图</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">中近距离内，每个像素既有颜色，也有到相机的距离</text>
+
+  <rect x="16" y="79" width="330" height="32" rx="9" fill="#eef7f9" stroke="#c6e1e7" stroke-width="1.5" />
+  <rect x="16" y="79" width="4" height="32" rx="2" fill="#1f7a8c" />
+  <text x="30" y="100" font-size="12" font-weight="700" fill="#161d2e">结构光</text>
+  <text x="336" y="100" font-size="10.5" fill="#4c5770" text-anchor="end">投已知图案，看它怎么扭曲</text>
+  <rect x="16" y="119" width="330" height="32" rx="9" fill="#eef7f9" stroke="#c6e1e7" stroke-width="1.5" />
+  <rect x="16" y="119" width="4" height="32" rx="2" fill="#1f7a8c" />
+  <text x="30" y="140" font-size="12" font-weight="700" fill="#161d2e">飞行时间 ToF</text>
+  <text x="336" y="140" font-size="10.5" fill="#4c5770" text-anchor="end">测光往返跑了多久</text>
+  <rect x="16" y="159" width="330" height="32" rx="9" fill="#eef7f9" stroke="#c6e1e7" stroke-width="1.5" />
+  <rect x="16" y="159" width="4" height="32" rx="2" fill="#1f7a8c" />
+  <text x="30" y="180" font-size="12" font-weight="700" fill="#161d2e">双目立体</text>
+  <text x="336" y="180" font-size="10.5" fill="#4c5770" text-anchor="end">左右两张图算视差</text>
+
+  <rect x="362" y="56" width="182" height="158" rx="12" fill="#eef7f9" stroke="#c6e1e7" stroke-width="1.5" />
+  <text x="376" y="80" font-size="12" font-weight="700" fill="#161d2e">玻璃与黑亮件</text>
+  <line x1="376" y1="90" x2="530" y2="90" stroke="#c6e1e7" stroke-width="1.5" />
+  <text x="376" y="114" font-size="11" fill="#4c5770">玻璃把光放走，没有回波</text>
+  <text x="376" y="140" font-size="11" fill="#4c5770">黑亮面把光镜面弹开</text>
+  <text x="376" y="166" font-size="11" fill="#4c5770">深度图成片发黑留空洞</text>
+  <text x="376" y="192" font-size="11" fill="#4c5770">别把空洞当成距离为零</text>
+  <text x="16" y="238" font-size="10.5" fill="#7c879d">强光下或超出近距范围，精度和量程都要打折扣</text>
+</svg>

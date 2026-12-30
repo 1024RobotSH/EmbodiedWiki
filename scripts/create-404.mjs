@@ -5,7 +5,12 @@ import { dirname, resolve } from 'node:path'
 const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const output = resolve(projectRoot, 'dist')
 const indexPath = resolve(output, 'index.html')
-const html = await readFile(indexPath, 'utf8')
+const sourceHtml = await readFile(indexPath, 'utf8')
+// 首页已预渲染出静态内容；404 回退页只保留空挂载点，由前端路由渲染未找到页。
+const html = sourceHtml.replace(
+  /<div id="root">[\s\S]*<\/div>(\s*)(?=<\/body>)/,
+  '<div id="root"></div>$1',
+)
 const moduleScript = html.match(/<script\b[^>]*\bsrc="([^"]+)"/i)
 
 if (!moduleScript) {

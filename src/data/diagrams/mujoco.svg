@@ -1,0 +1,40 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="MuJoCo 流程：MJCF 模型描述质量与关节，约束求解算接触力，时间步进推进状态" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="mujoco-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2f7f6f" />
+    </marker>
+  </defs>
+
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">MuJoCo：为接触而生的物理引擎</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">把关节、接触与约束写进统一方程，算得准也跑得快</text>
+
+  <circle cx="72.3" cy="62" r="10" fill="#2f7f6f" />
+  <text x="72.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <rect x="16" y="78" width="112.5" height="64" rx="10" fill="#eef7f3" stroke="#c9e4db" stroke-width="1.5" />
+  <text x="72.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">MJCF 模型</text>
+  <text x="72.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">写清质量与关节</text>
+  <line x1="130.5" y1="110" x2="152.5" y2="110" stroke="#2f7f6f" stroke-width="2" marker-end="url(#mujoco-arrow)" />
+  <circle cx="210.8" cy="62" r="10" fill="#2f7f6f" />
+  <text x="210.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <rect x="154.5" y="78" width="112.5" height="64" rx="10" fill="#eef7f3" stroke="#c9e4db" stroke-width="1.5" />
+  <text x="210.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">约束求解</text>
+  <text x="210.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">接触关节一起解</text>
+  <line x1="269" y1="110" x2="291" y2="110" stroke="#2f7f6f" stroke-width="2" marker-end="url(#mujoco-arrow)" />
+  <circle cx="349.3" cy="62" r="10" fill="#2f7f6f" />
+  <text x="349.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+  <rect x="293" y="78" width="112.5" height="64" rx="10" fill="#eef7f3" stroke="#c9e4db" stroke-width="1.5" />
+  <text x="349.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">接触力</text>
+  <text x="349.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">算清法向与摩擦</text>
+  <line x1="407.5" y1="110" x2="429.5" y2="110" stroke="#2f7f6f" stroke-width="2" marker-end="url(#mujoco-arrow)" />
+  <circle cx="487.8" cy="62" r="10" fill="#2f7f6f" />
+  <text x="487.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+  <rect x="431.5" y="78" width="112.5" height="64" rx="10" fill="#eef7f3" stroke="#c9e4db" stroke-width="1.5" />
+  <text x="487.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">时间步进</text>
+  <text x="487.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">积分出下一时刻状态</text>
+
+  <rect x="16" y="152" width="528" height="62" rx="10" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
+  <text x="30" y="174" font-size="11.5" font-weight="700" fill="#1d5a4d">参数不能随手抄</text>
+  <text x="30" y="193" font-size="10.5" fill="#4c5770">质量、惯量、碰撞几何、摩擦系数，一样都不能少。</text>
+  <text x="30" y="209" font-size="10.5" fill="#4c5770">参数随手抄一组过来，给出的答案现实中站不住。</text>
+  <text x="16" y="238" font-size="10.5" fill="#7c879d">它只是物理计算库，没有场景编辑器，也没有照片级画面</text>
+</svg>

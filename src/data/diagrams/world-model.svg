@@ -1,0 +1,40 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="世界模型示意：观测加动作预测下一状态，多步推演后挑选动作执行" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="world-model-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#7a3fb8" />
+    </marker>
+  </defs>
+
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">世界模型：在脑子里先推演一遍</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">学一个「给定观测和动作，预测未来状态」的模型，用来规划与想象训练</text>
+
+  <circle cx="72.3" cy="62" r="10" fill="#7a3fb8" />
+  <text x="72.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <rect x="16" y="78" width="112.5" height="64" rx="10" fill="#f5effc" stroke="#e0d0f2" stroke-width="1.5" />
+  <text x="72.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">观测加动作</text>
+  <text x="72.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">当前状态与打算</text>
+  <line x1="130.5" y1="110" x2="152.5" y2="110" stroke="#7a3fb8" stroke-width="2" marker-end="url(#world-model-arrow)" />
+  <circle cx="210.8" cy="62" r="10" fill="#7a3fb8" />
+  <text x="210.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <rect x="154.5" y="78" width="112.5" height="64" rx="10" fill="#f5effc" stroke="#e0d0f2" stroke-width="1.5" />
+  <text x="210.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">预测下一状态</text>
+  <text x="210.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">想象会发生什么</text>
+  <line x1="269" y1="110" x2="291" y2="110" stroke="#7a3fb8" stroke-width="2" marker-end="url(#world-model-arrow)" />
+  <circle cx="349.3" cy="62" r="10" fill="#7a3fb8" />
+  <text x="349.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+  <rect x="293" y="78" width="112.5" height="64" rx="10" fill="#f5effc" stroke="#e0d0f2" stroke-width="1.5" />
+  <text x="349.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">多步推演</text>
+  <text x="349.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">沿候选动作滚动想象</text>
+  <line x1="407.5" y1="110" x2="429.5" y2="110" stroke="#7a3fb8" stroke-width="2" marker-end="url(#world-model-arrow)" />
+  <circle cx="487.8" cy="62" r="10" fill="#7a3fb8" />
+  <text x="487.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+  <rect x="431.5" y="78" width="112.5" height="64" rx="10" fill="#f5effc" stroke="#e0d0f2" stroke-width="1.5" />
+  <text x="487.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">挑动作执行</text>
+  <text x="487.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">选回报最高的那条</text>
+
+  <rect x="16" y="152" width="528" height="62" rx="10" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
+  <text x="30" y="174" font-size="11.5" font-weight="700" fill="#552a82">误差会滚动放大</text>
+  <text x="30" y="193" font-size="10.5" fill="#4c5770">单步预测看着准，滚动十几步就偏得离谱，规划跟着走歪。</text>
+  <text x="30" y="209" font-size="10.5" fill="#4c5770">救法是短视野推演、定期用真实观测校正。</text>
+  <text x="16" y="238" font-size="10.5" fill="#7c879d">它让机器人在动手前先试错，仿真、规划与数据生成都用得上</text>
+</svg>

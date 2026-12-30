@@ -1,0 +1,40 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="矩阵示意：数字排成行列，经过线性变换、矩阵乘向量与矩阵复合完成任务" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="matrix-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#4f46b8" />
+    </marker>
+  </defs>
+
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">矩阵：一台变换机器</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">数字排成行列，进去一组数，出来另一组数</text>
+
+  <circle cx="72.3" cy="62" r="10" fill="#4f46b8" />
+  <text x="72.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <rect x="16" y="78" width="112.5" height="64" rx="10" fill="#f2f1fb" stroke="#d3d0ef" stroke-width="1.5" />
+  <text x="72.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">排成数表</text>
+  <text x="72.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">行与列各司其职</text>
+  <line x1="130.5" y1="110" x2="152.5" y2="110" stroke="#4f46b8" stroke-width="2" marker-end="url(#matrix-arrow)" />
+  <circle cx="210.8" cy="62" r="10" fill="#4f46b8" />
+  <text x="210.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <rect x="154.5" y="78" width="112.5" height="64" rx="10" fill="#f2f1fb" stroke="#d3d0ef" stroke-width="1.5" />
+  <text x="210.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">线性变换</text>
+  <text x="210.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">输入翻倍输出翻倍</text>
+  <line x1="269" y1="110" x2="291" y2="110" stroke="#4f46b8" stroke-width="2" marker-end="url(#matrix-arrow)" />
+  <circle cx="349.3" cy="62" r="10" fill="#4f46b8" />
+  <text x="349.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+  <rect x="293" y="78" width="112.5" height="64" rx="10" fill="#f2f1fb" stroke="#d3d0ef" stroke-width="1.5" />
+  <text x="349.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">矩阵乘向量</text>
+  <text x="349.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">一次变换作用</text>
+  <line x1="407.5" y1="110" x2="429.5" y2="110" stroke="#4f46b8" stroke-width="2" marker-end="url(#matrix-arrow)" />
+  <circle cx="487.8" cy="62" r="10" fill="#4f46b8" />
+  <text x="487.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+  <rect x="431.5" y="78" width="112.5" height="64" rx="10" fill="#f2f1fb" stroke="#d3d0ef" stroke-width="1.5" />
+  <text x="487.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">矩阵乘矩阵</text>
+  <text x="487.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">两步合成一步</text>
+
+  <rect x="16" y="152" width="528" height="62" rx="10" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
+  <text x="30" y="174" font-size="11.5" font-weight="700" fill="#352f80">上手先看三件事</text>
+  <text x="30" y="193" font-size="10.5" fill="#4c5770">先盯住行和列各代表什么，再按执行顺序把变换乘起来，最后检查乘的顺序。</text>
+  <text x="30" y="209" font-size="10.5" fill="#4c5770">AB 和 BA 通常不是一回事，顺序错了结果就不同。</text>
+  <text x="16" y="238" font-size="10.5" fill="#7c879d">向量是被变换的对象，矩阵是变换本身</text>
+</svg>

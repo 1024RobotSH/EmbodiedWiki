@@ -1,0 +1,36 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="Isaac Sim 结构示意：USD 场景、PhysX 物理、渲染与传感器、并行环境四层仿真平台" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="isaac-sim-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2f7f6f" />
+    </marker>
+  </defs>
+
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">Isaac Sim：带渲染的机器人仿真平台</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">在 Omniverse 上搭的仿真平台，物理、渲染与传感器仿真放进同一个场景</text>
+
+  <rect x="16" y="59" width="330" height="32" rx="9" fill="#eef7f3" stroke="#c9e4db" stroke-width="1.5" />
+  <rect x="16" y="59" width="4" height="32" rx="2" fill="#2f7f6f" />
+  <text x="30" y="80" font-size="12" font-weight="700" fill="#161d2e">USD 场景</text>
+  <text x="336" y="80" font-size="10.5" fill="#4c5770" text-anchor="end">统一描述资产与场景</text>
+  <rect x="16" y="99" width="330" height="32" rx="9" fill="#eef7f3" stroke="#c9e4db" stroke-width="1.5" />
+  <rect x="16" y="99" width="4" height="32" rx="2" fill="#2f7f6f" />
+  <text x="30" y="120" font-size="12" font-weight="700" fill="#161d2e">物理引擎</text>
+  <text x="336" y="120" font-size="10.5" fill="#4c5770" text-anchor="end">PhysX 算碰撞与摩擦</text>
+  <rect x="16" y="139" width="330" height="32" rx="9" fill="#eef7f3" stroke="#c9e4db" stroke-width="1.5" />
+  <rect x="16" y="139" width="4" height="32" rx="2" fill="#2f7f6f" />
+  <text x="30" y="160" font-size="12" font-weight="700" fill="#161d2e">渲染与传感器</text>
+  <text x="336" y="160" font-size="10.5" fill="#4c5770" text-anchor="end">光线追踪、相机与雷达</text>
+  <rect x="16" y="179" width="330" height="32" rx="9" fill="#eef7f3" stroke="#c9e4db" stroke-width="1.5" />
+  <rect x="16" y="179" width="4" height="32" rx="2" fill="#2f7f6f" />
+  <text x="30" y="200" font-size="12" font-weight="700" fill="#161d2e">并行环境</text>
+  <text x="336" y="200" font-size="10.5" fill="#4c5770" text-anchor="end">一张卡同时开几千个</text>
+
+  <rect x="362" y="56" width="182" height="158" rx="12" fill="#eef7f3" stroke="#c9e4db" stroke-width="1.5" />
+  <text x="376" y="80" font-size="12" font-weight="700" fill="#161d2e">显存先撞墙</text>
+  <line x1="376" y1="90" x2="530" y2="90" stroke="#c9e4db" stroke-width="1.5" />
+  <text x="376" y="114" font-size="11" fill="#4c5770">单卡环境数不是越多越好</text>
+  <text x="376" y="140" font-size="11" fill="#4c5770">显存满了单步反而变慢</text>
+  <text x="376" y="166" font-size="11" fill="#4c5770">先删看不见的碰撞体</text>
+  <text x="376" y="192" font-size="11" fill="#4c5770">压纹理，再逐档加环境</text>
+  <text x="16" y="238" font-size="10.5" fill="#7c879d">产出的图像自带几何真值标注，可直接喂给视觉训练</text>
+</svg>

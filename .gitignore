@@ -30,3 +30,5 @@ dist-ssr
 # IDE 生成的临时分享包 / 截图
 .trae-html-share-packages/
 .screenshots/
+# 本地工作记忆与调试产物
+.workbuddy/

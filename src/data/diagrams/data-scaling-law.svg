@@ -1,0 +1,25 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="数据规模定律示意：损失随数据量或算力增加沿幂律下降，并列出三条实践结论" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="data-scaling-law-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#7a3fb8" />
+    </marker>
+  </defs>
+
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">数据规模定律：多喂数据能降多少损失</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">损失随参数量、数据量、算力沿幂律下降，而且可以提前预测</text>
+
+  <line x1="64" y1="196" x2="338" y2="196" stroke="#7a3fb8" stroke-width="1.8" marker-end="url(#data-scaling-law-arrow)" />
+  <line x1="64" y1="196" x2="64" y2="76" stroke="#7a3fb8" stroke-width="1.8" marker-end="url(#data-scaling-law-arrow)" />
+  <path d="M 78 88 C 140 122, 200 152, 332 168" fill="none" stroke="#7a3fb8" stroke-width="3" />
+  <text x="70" y="64" font-size="10.5" fill="#7c879d">损失</text>
+  <text x="340" y="216" font-size="10.5" fill="#7c879d" text-anchor="end">数据量或算力（对数刻度）</text>
+
+  <rect x="362" y="56" width="182" height="158" rx="12" fill="#f5effc" stroke="#e0d0f2" stroke-width="1.5" />
+  <text x="376" y="80" font-size="12" font-weight="700" fill="#161d2e">三条实践结论</text>
+  <line x1="376" y1="90" x2="530" y2="90" stroke="#e0d0f2" stroke-width="1.5" />
+  <text x="376" y="114" font-size="11" fill="#4c5770">幂律可外推，开训前能估价</text>
+  <text x="376" y="140" font-size="11" fill="#4c5770">参数与数据要同步涨</text>
+  <text x="376" y="166" font-size="11" fill="#4c5770">多样性比重复条数更值钱</text>
+  <text x="376" y="192" font-size="11" fill="#4c5770">真机数据贵，先换场景</text>
+  <text x="16" y="238" font-size="10.5" fill="#7c879d">小规模实验拟合曲线，就能把大模型的钱花在刀刃上</text>
+</svg>

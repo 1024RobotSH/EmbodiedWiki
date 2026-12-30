@@ -1,0 +1,40 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="霍尔传感器示意：电流与磁场产生霍尔电压，开关型翻转电平，三片判扇区换相" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="hall-sensor-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#b8551f" />
+    </marker>
+  </defs>
+
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">霍尔传感器：用磁场开关电路</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">通着电流的薄片旁放块磁铁，两侧冒出的电压就是霍尔效应</text>
+
+  <circle cx="72.3" cy="62" r="10" fill="#b8551f" />
+  <text x="72.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <rect x="16" y="78" width="112.5" height="64" rx="10" fill="#fdf3ec" stroke="#f2d8c5" stroke-width="1.5" />
+  <text x="72.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">通电流加磁场</text>
+  <text x="72.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">电荷被推向一边</text>
+  <line x1="130.5" y1="110" x2="152.5" y2="110" stroke="#b8551f" stroke-width="2" marker-end="url(#hall-sensor-arrow)" />
+  <circle cx="210.8" cy="62" r="10" fill="#b8551f" />
+  <text x="210.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <rect x="154.5" y="78" width="112.5" height="64" rx="10" fill="#fdf3ec" stroke="#f2d8c5" stroke-width="1.5" />
+  <text x="210.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">霍尔电压</text>
+  <text x="210.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">大小随磁场变</text>
+  <line x1="269" y1="110" x2="291" y2="110" stroke="#b8551f" stroke-width="2" marker-end="url(#hall-sensor-arrow)" />
+  <circle cx="349.3" cy="62" r="10" fill="#b8551f" />
+  <text x="349.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+  <rect x="293" y="78" width="112.5" height="64" rx="10" fill="#fdf3ec" stroke="#f2d8c5" stroke-width="1.5" />
+  <text x="349.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">开关或线性</text>
+  <text x="349.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">翻转电平或连续读数</text>
+  <line x1="407.5" y1="110" x2="429.5" y2="110" stroke="#b8551f" stroke-width="2" marker-end="url(#hall-sensor-arrow)" />
+  <circle cx="487.8" cy="62" r="10" fill="#b8551f" />
+  <text x="487.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+  <rect x="431.5" y="78" width="112.5" height="64" rx="10" fill="#fdf3ec" stroke="#f2d8c5" stroke-width="1.5" />
+  <text x="487.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">三片判扇区</text>
+  <text x="487.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">每 60° 换一次</text>
+
+  <rect x="16" y="152" width="528" height="62" rx="10" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
+  <text x="30" y="174" font-size="11.5" font-weight="700" fill="#7d3a12">它只报扇区</text>
+  <text x="30" y="193" font-size="10.5" fill="#4c5770">三片相差 120° 装进定子，告诉驱动器该给哪两相通电。</text>
+  <text x="30" y="209" font-size="10.5" fill="#4c5770">做精密位置控制差得远，换向点还会带来转矩脉动。</text>
+  <text x="16" y="238" font-size="10.5" fill="#7c879d">没机械触点，不怕油污，只给二值或粗位置信号</text>
+</svg>

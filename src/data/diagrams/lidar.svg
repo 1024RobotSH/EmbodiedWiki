@@ -54,7 +54,7 @@
     <circle cx="414" cy="80" r="2.4" /><circle cx="378" cy="124" r="2.4" /><circle cx="414" cy="124" r="2.4" />
     <circle cx="378" cy="92" r="2.4" /><circle cx="414" cy="92" r="2.4" />
   </g>
-  <path d="M378 80 H414 M378 124 H414 M378 80 V124 M414 80 V124" fill="none" stroke="#c9d2f4" stroke-width="1" stroke-dasharray="3 3" />
+  <path d="M378 80 H414 M378 124 H414 M378 80 V124 M414 80 V124" fill="none" stroke="#d9e1f7" stroke-width="1" stroke-dasharray="3 3" />
 
   <text x="452" y="100" font-size="11" fill="#c13c4a">玻璃那段</text>
   <text x="452" y="116" font-size="11" fill="#c13c4a">空着</text>

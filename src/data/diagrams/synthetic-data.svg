@@ -1,0 +1,40 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="合成数据流程：生成场景、域随机化、自动标注真值、与真实数据混合训练" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="synthetic-data-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2f7f6f" />
+    </marker>
+  </defs>
+
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">合成数据：让仿真自动出标注</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">在仿真里生成带真值标签的图像与点云，补上真机采不到的样本</text>
+
+  <circle cx="72.3" cy="62" r="10" fill="#2f7f6f" />
+  <text x="72.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <rect x="16" y="78" width="112.5" height="64" rx="10" fill="#eef7f3" stroke="#c9e4db" stroke-width="1.5" />
+  <text x="72.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">生成场景</text>
+  <text x="72.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">随机摆放物体与相机</text>
+  <line x1="130.5" y1="110" x2="152.5" y2="110" stroke="#2f7f6f" stroke-width="2" marker-end="url(#synthetic-data-arrow)" />
+  <circle cx="210.8" cy="62" r="10" fill="#2f7f6f" />
+  <text x="210.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <rect x="154.5" y="78" width="112.5" height="64" rx="10" fill="#eef7f3" stroke="#c9e4db" stroke-width="1.5" />
+  <text x="210.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">域随机化</text>
+  <text x="210.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">光照、材质、噪声</text>
+  <line x1="269" y1="110" x2="291" y2="110" stroke="#2f7f6f" stroke-width="2" marker-end="url(#synthetic-data-arrow)" />
+  <circle cx="349.3" cy="62" r="10" fill="#2f7f6f" />
+  <text x="349.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+  <rect x="293" y="78" width="112.5" height="64" rx="10" fill="#eef7f3" stroke="#c9e4db" stroke-width="1.5" />
+  <text x="349.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">自动标注</text>
+  <text x="349.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">真值框掩码直接给</text>
+  <line x1="407.5" y1="110" x2="429.5" y2="110" stroke="#2f7f6f" stroke-width="2" marker-end="url(#synthetic-data-arrow)" />
+  <circle cx="487.8" cy="62" r="10" fill="#2f7f6f" />
+  <text x="487.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+  <rect x="431.5" y="78" width="112.5" height="64" rx="10" fill="#eef7f3" stroke="#c9e4db" stroke-width="1.5" />
+  <text x="487.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">混合训练</text>
+  <text x="487.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">按比例掺真实数据</text>
+
+  <rect x="16" y="152" width="528" height="62" rx="10" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
+  <text x="30" y="174" font-size="11.5" font-weight="700" fill="#1d5a4d">标注免费，但分布要真</text>
+  <text x="30" y="193" font-size="10.5" fill="#4c5770">仿真图像再逼真，也和真实相机有差别，纯用合成数据会掉点。</text>
+  <text x="30" y="209" font-size="10.5" fill="#4c5770">掺一部分真实数据，或用风格迁移把画面拉近现场。</text>
+  <text x="16" y="238" font-size="10.5" fill="#7c879d">稀有场景、危险工况、失败样本，是真机最难采的那一类</text>
+</svg>

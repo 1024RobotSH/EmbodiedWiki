@@ -1,0 +1,40 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="光流示意：相邻两帧按亮度恒定假设求每个像素的位移矢量，用于避障测速跟踪" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="optical-flow-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#5b4fc4" />
+    </marker>
+  </defs>
+
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">光流：看像素往哪边跑</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">相邻两帧之间，每个像素的位移场</text>
+
+  <circle cx="72.3" cy="62" r="10" fill="#5b4fc4" />
+  <text x="72.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <rect x="16" y="78" width="112.5" height="64" rx="10" fill="#f1effc" stroke="#d5d0f0" stroke-width="1.5" />
+  <text x="72.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">相邻两帧</text>
+  <text x="72.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">间隔越短越好</text>
+  <line x1="130.5" y1="110" x2="152.5" y2="110" stroke="#5b4fc4" stroke-width="2" marker-end="url(#optical-flow-arrow)" />
+  <circle cx="210.8" cy="62" r="10" fill="#5b4fc4" />
+  <text x="210.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <rect x="154.5" y="78" width="112.5" height="64" rx="10" fill="#f1effc" stroke="#d5d0f0" stroke-width="1.5" />
+  <text x="210.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">亮度恒定</text>
+  <text x="210.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">同一点亮度不变</text>
+  <line x1="269" y1="110" x2="291" y2="110" stroke="#5b4fc4" stroke-width="2" marker-end="url(#optical-flow-arrow)" />
+  <circle cx="349.3" cy="62" r="10" fill="#5b4fc4" />
+  <text x="349.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+  <rect x="293" y="78" width="112.5" height="64" rx="10" fill="#f1effc" stroke="#d5d0f0" stroke-width="1.5" />
+  <text x="349.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">求位移场</text>
+  <text x="349.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">每个像素运动矢量</text>
+  <line x1="407.5" y1="110" x2="429.5" y2="110" stroke="#5b4fc4" stroke-width="2" marker-end="url(#optical-flow-arrow)" />
+  <circle cx="487.8" cy="62" r="10" fill="#5b4fc4" />
+  <text x="487.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+  <rect x="431.5" y="78" width="112.5" height="64" rx="10" fill="#f1effc" stroke="#d5d0f0" stroke-width="1.5" />
+  <text x="487.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">速度与避障</text>
+  <text x="487.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">测速、跟踪、避障</text>
+
+  <rect x="16" y="152" width="528" height="62" rx="10" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
+  <text x="30" y="174" font-size="11.5" font-weight="700" fill="#3b318f">假设不成立就翻车</text>
+  <text x="30" y="193" font-size="10.5" fill="#4c5770">强光突变、反光表面、运动太快，都会让亮度恒定假设失效。</text>
+  <text x="30" y="209" font-size="10.5" fill="#4c5770">光流只给像素位移，要换成真实速度还得乘上深度。</text>
+  <text x="16" y="238" font-size="10.5" fill="#7c879d">稠密光流慢，实时避障多用稀疏特征点跟踪</text>
+</svg>

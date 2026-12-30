@@ -1,0 +1,40 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="向量示意：有序数组经加法合成、数乘伸缩，用勾股定理算模长与点积" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="vector-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#4f46b8" />
+    </marker>
+  </defs>
+
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">向量：大小加方向</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">一串有序的数，把位移、速度、力装进同一种数据结构</text>
+
+  <circle cx="72.3" cy="62" r="10" fill="#4f46b8" />
+  <text x="72.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <rect x="16" y="78" width="112.5" height="64" rx="10" fill="#f2f1fb" stroke="#d3d0ef" stroke-width="1.5" />
+  <text x="72.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">有序数组</text>
+  <text x="72.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">各轴分量按序排</text>
+  <line x1="130.5" y1="110" x2="152.5" y2="110" stroke="#4f46b8" stroke-width="2" marker-end="url(#vector-arrow)" />
+  <circle cx="210.8" cy="62" r="10" fill="#4f46b8" />
+  <text x="210.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <rect x="154.5" y="78" width="112.5" height="64" rx="10" fill="#f2f1fb" stroke="#d3d0ef" stroke-width="1.5" />
+  <text x="210.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">加法合成</text>
+  <text x="210.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">首尾相接成合位移</text>
+  <line x1="269" y1="110" x2="291" y2="110" stroke="#4f46b8" stroke-width="2" marker-end="url(#vector-arrow)" />
+  <circle cx="349.3" cy="62" r="10" fill="#4f46b8" />
+  <text x="349.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+  <rect x="293" y="78" width="112.5" height="64" rx="10" fill="#f2f1fb" stroke="#d3d0ef" stroke-width="1.5" />
+  <text x="349.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">数乘伸缩</text>
+  <text x="349.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">方向不变改长度</text>
+  <line x1="407.5" y1="110" x2="429.5" y2="110" stroke="#4f46b8" stroke-width="2" marker-end="url(#vector-arrow)" />
+  <circle cx="487.8" cy="62" r="10" fill="#4f46b8" />
+  <text x="487.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+  <rect x="431.5" y="78" width="112.5" height="64" rx="10" fill="#f2f1fb" stroke="#d3d0ef" stroke-width="1.5" />
+  <text x="487.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">模长与点积</text>
+  <text x="487.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">勾股与夹角</text>
+
+  <rect x="16" y="152" width="528" height="62" rx="10" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
+  <text x="30" y="174" font-size="11.5" font-weight="700" fill="#352f80">先约定，再运算</text>
+  <text x="30" y="193" font-size="10.5" fill="#4c5770">先定坐标轴和正方向，再决定写行向量还是列向量；不同坐标系的向量不能直接相加。</text>
+  <text x="30" y="209" font-size="10.5" fill="#4c5770">加法可交换可结合，有零元和相反元——向量把这套规矩拎出来共用。</text>
+  <text x="16" y="238" font-size="10.5" fill="#7c879d">箭头只是二维示意，几十维的向量照样守同一套规则</text>
+</svg>

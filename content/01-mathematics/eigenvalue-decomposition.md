@@ -30,7 +30,7 @@ sources:
 ---
 ## 一句话认识
 
-特征值分解（Eigenvalue Decomposition）干的事很朴素：把一个方阵拆成几组"方向不变"的成分。方向不变，长度变。
+**特征值分解**（Eigenvalue Decomposition）干的事很朴素：把一个方阵拆成几组"方向不变"的成分。方向不变，长度变。
 
 ## 通俗解释
 

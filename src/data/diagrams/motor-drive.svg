@@ -1,0 +1,40 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="电机驱动器示意：接收指令、功率开关通断、输出换向波形、过流过压过温保护" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="motor-drive-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#b8551f" />
+    </marker>
+  </defs>
+
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">电机驱动器：把电源切成绕组要的波形</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">接指令、切电压、管换向、带保护，它替控制器出力</text>
+
+  <circle cx="72.3" cy="62" r="10" fill="#b8551f" />
+  <text x="72.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <rect x="16" y="78" width="112.5" height="64" rx="10" fill="#fdf3ec" stroke="#f2d8c5" stroke-width="1.5" />
+  <text x="72.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">接指令</text>
+  <text x="72.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">方向速度或力矩</text>
+  <line x1="130.5" y1="110" x2="152.5" y2="110" stroke="#b8551f" stroke-width="2" marker-end="url(#motor-drive-arrow)" />
+  <circle cx="210.8" cy="62" r="10" fill="#b8551f" />
+  <text x="210.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <rect x="154.5" y="78" width="112.5" height="64" rx="10" fill="#fdf3ec" stroke="#f2d8c5" stroke-width="1.5" />
+  <text x="210.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">功率开关</text>
+  <text x="210.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">每秒开关两万次</text>
+  <line x1="269" y1="110" x2="291" y2="110" stroke="#b8551f" stroke-width="2" marker-end="url(#motor-drive-arrow)" />
+  <circle cx="349.3" cy="62" r="10" fill="#b8551f" />
+  <text x="349.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+  <rect x="293" y="78" width="112.5" height="64" rx="10" fill="#fdf3ec" stroke="#f2d8c5" stroke-width="1.5" />
+  <text x="349.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">换向波形</text>
+  <text x="349.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">三相按时序通电</text>
+  <line x1="407.5" y1="110" x2="429.5" y2="110" stroke="#b8551f" stroke-width="2" marker-end="url(#motor-drive-arrow)" />
+  <circle cx="487.8" cy="62" r="10" fill="#b8551f" />
+  <text x="487.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+  <rect x="431.5" y="78" width="112.5" height="64" rx="10" fill="#fdf3ec" stroke="#f2d8c5" stroke-width="1.5" />
+  <text x="487.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">保护关断</text>
+  <text x="487.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">过流过压过温</text>
+
+  <rect x="16" y="152" width="528" height="62" rx="10" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
+  <text x="30" y="174" font-size="11.5" font-weight="700" fill="#7d3a12">选型别按平均值挑</text>
+  <text x="30" y="193" font-size="10.5" fill="#4c5770">堵转一两秒电流就能翻倍，按平均电流挑功率管会炸。</text>
+  <text x="30" y="209" font-size="10.5" fill="#4c5770">按峰值留一倍余量，过流阈值和软件限幅各压一道。</text>
+  <text x="16" y="238" font-size="10.5" fill="#7c879d">控制器回答做什么，驱动器回答怎么出力，电源只管有多少能量</text>
+</svg>

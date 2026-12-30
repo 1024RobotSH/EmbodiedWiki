@@ -26,6 +26,8 @@ jobs:
         run: npm ci
       - name: Validate content
         run: npm run content:check
+      - name: Validate diagrams
+        run: npm run diagram:check
       - name: Typecheck
         run: npm run typecheck
       - name: Lint

@@ -6,7 +6,8 @@ import 'katex/dist/katex.min.css'
 import { Link } from 'react-router-dom'
 import Breadcrumbs from './Breadcrumbs'
 import { DIFFICULTY_LABELS, TYPE_LABELS } from '../lib/labels'
-import { articleDiagrams } from './diagrams'
+import { ERRATA_URL } from '../lib/site'
+import { useArticleDiagram } from './diagrams'
 import type { Category, KnowledgeItem } from '../types/catalog'
 
 interface ArticlePageProps {
@@ -36,7 +37,7 @@ export default function ArticlePage({
   const categoryName = categories.find((entry) => entry.id === item.category)?.name
   const charCount = articleBody.replace(/[#>*_`$~\s]/g, '').length
   const readingMinutes = Math.max(1, Math.ceil(charCount / 500))
-  const diagram = articleDiagrams[item.id]
+  const diagram = useArticleDiagram(item.id)
   const toc = [
     ...sections,
     ...(item.sources.length ? [{ title: '参考资料', id: 'sources' }] : []),
@@ -124,6 +125,13 @@ export default function ArticlePage({
               </ul>
             </section>
           )}
+          <div className="review-note" role="note">
+            <strong>审校状态说明：</strong>本文由 AI 辅助编写，尚未完成领域专家逐篇技术审校；文中参数与数值为工程示例，请以参考资料与官方文档为准。发现错误欢迎{' '}
+            <a href={ERRATA_URL} target="_blank" rel="noreferrer">
+              提交勘误
+            </a>
+            。
+          </div>
         </article>
         <aside className="sidebar">
           <div className="card side-card">

@@ -689,9 +689,10 @@
   text-wrap: balance;
 }
 
-/* 卡片摘要（知识卡）：避免末行只剩一两个字 */
+/* 卡片摘要（知识卡）：行内两端对齐，与领域卡描述一致，避免右侧留白过多 */
 .know-sum {
-  text-wrap: balance;
+  text-align: justify;
+  text-align-last: auto;
 }
 
 /* 卡片底部信息行：窄列时允许换行，避免分类名被挤出卡片 */
@@ -704,11 +705,12 @@
   white-space: normal;
 }
 
-/* 知识点卡摘要：完整显示，均衡断行，避免末行只剩几个字 */
+/* 知识点卡摘要：完整显示，行内两端对齐，避免右侧留白过多 */
 .item-sum {
   display: block;
   overflow: visible;
-  text-wrap: balance;
+  text-align: justify;
+  text-align-last: auto;
 }
 
 /* 领域卡描述：完整展示，行内两端对齐（末行按自然宽度收尾，避免字形被拉开） */
@@ -739,4 +741,38 @@
 .article-diagram figcaption strong {
   color: var(--ink-2);
   font-weight: 700;
+}
+
+/* 审校状态披露：页脚说明与文章末尾提示 */
+.footer-note {
+  flex-basis: 100%;
+  order: 10;
+  padding-top: 12px;
+  border-top: 1px dashed var(--line);
+  color: var(--ink-3);
+  line-height: 1.7;
+}
+
+.footer-note a,
+.review-note a {
+  color: var(--brand-deep);
+  font-weight: 700;
+  margin-left: 6px;
+  white-space: nowrap;
+}
+
+.review-note {
+  margin-top: 28px;
+  padding: 12px 16px;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--brand);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.72);
+  color: var(--ink-2);
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+.review-note strong {
+  color: var(--ink-1);
 }

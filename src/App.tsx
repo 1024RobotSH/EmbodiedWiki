@@ -11,8 +11,8 @@ import {
   type KeyboardEvent,
   type ReactNode,
 } from 'react'
-import Fuse, { type IFuseOptions } from 'fuse.js'
 const ArticlePage = lazy(() => import('./components/ArticlePage'))
+import { loadSearchIndex, type SearchIndex } from './lib/search'
 import Breadcrumbs from './components/Breadcrumbs'
 import HeroVisual from './components/HeroVisual'
 import {
@@ -51,6 +51,7 @@ import {
 } from 'react-router-dom'
 import { getCatalog, loadArticle } from './data/catalog'
 import { DIFFICULTY_LABELS, STATUS_LABELS, TYPE_LABELS } from './lib/labels'
+import { ERRATA_URL } from './lib/site'
 import {
   readFavorites,
   readRecent,
@@ -80,22 +81,21 @@ const CATEGORY_ICONS: Record<string, LucideIcon> = {
   simulation: MonitorPlay,
 }
 
-const SEARCH_FUSE_OPTIONS: IFuseOptions<KnowledgeItem> = {
-  ignoreLocation: true,
-  threshold: 0.38,
-  keys: [
-    { name: 'title', weight: 0.35 },
-    { name: 'english', weight: 0.25 },
-    { name: 'abbreviation', weight: 0.2 },
-    { name: 'keywords', weight: 0.15 },
-    { name: 'summary', weight: 0.05 },
-  ],
-}
-
-function usePublishedSearchIndex() {
+// 搜索索引按需加载：enabled 为 false 时不拉 Fuse.js，首屏只付文章目录的体积。
+function usePublishedSearchIndex(enabled = true) {
   const { items } = useCatalog()
   const published = useMemo(() => items.filter((item) => item.published), [items])
-  const fuse = useMemo(() => new Fuse(published, SEARCH_FUSE_OPTIONS), [published])
+  const [fuse, setFuse] = useState<SearchIndex | null>(null)
+  useEffect(() => {
+    if (!enabled) return
+    let active = true
+    loadSearchIndex(published).then((index) => {
+      if (active) setFuse(index)
+    })
+    return () => {
+      active = false
+    }
+  }, [enabled, published])
   return { published, fuse }
 }
 
@@ -228,6 +228,12 @@ function SiteLayout() {
             {items.filter((item) => item.published).length} 篇已发布
           </span>
           <span>V1.0</span>
+          <span className="footer-note">
+            内容由 AI 辅助编写，尚未完成领域专家逐篇审校；文中参数与数值请以参考资料为准。
+            <a href={ERRATA_URL} target="_blank" rel="noreferrer">
+              提交勘误 →
+            </a>
+          </span>
         </div>
       </footer>
     </div>
@@ -241,7 +247,7 @@ function NavSearch() {
   const [debouncedQuery, setDebouncedQuery] = useState('')
   const [activeIndex, setActiveIndex] = useState(-1)
   const [open, setOpen] = useState(false)
-  const { fuse } = usePublishedSearchIndex()
+  const { fuse } = usePublishedSearchIndex(open && query.trim().length > 0)
   const categoryNames = useMemo(
     () => new Map(categories.map((category) => [category.id, category.name])),
     [categories],
@@ -252,9 +258,10 @@ function NavSearch() {
     return () => window.clearTimeout(timeout)
   }, [query])
 
-  const matches = debouncedQuery
-    ? fuse.search(debouncedQuery, { limit: 8 }).map((result) => result.item)
-    : []
+  const matches =
+    fuse && debouncedQuery
+      ? fuse.search(debouncedQuery, { limit: 8 }).map((result) => result.item)
+      : []
 
   function submitSearch(searchQuery = query) {
     setOpen(false)
@@ -836,8 +843,8 @@ function SearchPage() {
   const { categories } = useCatalog()
   const [searchParams, setSearchParams] = useSearchParams()
   const query = searchParams.get('q') || ''
-  const { fuse } = usePublishedSearchIndex()
-  const results = query ? fuse.search(query).map((result) => result.item) : []
+  const { fuse } = usePublishedSearchIndex(Boolean(query))
+  const results = query && fuse ? fuse.search(query).map((result) => result.item) : []
 
   function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
@@ -871,7 +878,11 @@ function SearchPage() {
           <strong>{results.length}</strong> 篇已发布文章
         </p>
       )}
-      {results.length > 0 ? (
+      {query && !fuse ? (
+        <p className="result-meta" role="status">
+          正在加载搜索索引…
+        </p>
+      ) : results.length > 0 ? (
         <div className="result-list">
           {results.map((item) => (
             <Link

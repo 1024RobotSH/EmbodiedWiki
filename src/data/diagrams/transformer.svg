@@ -1,0 +1,36 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="Transformer 结构示意：词嵌入、自注意力、多头与前馈、多层堆叠，可整段并行计算" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="transformer-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#7a3fb8" />
+    </marker>
+  </defs>
+
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">Transformer：让每个词一次看全句</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">自注意力取代循环，位置编码补回顺序，整句可以并行算</text>
+
+  <rect x="16" y="59" width="330" height="32" rx="9" fill="#f5effc" stroke="#e0d0f2" stroke-width="1.5" />
+  <rect x="16" y="59" width="4" height="32" rx="2" fill="#7a3fb8" />
+  <text x="30" y="80" font-size="12" font-weight="700" fill="#161d2e">词嵌入</text>
+  <text x="336" y="80" font-size="10.5" fill="#4c5770" text-anchor="end">词元变成向量</text>
+  <rect x="16" y="99" width="330" height="32" rx="9" fill="#f5effc" stroke="#e0d0f2" stroke-width="1.5" />
+  <rect x="16" y="99" width="4" height="32" rx="2" fill="#7a3fb8" />
+  <text x="30" y="120" font-size="12" font-weight="700" fill="#161d2e">自注意力</text>
+  <text x="336" y="120" font-size="10.5" fill="#4c5770" text-anchor="end">每个词看全句所有词</text>
+  <rect x="16" y="139" width="330" height="32" rx="9" fill="#f5effc" stroke="#e0d0f2" stroke-width="1.5" />
+  <rect x="16" y="139" width="4" height="32" rx="2" fill="#7a3fb8" />
+  <text x="30" y="160" font-size="12" font-weight="700" fill="#161d2e">多头加前馈</text>
+  <text x="336" y="160" font-size="10.5" fill="#4c5770" text-anchor="end">多组视角再逐位变换</text>
+  <rect x="16" y="179" width="330" height="32" rx="9" fill="#f5effc" stroke="#e0d0f2" stroke-width="1.5" />
+  <rect x="16" y="179" width="4" height="32" rx="2" fill="#7a3fb8" />
+  <text x="30" y="200" font-size="12" font-weight="700" fill="#161d2e">堆叠 N 层</text>
+  <text x="336" y="200" font-size="10.5" fill="#4c5770" text-anchor="end">残差与归一化保稳定</text>
+
+  <rect x="362" y="56" width="182" height="158" rx="12" fill="#f5effc" stroke="#e0d0f2" stroke-width="1.5" />
+  <text x="376" y="80" font-size="12" font-weight="700" fill="#161d2e">为什么能取代 RNN</text>
+  <line x1="376" y1="90" x2="530" y2="90" stroke="#e0d0f2" stroke-width="1.5" />
+  <text x="376" y="114" font-size="11" fill="#4c5770">长距离依赖一步直达</text>
+  <text x="376" y="140" font-size="11" fill="#4c5770">整段可以并行训练</text>
+  <text x="376" y="166" font-size="11" fill="#4c5770">计算随长度平方涨</text>
+  <text x="376" y="192" font-size="11" fill="#4c5770">长文本推理就更慢</text>
+  <text x="16" y="238" font-size="10.5" fill="#7c879d">位置编码让模型知道谁先谁后，自注意力负责找谁和谁相关</text>
+</svg>

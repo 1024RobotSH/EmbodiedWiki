@@ -1,0 +1,36 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="URDF 结构示意：连杆、关节、惯性与质量、工具与位姿四层描述机器人模型" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="urdf-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#4558e8" />
+    </marker>
+  </defs>
+
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">URDF：一台机器人的模型源头</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">用一棵树写清连杆、关节、质量与惯性，显示、规划、仿真都读它</text>
+
+  <rect x="16" y="59" width="330" height="32" rx="9" fill="#eef1fd" stroke="#ccd6f8" stroke-width="1.5" />
+  <rect x="16" y="59" width="4" height="32" rx="2" fill="#4558e8" />
+  <text x="30" y="80" font-size="12" font-weight="700" fill="#161d2e">连杆 link</text>
+  <text x="336" y="80" font-size="10.5" fill="#4c5770" text-anchor="end">刚体尺寸与网格</text>
+  <rect x="16" y="99" width="330" height="32" rx="9" fill="#eef1fd" stroke="#ccd6f8" stroke-width="1.5" />
+  <rect x="16" y="99" width="4" height="32" rx="2" fill="#4558e8" />
+  <text x="30" y="120" font-size="12" font-weight="700" fill="#161d2e">关节 joint</text>
+  <text x="336" y="120" font-size="10.5" fill="#4c5770" text-anchor="end">绕哪根轴转或沿哪滑</text>
+  <rect x="16" y="139" width="330" height="32" rx="9" fill="#eef1fd" stroke="#ccd6f8" stroke-width="1.5" />
+  <rect x="16" y="139" width="4" height="32" rx="2" fill="#4558e8" />
+  <text x="30" y="160" font-size="12" font-weight="700" fill="#161d2e">惯性与质量</text>
+  <text x="336" y="160" font-size="10.5" fill="#4c5770" text-anchor="end">质量加 3×3 惯性张量</text>
+  <rect x="16" y="179" width="330" height="32" rx="9" fill="#eef1fd" stroke="#ccd6f8" stroke-width="1.5" />
+  <rect x="16" y="179" width="4" height="32" rx="2" fill="#4558e8" />
+  <text x="30" y="200" font-size="12" font-weight="700" fill="#161d2e">工具与位姿</text>
+  <text x="336" y="200" font-size="10.5" fill="#4c5770" text-anchor="end">末端执行器与坐标系</text>
+
+  <rect x="362" y="56" width="182" height="158" rx="12" fill="#eef1fd" stroke="#ccd6f8" stroke-width="1.5" />
+  <text x="376" y="80" font-size="12" font-weight="700" fill="#161d2e">填错就出事</text>
+  <line x1="376" y1="90" x2="530" y2="90" stroke="#ccd6f8" stroke-width="1.5" />
+  <text x="376" y="114" font-size="11" fill="#4c5770">关节轴符号写反</text>
+  <text x="376" y="140" font-size="11" fill="#4c5770">整条臂反着转</text>
+  <text x="376" y="166" font-size="11" fill="#4c5770">长度按米、角度按弧度</text>
+  <text x="376" y="192" font-size="11" fill="#4c5770">填错单位模型变巨物</text>
+  <text x="16" y="238" font-size="10.5" fill="#7c879d">柔性、摩擦、传动间隙它都不写，真机偏差得靠实测校正</text>
+</svg>

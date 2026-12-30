@@ -1,0 +1,40 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="Gazebo 仿真流程：加载 URDF 或 SDF 模型、搭场景、物理步进、传感器插件输出话题" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="gazebo-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2f7f6f" />
+    </marker>
+  </defs>
+
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">Gazebo：能撞的机器人仿真世界</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">从 URDF 模型到带重力的场景，传感器插件输出 ROS 话题</text>
+
+  <circle cx="72.3" cy="62" r="10" fill="#2f7f6f" />
+  <text x="72.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <rect x="16" y="78" width="112.5" height="64" rx="10" fill="#eef7f3" stroke="#c9e4db" stroke-width="1.5" />
+  <text x="72.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">加载模型</text>
+  <text x="72.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">URDF 或 SDF 导入</text>
+  <line x1="130.5" y1="110" x2="152.5" y2="110" stroke="#2f7f6f" stroke-width="2" marker-end="url(#gazebo-arrow)" />
+  <circle cx="210.8" cy="62" r="10" fill="#2f7f6f" />
+  <text x="210.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <rect x="154.5" y="78" width="112.5" height="64" rx="10" fill="#eef7f3" stroke="#c9e4db" stroke-width="1.5" />
+  <text x="210.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">搭场景</text>
+  <text x="210.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">地面、货架、纸箱</text>
+  <line x1="269" y1="110" x2="291" y2="110" stroke="#2f7f6f" stroke-width="2" marker-end="url(#gazebo-arrow)" />
+  <circle cx="349.3" cy="62" r="10" fill="#2f7f6f" />
+  <text x="349.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+  <rect x="293" y="78" width="112.5" height="64" rx="10" fill="#eef7f3" stroke="#c9e4db" stroke-width="1.5" />
+  <text x="349.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">物理步进</text>
+  <text x="349.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">重力、碰撞、摩擦</text>
+  <line x1="407.5" y1="110" x2="429.5" y2="110" stroke="#2f7f6f" stroke-width="2" marker-end="url(#gazebo-arrow)" />
+  <circle cx="487.8" cy="62" r="10" fill="#2f7f6f" />
+  <text x="487.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+  <rect x="431.5" y="78" width="112.5" height="64" rx="10" fill="#eef7f3" stroke="#c9e4db" stroke-width="1.5" />
+  <text x="487.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">传感器插件</text>
+  <text x="487.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">仿真数据变标准话题</text>
+
+  <rect x="16" y="152" width="528" height="62" rx="10" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
+  <text x="30" y="174" font-size="11.5" font-weight="700" fill="#1d5a4d">物理步长别乱设</text>
+  <text x="30" y="193" font-size="10.5" fill="#4c5770">步长设成 5 毫秒，接触一算就穿模，机器人还会原地高频发抖。</text>
+  <text x="30" y="209" font-size="10.5" fill="#4c5770">救法是压回 1 毫秒，接触刚度按质量重新试。</text>
+  <text x="16" y="238" font-size="10.5" fill="#7c879d">轻量通用，适合验证几何与流程，不是高保真渲染器</text>
+</svg>

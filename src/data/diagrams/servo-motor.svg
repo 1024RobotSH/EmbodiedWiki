@@ -1,0 +1,32 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="伺服电机示意：位置环、速度环、电流环三环嵌套，外层定目标，内层最快响应" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="servo-motor-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#b8551f" />
+    </marker>
+  </defs>
+
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">伺服电机：三环套在一起的系统</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">电机、编码器、驱动器加闭环算法，缺一个都不叫伺服</text>
+
+  <rect x="16" y="79" width="330" height="32" rx="9" fill="#fdf3ec" stroke="#f2d8c5" stroke-width="1.5" />
+  <rect x="16" y="79" width="4" height="32" rx="2" fill="#b8551f" />
+  <text x="30" y="100" font-size="12" font-weight="700" fill="#161d2e">位置环</text>
+  <text x="336" y="100" font-size="10.5" fill="#4c5770" text-anchor="end">最外环，决定走多快</text>
+  <rect x="16" y="119" width="330" height="32" rx="9" fill="#fdf3ec" stroke="#f2d8c5" stroke-width="1.5" />
+  <rect x="16" y="119" width="4" height="32" rx="2" fill="#b8551f" />
+  <text x="30" y="140" font-size="12" font-weight="700" fill="#161d2e">速度环</text>
+  <text x="336" y="140" font-size="10.5" fill="#4c5770" text-anchor="end">中环，纠正快慢偏差</text>
+  <rect x="16" y="159" width="330" height="32" rx="9" fill="#fdf3ec" stroke="#f2d8c5" stroke-width="1.5" />
+  <rect x="16" y="159" width="4" height="32" rx="2" fill="#b8551f" />
+  <text x="30" y="180" font-size="12" font-weight="700" fill="#161d2e">电流环</text>
+  <text x="336" y="180" font-size="10.5" fill="#4c5770" text-anchor="end">最内环，响应最快</text>
+
+  <rect x="362" y="56" width="182" height="158" rx="12" fill="#fdf3ec" stroke="#f2d8c5" stroke-width="1.5" />
+  <text x="376" y="80" font-size="12" font-weight="700" fill="#161d2e">缺了反馈会怎样</text>
+  <line x1="376" y1="90" x2="530" y2="90" stroke="#f2d8c5" stroke-width="1.5" />
+  <text x="376" y="114" font-size="11" fill="#4c5770">负载变重，实际位置跑偏</text>
+  <text x="376" y="140" font-size="11" fill="#4c5770">齿隙晃一下，误差攒成几度</text>
+  <text x="376" y="166" font-size="11" fill="#4c5770">三环嵌套，越往里越快</text>
+  <text x="376" y="192" font-size="11" fill="#4c5770">配编码器和闭环才叫伺服</text>
+  <text x="16" y="238" font-size="10.5" fill="#7c879d">同一台无刷电机，配上编码器和闭环算法才变成伺服</text>
+</svg>

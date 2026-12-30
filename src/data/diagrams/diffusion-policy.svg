@@ -1,0 +1,40 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="扩散策略示意：随机噪声动作在观测条件下多步去噪，输出平滑且多峰的动作序列" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="diffusion-policy-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#7a3fb8" />
+    </marker>
+  </defs>
+
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">扩散策略：从噪声里去噪出动作</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">把动作序列当成要生成的样本，条件放在观测上，一步步去噪</text>
+
+  <circle cx="72.3" cy="62" r="10" fill="#7a3fb8" />
+  <text x="72.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <rect x="16" y="78" width="112.5" height="64" rx="10" fill="#f5effc" stroke="#e0d0f2" stroke-width="1.5" />
+  <text x="72.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">起点噪声</text>
+  <text x="72.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">一团随机动作</text>
+  <line x1="130.5" y1="110" x2="152.5" y2="110" stroke="#7a3fb8" stroke-width="2" marker-end="url(#diffusion-policy-arrow)" />
+  <circle cx="210.8" cy="62" r="10" fill="#7a3fb8" />
+  <text x="210.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <rect x="154.5" y="78" width="112.5" height="64" rx="10" fill="#f5effc" stroke="#e0d0f2" stroke-width="1.5" />
+  <text x="210.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">观测条件</text>
+  <text x="210.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">相机与关节状态</text>
+  <line x1="269" y1="110" x2="291" y2="110" stroke="#7a3fb8" stroke-width="2" marker-end="url(#diffusion-policy-arrow)" />
+  <circle cx="349.3" cy="62" r="10" fill="#7a3fb8" />
+  <text x="349.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+  <rect x="293" y="78" width="112.5" height="64" rx="10" fill="#f5effc" stroke="#e0d0f2" stroke-width="1.5" />
+  <text x="349.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">多步去噪</text>
+  <text x="349.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">迭代修正动作序列</text>
+  <line x1="407.5" y1="110" x2="429.5" y2="110" stroke="#7a3fb8" stroke-width="2" marker-end="url(#diffusion-policy-arrow)" />
+  <circle cx="487.8" cy="62" r="10" fill="#7a3fb8" />
+  <text x="487.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+  <rect x="431.5" y="78" width="112.5" height="64" rx="10" fill="#f5effc" stroke="#e0d0f2" stroke-width="1.5" />
+  <text x="487.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">输出动作</text>
+  <text x="487.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">平滑且能多峰</text>
+
+  <rect x="16" y="152" width="528" height="62" rx="10" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
+  <text x="30" y="174" font-size="11.5" font-weight="700" fill="#552a82">多峰动作也能学</text>
+  <text x="30" y="193" font-size="10.5" fill="#4c5770">同一个杯子，从左绕还是从右绕都行，平均一下反而撞上去。</text>
+  <text x="30" y="209" font-size="10.5" fill="#4c5770">扩散每次采样不同，能保留多种都可行的走法。</text>
+  <text x="16" y="238" font-size="10.5" fill="#7c879d">代价是去噪要迭代多步，实时控制得靠少量步数或蒸馏加速</text>
+</svg>

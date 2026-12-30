@@ -1,0 +1,40 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="机器学习流程：成对数据、带参数的模型、损失函数衡量误差、优化参数降低损失" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="machine-learning-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#a63a6b" />
+    </marker>
+  </defs>
+
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">机器学习：从数据里找规律</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">不写死规则，给数据、给模型、给损失，让优化器自己调参数</text>
+
+  <circle cx="72.3" cy="62" r="10" fill="#a63a6b" />
+  <text x="72.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <rect x="16" y="78" width="112.5" height="64" rx="10" fill="#fbf0f5" stroke="#eed3e0" stroke-width="1.5" />
+  <text x="72.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">数据</text>
+  <text x="72.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">输入与标签成对</text>
+  <line x1="130.5" y1="110" x2="152.5" y2="110" stroke="#a63a6b" stroke-width="2" marker-end="url(#machine-learning-arrow)" />
+  <circle cx="210.8" cy="62" r="10" fill="#a63a6b" />
+  <text x="210.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <rect x="154.5" y="78" width="112.5" height="64" rx="10" fill="#fbf0f5" stroke="#eed3e0" stroke-width="1.5" />
+  <text x="210.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">模型</text>
+  <text x="210.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">带参数的函数</text>
+  <line x1="269" y1="110" x2="291" y2="110" stroke="#a63a6b" stroke-width="2" marker-end="url(#machine-learning-arrow)" />
+  <circle cx="349.3" cy="62" r="10" fill="#a63a6b" />
+  <text x="349.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+  <rect x="293" y="78" width="112.5" height="64" rx="10" fill="#fbf0f5" stroke="#eed3e0" stroke-width="1.5" />
+  <text x="349.3" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">损失函数</text>
+  <text x="349.3" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">衡量预测差多少</text>
+  <line x1="407.5" y1="110" x2="429.5" y2="110" stroke="#a63a6b" stroke-width="2" marker-end="url(#machine-learning-arrow)" />
+  <circle cx="487.8" cy="62" r="10" fill="#a63a6b" />
+  <text x="487.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+  <rect x="431.5" y="78" width="112.5" height="64" rx="10" fill="#fbf0f5" stroke="#eed3e0" stroke-width="1.5" />
+  <text x="487.8" y="104" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">优化</text>
+  <text x="487.8" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">调参数让损失降</text>
+
+  <rect x="16" y="152" width="528" height="62" rx="10" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
+  <text x="30" y="174" font-size="11.5" font-weight="700" fill="#742544">三块拼起来</text>
+  <text x="30" y="193" font-size="10.5" fill="#4c5770">模型决定能表达什么，损失决定往哪边学，优化决定怎么走。</text>
+  <text x="30" y="209" font-size="10.5" fill="#4c5770">换任务常常只换数据和损失，模型与优化器都能复用。</text>
+  <text x="16" y="238" font-size="10.5" fill="#7c879d">泛化才是目标：训练集上分高不算本事，新样本上准才算</text>
+</svg>

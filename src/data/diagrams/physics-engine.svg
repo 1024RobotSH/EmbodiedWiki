@@ -1,0 +1,37 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="物理引擎与渲染引擎对比：前者算接触摩擦与时间步进，后者只负责光照材质与成像" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="physics-engine-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2f7f6f" />
+    </marker>
+  </defs>
+
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">物理引擎与渲染引擎：两码事</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">一个负责算得对，一个负责看着真</text>
+
+  <rect x="16" y="60" width="252" height="124" rx="12" fill="#eef7f3" stroke="#c9e4db" stroke-width="1.5" />
+  <text x="142" y="84" font-size="13" font-weight="700" fill="#1d5a4d" text-anchor="middle">物理引擎</text>
+  <line x1="28" y1="94" x2="256" y2="94" stroke="#c9e4db" stroke-width="1.5" />
+  <circle cx="32" cy="109.8" r="2.5" fill="#2f7f6f" />
+  <text x="42" y="113" font-size="11" fill="#4c5770">解约束、算接触与摩擦</text>
+  <circle cx="32" cy="129.8" r="2.5" fill="#2f7f6f" />
+  <text x="42" y="133" font-size="11" fill="#4c5770">关心时间步长与数值稳定</text>
+  <circle cx="32" cy="149.8" r="2.5" fill="#2f7f6f" />
+  <text x="42" y="153" font-size="11" fill="#4c5770">不做画面，只吐状态</text>
+  <circle cx="32" cy="169.8" r="2.5" fill="#2f7f6f" />
+  <text x="42" y="173" font-size="11" fill="#4c5770">MuJoCo、PhysX、Bullet</text>
+  <rect x="292" y="60" width="252" height="124" rx="12" fill="#eef7f3" stroke="#c9e4db" stroke-width="1.5" />
+  <text x="418" y="84" font-size="13" font-weight="700" fill="#1d5a4d" text-anchor="middle">渲染引擎</text>
+  <line x1="304" y1="94" x2="532" y2="94" stroke="#c9e4db" stroke-width="1.5" />
+  <circle cx="308" cy="109.8" r="2.5" fill="#2f7f6f" />
+  <text x="318" y="113" font-size="11" fill="#4c5770">关心光照、材质与像素</text>
+  <circle cx="308" cy="129.8" r="2.5" fill="#2f7f6f" />
+  <text x="318" y="133" font-size="11" fill="#4c5770">把状态画成图像与视频</text>
+  <circle cx="308" cy="149.8" r="2.5" fill="#2f7f6f" />
+  <text x="318" y="153" font-size="11" fill="#4c5770">不算力，也不推进物理</text>
+  <circle cx="308" cy="169.8" r="2.5" fill="#2f7f6f" />
+  <text x="318" y="173" font-size="11" fill="#4c5770">Unity、Unreal、Omniverse</text>
+
+  <rect x="16" y="196" width="528" height="26" rx="9" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
+  <text x="280" y="213" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">仿真平台往往两者都要：物理算得对，画面才值得信</text>
+  <text x="16" y="238" font-size="10.5" fill="#7c879d">把渲染引擎当物理引擎用，或反过来，都是常见误解</text>
+</svg>

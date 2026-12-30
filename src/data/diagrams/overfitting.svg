@@ -1,0 +1,27 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="过拟合示意：实线训练损失持续下降，虚线验证损失先降后升，两者差距拉大" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="overfitting-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#a63a6b" />
+    </marker>
+  </defs>
+
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">过拟合：把训练集背下来了</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">训练损失继续降，验证损失却开始抬头，这就是过拟合</text>
+
+  <line x1="64" y1="196" x2="338" y2="196" stroke="#a63a6b" stroke-width="1.8" marker-end="url(#overfitting-arrow)" />
+  <line x1="64" y1="196" x2="64" y2="76" stroke="#a63a6b" stroke-width="1.8" marker-end="url(#overfitting-arrow)" />
+  <path d="M 78 118 C 150 158, 230 176, 332 182" fill="none" stroke="#a63a6b" stroke-width="3" />
+  <path d="M 78 112 C 120 158, 156 162, 194 158 C 240 152, 290 128, 332 96" fill="none" stroke="#a63a6b" stroke-width="2.4" stroke-dasharray="6 5" />
+  <text x="70" y="64" font-size="10.5" fill="#7c879d">损失值</text>
+  <text x="340" y="216" font-size="10.5" fill="#7c879d" text-anchor="end">训练步数</text>
+  <text x="66" y="216" font-size="10.5" fill="#7c879d">实线 训练 · 虚线 验证</text>
+
+  <rect x="362" y="56" width="182" height="158" rx="12" fill="#fbf0f5" stroke="#eed3e0" stroke-width="1.5" />
+  <text x="376" y="80" font-size="12" font-weight="700" fill="#161d2e">怎么看出来</text>
+  <line x1="376" y1="90" x2="530" y2="90" stroke="#eed3e0" stroke-width="1.5" />
+  <text x="376" y="114" font-size="11" fill="#4c5770">训练损失一路降到很低</text>
+  <text x="376" y="140" font-size="11" fill="#4c5770">验证损失先降后抬头</text>
+  <text x="376" y="166" font-size="11" fill="#4c5770">两者差距越拉越大</text>
+  <text x="376" y="192" font-size="11" fill="#4c5770">早停、加数据、正则</text>
+  <text x="16" y="238" font-size="10.5" fill="#7c879d">参数多、数据少时最容易背答案，换一批新样本就露馅</text>
+</svg>
