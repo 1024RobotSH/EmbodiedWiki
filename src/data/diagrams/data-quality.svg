@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="数据清洗流程：原始轨迹经过自动质检、人工复核后成为干净数据" xmlns="http://www.w3.org/2000/svg" data-layout="flow">
+  <defs>
+    <marker id="arr-9gr5k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2f5fd0" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">数据清洗：四道体检关</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">脏数据教坏模型，宁可少一点也要可信</text>
+  <rect x="16" y="70" width="117" height="76" rx="12" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><text x="74.5" y="98" font-size="12.5" font-weight="700" fill="#1e3a8a" text-anchor="middle">原始轨迹</text><text x="74.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">采集端存下的数据</text><text x="74.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">图像 关节 时间戳</text><line x1="135" y1="108" x2="150" y2="108" stroke="#2f5fd0" stroke-width="1.6" marker-end="url(#arr-9gr5k)" />
+  <rect x="153" y="70" width="117" height="76" rx="12" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><text x="211.5" y="98" font-size="12.5" font-weight="700" fill="#1e3a8a" text-anchor="middle">自动质检</text><text x="211.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">查掉帧 抖动 超限</text><text x="211.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">规则批量筛一遍</text><line x1="272" y1="108" x2="287" y2="108" stroke="#2f5fd0" stroke-width="1.6" marker-end="url(#arr-9gr5k)" />
+  <rect x="290" y="70" width="117" height="76" rx="12" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><text x="348.5" y="98" font-size="12.5" font-weight="700" fill="#1e3a8a" text-anchor="middle">人工复核</text><text x="348.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">抽检关键帧画面</text><text x="348.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">确认任务真成功</text><line x1="409" y1="108" x2="424" y2="108" stroke="#2f5fd0" stroke-width="1.6" marker-end="url(#arr-9gr5k)" />
+  <rect x="427" y="70" width="117" height="76" rx="12" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><text x="485.5" y="98" font-size="12.5" font-weight="700" fill="#1e3a8a" text-anchor="middle">干净数据</text><text x="485.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">失败样本单独归档</text><text x="485.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">导出训练格式</text>
+  <rect x="16" y="168" width="528" height="44" rx="10" fill="#f7f9ff" stroke="#d3dfff" stroke-width="1.5" /><text x="280" y="187" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">扔掉 10% 脏样本，常比多加 20% 干净样本更有效</text><text x="280" y="204" font-size="10.5" fill="#4c5770" text-anchor="middle">时间戳完整不代表动作正确，关键帧抽检不能省</text>
+  <text x="16" y="240" font-size="10.5" fill="#7c879d">同一场景同一操作者的轨迹，别同时进训练和评测</text>
+</svg>

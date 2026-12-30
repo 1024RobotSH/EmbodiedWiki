@@ -1,0 +1,14 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="具身数据格式四层结构：数据集、轨迹、时间步与字段" xmlns="http://www.w3.org/2000/svg" data-layout="stack">
+  <defs>
+    <marker id="arr-u5xcm7" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2f5fd0" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">具身数据格式：四层集装箱</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">RLDS、LeRobot、HDF5 都在约定同一件事</text>
+  <rect x="16" y="62" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="62" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="83" font-size="12" font-weight="700" fill="#1e3a8a">数据集 Dataset</text><text x="176" y="83" font-size="10.5" fill="#4c5770">包含多条轨迹与元信息，如机器人型号、相机参数</text>
+  <rect x="16" y="102" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="102" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="123" font-size="12" font-weight="700" fill="#1e3a8a">轨迹 Episode</text><text x="176" y="123" font-size="10.5" fill="#4c5770">一条完整任务过程，从初始状态到结束标志</text>
+  <rect x="16" y="142" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="142" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="163" font-size="12" font-weight="700" fill="#1e3a8a">时间步 Step</text><text x="176" y="163" font-size="10.5" fill="#4c5770">每帧的观测、动作、奖励与完成标志</text>
+  <rect x="16" y="182" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="182" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="203" font-size="12" font-weight="700" fill="#1e3a8a">字段 Field</text><text x="176" y="203" font-size="10.5" fill="#4c5770">图像通道、动作定义、时间戳单位都要写清楚</text>
+  <text x="16" y="241" font-size="10.5" fill="#7c879d">转换格式时只转数值不管语义，是跨数据集训练的大坑</text>
+</svg>

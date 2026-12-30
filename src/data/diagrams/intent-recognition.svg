@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="人类意图识别流程：多模态输入、意图推断、低置信度确认、执行反馈" xmlns="http://www.w3.org/2000/svg" data-layout="flow">
+  <defs>
+    <marker id="arr-c73gon" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#b0426f" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">意图识别：从信号到行动</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">语音、手势、视线先对齐，再判断要不要问一句</text>
+  <rect x="16" y="70" width="117" height="76" rx="12" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><text x="74.5" y="98" font-size="12.5" font-weight="700" fill="#7a2a4d" text-anchor="middle">多模态输入</text><text x="74.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">语音 手势 视线</text><text x="74.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">还有操作历史</text><line x1="135" y1="108" x2="150" y2="108" stroke="#b0426f" stroke-width="1.6" marker-end="url(#arr-c73gon)" />
+  <rect x="153" y="70" width="117" height="76" rx="12" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><text x="211.5" y="98" font-size="12.5" font-weight="700" fill="#7a2a4d" text-anchor="middle">意图推断</text><text x="211.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">估计目标与置信度</text><text x="211.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">给出位置或类别</text><line x1="272" y1="108" x2="287" y2="108" stroke="#b0426f" stroke-width="1.6" marker-end="url(#arr-c73gon)" />
+  <rect x="290" y="70" width="117" height="76" rx="12" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><text x="348.5" y="98" font-size="12.5" font-weight="700" fill="#7a2a4d" text-anchor="middle">低置信度？</text><text x="348.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">停下来确认</text><text x="348.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">或继续观察</text><line x1="409" y1="108" x2="424" y2="108" stroke="#b0426f" stroke-width="1.6" marker-end="url(#arr-c73gon)" />
+  <rect x="427" y="70" width="117" height="76" rx="12" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><text x="485.5" y="98" font-size="12.5" font-weight="700" fill="#7a2a4d" text-anchor="middle">执行反馈</text><text x="485.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">动作或询问</text><text x="485.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">让用户知道结果</text>
+  <rect x="16" y="168" width="528" height="44" rx="10" fill="#fff8fb" stroke="#f3d2e1" stroke-width="1.5" /><text x="280" y="187" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">语音给语义，手势给空间，视线给目标指向</text><text x="280" y="204" font-size="10.5" fill="#4c5770" text-anchor="middle">低置信度硬猜，是误触发和事故的主要来源</text>
+  <text x="16" y="240" font-size="10.5" fill="#7c879d">把无意识动作当指令，是交互系统最常见的误判</text>
+</svg>

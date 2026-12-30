@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="遥操作数据采集流程：主手输入、从端执行、同步录制、生成示范数据" xmlns="http://www.w3.org/2000/svg" data-layout="flow">
+  <defs>
+    <marker id="arr-53i5p8" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2f5fd0" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">遥操作采集：一条示范数据怎么来的</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">人动主手，从手跟随，画面与关节同步落盘</text>
+  <rect x="16" y="70" width="117" height="76" rx="12" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><text x="74.5" y="98" font-size="12.5" font-weight="700" fill="#1e3a8a" text-anchor="middle">主手输入</text><text x="74.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">操作者握住主手</text><text x="74.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">给出位姿或关节指令</text><line x1="135" y1="108" x2="150" y2="108" stroke="#2f5fd0" stroke-width="1.6" marker-end="url(#arr-53i5p8)" />
+  <rect x="153" y="70" width="117" height="76" rx="12" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><text x="211.5" y="98" font-size="12.5" font-weight="700" fill="#1e3a8a" text-anchor="middle">从端执行</text><text x="211.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">机械臂跟随运动</text><text x="211.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">安全限幅后执行</text><line x1="272" y1="108" x2="287" y2="108" stroke="#2f5fd0" stroke-width="1.6" marker-end="url(#arr-53i5p8)" />
+  <rect x="290" y="70" width="117" height="76" rx="12" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><text x="348.5" y="98" font-size="12.5" font-weight="700" fill="#1e3a8a" text-anchor="middle">同步录制</text><text x="348.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">多路相机加关节</text><text x="348.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">同一时间戳存盘</text><line x1="409" y1="108" x2="424" y2="108" stroke="#2f5fd0" stroke-width="1.6" marker-end="url(#arr-53i5p8)" />
+  <rect x="427" y="70" width="117" height="76" rx="12" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><text x="485.5" y="98" font-size="12.5" font-weight="700" fill="#1e3a8a" text-anchor="middle">示范数据</text><text x="485.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">每条轨迹含观测</text><text x="485.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">动作与完成标志</text>
+  <rect x="16" y="168" width="528" height="44" rx="10" fill="#f7f9ff" stroke="#d3dfff" stroke-width="1.5" /><text x="280" y="187" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">主手到从端延迟控制在 100 ms 内，手感才不飘</text><text x="280" y="204" font-size="10.5" fill="#4c5770" text-anchor="middle">相机 30 Hz 与关节 500 Hz 要插值对齐到同一时间轴</text>
+  <text x="16" y="240" font-size="10.5" fill="#7c879d">只追条数不追多样性，是采集最常见的坑</text>
+</svg>

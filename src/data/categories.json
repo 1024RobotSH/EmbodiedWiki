@@ -263,5 +263,45 @@
       "synthetic-data",
       "differentiable-simulation"
     ]
+  },
+  {
+    "id": "embodied-data",
+    "order": 13,
+    "directory": "13-embodied-data",
+    "name": "具身数据",
+    "en": "Embodied Data",
+    "icon": "Database",
+    "grad": "g13",
+    "desc": "聚焦机器人示范数据的采集、格式、质量、评测与数据飞轮，理解具身智能的数据供给链。",
+    "knowledgeIds": [
+      "teleoperation-data",
+      "demonstration-data",
+      "dataset-format",
+      "open-x-embodiment",
+      "data-quality",
+      "data-flywheel",
+      "embodied-benchmark",
+      "real-world-eval"
+    ]
+  },
+  {
+    "id": "hri",
+    "order": 14,
+    "directory": "14-hri",
+    "name": "人机交互",
+    "en": "Human-Robot Interaction",
+    "icon": "Users",
+    "grad": "g14",
+    "desc": "理解人与机器人如何理解意图、共享控制并安全协作，覆盖语音、手势、康复辅助等交互方式。",
+    "knowledgeIds": [
+      "intent-recognition",
+      "shared-autonomy",
+      "assist-as-needed",
+      "speech-interaction",
+      "gesture-interaction",
+      "hrc-safety",
+      "social-navigation",
+      "explainable-robotics"
+    ]
   }
 ]

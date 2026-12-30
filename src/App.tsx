@@ -23,6 +23,7 @@ import {
   Brain,
   CodeXml,
   Cpu,
+  Database,
   Eye,
   Fan,
   Heart,
@@ -34,6 +35,7 @@ import {
   Sigma,
   SlidersHorizontal,
   Sparkles,
+  Users,
   X,
   type LucideIcon,
 } from 'lucide-react'
@@ -83,6 +85,8 @@ const CATEGORY_ICONS: Record<string, LucideIcon> = {
   'foundation-models': Sparkles,
   'robot-development': CodeXml,
   simulation: MonitorPlay,
+  'embodied-data': Database,
+  hri: Users,
 }
 
 // 搜索索引按需加载：enabled 为 false 时不拉 Fuse.js，首屏只付文章目录的体积。

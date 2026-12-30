@@ -1,0 +1,14 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="普通避障与社交导航对比：从把人当障碍到预测意图并保留舒适距离" xmlns="http://www.w3.org/2000/svg" data-layout="columns">
+  <defs>
+    <marker id="arr-z1zkxy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#b0426f" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">普通避障与社交导航差在哪</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">不只要不撞上，还要让人走得舒服</text>
+  <rect x="16" y="58" width="252" height="126" rx="12" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><text x="142" y="84" font-size="13" font-weight="700" fill="#7a2a4d" text-anchor="middle">普通避障</text><line x1="30" y1="94" x2="254" y2="94" stroke="#f3d2e1" stroke-width="1.5" /><circle cx="34" cy="108.2" r="2.5" fill="#b0426f" /><text x="44" y="112" font-size="10.5" fill="#4c5770">只把行人当动态障碍</text><circle cx="34" cy="128.2" r="2.5" fill="#b0426f" /><text x="44" y="132" font-size="10.5" fill="#4c5770">贴得很近才停下</text><circle cx="34" cy="148.2" r="2.5" fill="#b0426f" /><text x="44" y="152" font-size="10.5" fill="#4c5770">人一动就来回摇摆</text><circle cx="34" cy="168.2" r="2.5" fill="#b0426f" /><text x="44" y="172" font-size="10.5" fill="#4c5770">零碰撞但常堵路</text>
+  <rect x="292" y="58" width="252" height="126" rx="12" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><text x="418" y="84" font-size="13" font-weight="700" fill="#7a2a4d" text-anchor="middle">社交导航</text><line x1="306" y1="94" x2="530" y2="94" stroke="#f3d2e1" stroke-width="1.5" /><circle cx="310" cy="108.2" r="2.5" fill="#b0426f" /><text x="320" y="112" font-size="10.5" fill="#4c5770">预测行人未来几秒轨迹</text><circle cx="310" cy="128.2" r="2.5" fill="#b0426f" /><text x="320" y="132" font-size="10.5" fill="#4c5770">保留个人空间与舒适距离</text><circle cx="310" cy="148.2" r="2.5" fill="#b0426f" /><text x="320" y="152" font-size="10.5" fill="#4c5770">绕弧通过，不突然插队</text><circle cx="310" cy="168.2" r="2.5" fill="#b0426f" /><text x="320" y="172" font-size="10.5" fill="#4c5770">同时看效率与人的感受</text>
+  <circle cx="280" cy="121" r="11" fill="#fffdf9" stroke="#f3d2e1" stroke-width="1.5" /><text x="280" y="124.6" font-size="10.5" font-weight="700" fill="#7a2a4d" text-anchor="middle">VS</text>
+  <rect x="16" y="194" width="528" height="26" rx="9" fill="#fff8fb" stroke="#f3d2e1" stroke-width="1.5" /><text x="280" y="211" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">社交代价地图等于普通代价地图加上人的位置与个人空间</text>
+  <text x="16" y="238" font-size="10.5" fill="#7c879d">原地不动确实零碰撞，但堵在门口同样不可接受</text>
+</svg>

@@ -277,6 +277,8 @@ mark.hit { background: #ffe7a8; color: #7a4700; font-weight: 700; border-radius:
 
  /* 机器人开发 · 48° 琥珀 */
 .g12 { background: linear-gradient(135deg, #F2FFFD 0%, #E1FDFA 100%); }
+.g13 { background: linear-gradient(135deg, #F0F4FF 0%, #DCE6FF 100%); }
+.g14 { background: linear-gradient(135deg, #FFF3F8 0%, #FFE1EC 100%); }
 
  /* 仿真与训练 · 172° 薄荷 */
 

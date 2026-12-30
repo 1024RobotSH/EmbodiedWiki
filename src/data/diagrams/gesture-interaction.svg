@@ -1,0 +1,14 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="手势交互四步：关键点检测、连续跟踪、手势识别、目标映射" xmlns="http://www.w3.org/2000/svg" data-layout="grid">
+  <defs>
+    <marker id="arr-xu6ttw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#b0426f" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">手势交互：从关键点到指令</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">检测、跟踪、识别、映射，四步缺一不可</text>
+  <rect x="16" y="60" width="256" height="78" rx="11" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><text x="34" y="84" font-size="12.5" font-weight="700" fill="#7a2a4d">关键点检测</text><text x="34" y="104" font-size="10.5" fill="#4c5770">估计手部 21 个关键点</text><text x="34" y="122" font-size="10.5" fill="#4c5770">或人体 17 个关节点</text>
+  <rect x="288" y="60" width="256" height="78" rx="11" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><text x="306" y="84" font-size="12.5" font-weight="700" fill="#7a2a4d">连续跟踪</text><text x="306" y="104" font-size="10.5" fill="#4c5770">帧间关联同一只手</text><text x="306" y="122" font-size="10.5" fill="#4c5770">抑制抖动与跳变</text>
+  <rect x="16" y="146" width="256" height="78" rx="11" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><text x="34" y="170" font-size="12.5" font-weight="700" fill="#7a2a4d">手势识别</text><text x="34" y="190" font-size="10.5" fill="#4c5770">静态手势与动态挥手</text><text x="34" y="208" font-size="10.5" fill="#4c5770">加时序一致性确认</text>
+  <rect x="288" y="146" width="256" height="78" rx="11" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><text x="306" y="170" font-size="12.5" font-weight="700" fill="#7a2a4d">目标映射</text><text x="306" y="190" font-size="10.5" fill="#4c5770">二维指向投到三维场景</text><text x="306" y="208" font-size="10.5" fill="#4c5770">求交确定物体</text>
+  <text x="16" y="243" font-size="10.5" fill="#7c879d">单帧分类容易误判，保持 0.5 秒再触发更稳</text>
+</svg>
