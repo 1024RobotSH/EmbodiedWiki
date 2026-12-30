@@ -1260,3 +1260,19 @@
     letter-spacing: 0.02em;
   }
 }
+
+/* 移动端面包屑顶距收紧，避免占去首屏空间 */
+@media (max-width: 680px) {
+  .crumb {
+    margin: 15px 0 14px;
+    font-size: 13px;
+  }
+}
+
+/* 移动端面包屑顶距收紧，避免占去首屏空间 */
+@media (max-width: 680px) {
+  .crumb {
+    margin: 15px 0 14px;
+    font-size: 13px;
+  }
+}
