@@ -100,7 +100,10 @@ export default function ArticlePage({
                   {diagramState === 'ready' && diagram ? (
                     <figure className="article-diagram">
                       <div className="diagram-svg" dangerouslySetInnerHTML={{ __html: diagram.svg }} />
-                      <figcaption>{diagram.caption}</figcaption>
+                      <figcaption>
+                        <span className="diagram-swipe" aria-hidden="true">← 左右滑动查看完整图解 →</span>
+                        {diagram.caption}
+                      </figcaption>
                     </figure>
                   ) : diagramState === 'loading' ? (
                     <figure className="article-diagram" aria-busy="true">
@@ -138,7 +141,7 @@ export default function ArticlePage({
           </div>
         </article>
         <aside className="sidebar">
-          <div className="card side-card">
+          <div className="card side-card toc-card">
             <div className="side-title">本页目录</div>
             <nav className="toc-list" aria-label="文章目录">
               {toc.map((section) => (

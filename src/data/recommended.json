@@ -3,5 +3,6 @@
   "slam",
   "vla",
   "ros2",
-  "reinforcement-learning"
+  "reinforcement-learning",
+  "mujoco"
 ]

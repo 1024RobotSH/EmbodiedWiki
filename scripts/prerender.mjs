@@ -26,7 +26,7 @@ async function diagramFigure(id) {
   if (!entry) return ''
   try {
     const svg = await readFile(join(diagramsDir, `${id}.svg`), 'utf8')
-    return `<figure class="article-diagram"><div class="diagram-svg">${svg}</div><figcaption>${escapeHtml(entry.caption)}</figcaption></figure>`
+    return `<figure class="article-diagram"><div class="diagram-svg">${svg}</div><figcaption><span class="diagram-swipe" aria-hidden="true">← 左右滑动查看完整图解 →</span>${escapeHtml(entry.caption)}</figcaption></figure>`
   } catch {
     return ''
   }
@@ -301,12 +301,20 @@ ${starter ? `<a class="cat-start" href="${href(`knowledge/${starter.id}`)}" aria
 
 function categoriesStaticHtml() {
   const description = `按 ${categories.length} 个知识领域浏览具身智能与机器人技术：${categories.map((category) => category.name).join('、')}。`
+  const beginnerCount = catalog.filter((item) => item.published && item.difficulty === 'beginner').length
   return `<div class="wrap">
 <nav class="crumb" aria-label="面包屑"><a href="${href('')}">首页</a><span class="cur">知识分类</span></nav>
-<section class="page-head">
+<section class="page-head has-facts">
+<div class="page-head-main">
 <h1 class="nowrap">知识分类</h1>
 <p>${escapeHtml(description)}</p>
 <div class="head-tags"><span class="tag tag-brand">${categories.length} 个领域</span><span class="tag tag-green">${catalog.length} 个知识点</span></div>
+</div>
+<div class="page-head-facts" aria-label="站点速览">
+<div class="ph-fact"><strong>${categories.length}</strong><span>知识领域</span></div>
+<div class="ph-fact"><strong>${catalog.length}</strong><span>核心知识点</span></div>
+<div class="ph-fact"><strong>${beginnerCount}</strong><span>入门文章</span></div>
+</div>
 </section>
 <div class="grid-4">${categories.map(domainCardHtml).join('')}</div>
 </div>`
@@ -322,12 +330,20 @@ function allStaticHtml() {
     pendingCount > 0
       ? `<div class="head-tags"><span class="tag tag-green">已发布 ${published.length}</span><span class="tag tag-slate">待发布 ${pendingCount}</span></div>`
       : ''
+  const beginnerCount = catalog.filter((item) => item.published && item.difficulty === 'beginner').length
   return `<div class="wrap">
 <nav class="crumb" aria-label="面包屑"><a href="${href('')}">首页</a><span class="cur">全部知识</span></nav>
-<section class="page-head">
+<section class="page-head has-facts">
+<div class="page-head-main">
 <h1 class="nowrap">全部知识</h1>
 <p>${escapeHtml(description)}</p>
 ${tags}
+</div>
+<div class="page-head-facts" aria-label="站点速览">
+<div class="ph-fact"><strong>${catalog.length}</strong><span>知识点目录</span></div>
+<div class="ph-fact"><strong>${categories.length}</strong><span>知识领域</span></div>
+<div class="ph-fact"><strong>${beginnerCount}</strong><span>入门文章</span></div>
+</div>
 </section>
 <div class="grid-4">${catalog.map(knowledgeCardHtml).join('')}</div>
 </div>`

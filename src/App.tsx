@@ -261,7 +261,7 @@ function SiteLayout() {
   }, [location.pathname])
 
   const activePage = location.pathname.startsWith('/knowledge/')
-    ? 'all'
+    ? ''
     : location.pathname.startsWith('/category/')
       ? 'categories'
       : location.pathname.replace(/^\/|\/$/g, '') || 'home'
@@ -614,6 +614,9 @@ function HomePage() {
 
 function CategoriesPage() {
   const { categories, items } = useCatalog()
+  const beginnerCount = items.filter(
+    (item) => item.published && item.difficulty === 'beginner',
+  ).length
   return (
     <div className="wrap">
       <Breadcrumbs current="知识分类" />
@@ -623,6 +626,11 @@ function CategoriesPage() {
         tags={[
           [`${categories.length} 个领域`, 'tag-brand'],
           [`${items.length} 个知识点`, 'tag-green'],
+        ]}
+        facts={[
+          { value: categories.length, label: '知识领域' },
+          { value: items.length, label: '核心知识点' },
+          { value: beginnerCount, label: '入门文章' },
         ]}
       />
       <div className="grid-4">
@@ -848,6 +856,16 @@ function AllKnowledgePage() {
               ]
             : undefined
         }
+        facts={[
+          { value: items.length, label: '知识点目录' },
+          { value: categories.length, label: '知识领域' },
+          {
+            value: items.filter(
+              (item) => item.published && item.difficulty === 'beginner',
+            ).length,
+            label: '入门文章',
+          },
+        ]}
         action={
           pendingCount > 0 ? (
             <Link className="btn btn-soft" to="/planned">
@@ -982,11 +1000,15 @@ function KnowledgePage() {
 }
 
 function SearchPage() {
-  const { categories } = useCatalog()
+  const { categories, items } = useCatalog()
   const [searchParams, setSearchParams] = useSearchParams()
   const query = searchParams.get('q') || ''
   const { fuse } = usePublishedSearchIndex(Boolean(query))
   const results = query && fuse ? fuse.search(query).map((result) => result.item) : []
+  const searchable = items.filter((item) => item.published)
+  const beginnerCount = searchable.filter(
+    (item) => item.difficulty === 'beginner',
+  ).length
 
   function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
@@ -1001,6 +1023,11 @@ function SearchPage() {
       <PageHeader
         title="知识搜索"
         description="支持中文名称、英文名称、缩写、关键词与简介的本地模糊搜索。"
+        facts={[
+          { value: searchable.length, label: '可搜索文章' },
+          { value: categories.length, label: '知识领域' },
+          { value: beginnerCount, label: '入门文章' },
+        ]}
       >
         <form className="inline-search" onSubmit={submit} role="search">
           <Search className="search-ico" size={17} aria-hidden="true" />
@@ -1076,7 +1103,7 @@ function SearchPage() {
 }
 
 function FavoritesPage() {
-  const { items } = useCatalog()
+  const { categories, items } = useCatalog()
   const publishedIds = usePublishedIds()
   const favorites = useFavorites(publishedIds)
   const toggleFavorite = useToggleFavorite(publishedIds)
@@ -1090,7 +1117,11 @@ function FavoritesPage() {
       <PageHeader
         title="我的收藏"
         description="收藏状态保存在当前浏览器中，无需登录，刷新后仍然保留。"
-        tags={[[`已收藏 ${favoriteItems.length} 篇`, 'tag-red']]}
+        facts={[
+          { value: favoriteItems.length, label: '已收藏' },
+          { value: items.filter((item) => item.published).length, label: '可收藏文章' },
+          { value: categories.length, label: '知识领域' },
+        ]}
       />
       {favoriteItems.length ? (
         <div className="grid-3">
@@ -1253,7 +1284,7 @@ function PlannedPage({
 
 function NotFoundPage() {
   return (
-    <div className="wrap">
+    <div className="wrap notfound">
       <section className="state-box">
         <div className="state-code">404</div>
         <h1 className="nowrap">这个页面不存在</h1>
@@ -1377,6 +1408,7 @@ function PageHeader({
   title,
   description,
   tags = [],
+  facts = [],
   action,
   className = '',
   children,
@@ -1384,23 +1416,36 @@ function PageHeader({
   title: string
   description: string
   tags?: [string, string][]
+  facts?: { value: number | string; label: string }[]
   action?: ReactNode
   className?: string
   children?: ReactNode
 }) {
   return (
-    <section className={`page-head ${className}`}>
-      <h1 className="nowrap">{title}</h1>
-      <p>{description}</p>
-      {tags.length > 0 && (
-        <div className="head-tags">
-          {tags.map(([label, color]) => (
-            <span className={`tag ${color}`} key={label}>{label}</span>
+    <section className={`page-head ${facts.length ? 'has-facts' : ''} ${className}`}>
+      <div className="page-head-main">
+        <h1 className="nowrap">{title}</h1>
+        <p>{description}</p>
+        {tags.length > 0 && (
+          <div className="head-tags">
+            {tags.map(([label, color]) => (
+              <span className={`tag ${color}`} key={label}>{label}</span>
+            ))}
+          </div>
+        )}
+        {children}
+        {action && <div className="head-action">{action}</div>}
+      </div>
+      {facts.length > 0 && (
+        <div className="page-head-facts" aria-label="站点速览">
+          {facts.map((fact) => (
+            <div className="ph-fact" key={fact.label}>
+              <strong>{fact.value}</strong>
+              <span>{fact.label}</span>
+            </div>
           ))}
         </div>
       )}
-      {children}
-      {action && <div className="head-action">{action}</div>}
     </section>
   )
 }
