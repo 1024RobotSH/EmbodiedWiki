@@ -17,7 +17,7 @@ related:
   - foc
   - pwm
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'ODrive Documentation'
     url: 'https://docs.odriverobotics.com/'

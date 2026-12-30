@@ -17,7 +17,7 @@ related:
   - odometry
   - mapping
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Probabilistic Robotics'
     url: 'https://mitpress.mit.edu/9780262201629/probabilistic-robotics/'

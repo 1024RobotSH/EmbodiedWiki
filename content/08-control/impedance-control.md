@@ -17,7 +17,7 @@ related:
   - force-torque-sensor
   - dynamics
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Impedance Control: An Approach to Manipulation'
     url: 'https://doi.org/10.1115/1.3140702'

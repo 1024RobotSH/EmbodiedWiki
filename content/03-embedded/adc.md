@@ -17,7 +17,7 @@ related:
   - force-torque-sensor
   - mcu
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'analogRead() Language Reference'
     url: 'https://docs.arduino.cc/language-reference/en/functions/analog-io/analogRead/'

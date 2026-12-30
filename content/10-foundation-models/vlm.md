@@ -16,7 +16,7 @@ related:
   - vla
   - image-recognition
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Learning Transferable Visual Models From Natural Language Supervision (CLIP)'
     url: 'https://arxiv.org/abs/2103.00020'

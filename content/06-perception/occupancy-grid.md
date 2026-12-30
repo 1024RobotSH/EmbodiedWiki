@@ -19,7 +19,7 @@ related:
   - lidar
   - slam
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'High Resolution Maps from Wide Angle Sonar'
     url: 'https://doi.org/10.1109/ROBOT.1985.1087316'
@@ -30,7 +30,7 @@ sources:
     publisher: IEEE Computer
     year: 1989
   - title: 'costmap_2d'
-    url: 'http://wiki.ros.org/costmap_2d'
+    url: 'https://wiki.ros.org/costmap_2d'
     publisher: ROS Wiki
 ---
 ## 一句话认识

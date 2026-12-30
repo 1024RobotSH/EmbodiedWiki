@@ -19,10 +19,10 @@ related:
   - force-control
   - dof
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Learning Dexterous In-Hand Manipulation'
-    url: 'http://arxiv.org/abs/1808.00177'
+    url: 'https://arxiv.org/abs/1808.00177'
     publisher: arXiv / IJRR
     year: 2018
   - title: 'Trends and challenges in robot manipulation'

@@ -17,7 +17,7 @@ related:
   - vla
   - trajectory-planning
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Diffusion Policy: Visuomotor Policy Learning via Action Diffusion'
     url: 'https://arxiv.org/abs/2303.04137'

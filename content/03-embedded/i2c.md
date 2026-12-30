@@ -17,7 +17,7 @@ related:
   - mcu
   - spi
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'I2C-bus Specification (Rev. 7.0 / UM10204)'
     url: 'https://www.i2c-bus.org/specification/'

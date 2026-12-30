@@ -17,7 +17,7 @@ related:
   - lidar
   - imu
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Simultaneous localization and mapping: Part I'
     url: 'https://doi.org/10.1109/MRA.2006.1638022'

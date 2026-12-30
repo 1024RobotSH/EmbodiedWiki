@@ -64,9 +64,10 @@ npm run content:check
 npm run typecheck
 npm run lint
 npm run build
+npm run smoke
 ```
 
-- PR 会自动触发 `.github/workflows/ci.yml` 执行内容校验、图解校验、类型检查、lint 与构建，全部通过才可合并；推送到 `main` 会触发 `.github/workflows/deploy.yml` 构建并部署到 GitHub Pages。
+- PR 会自动触发 `.github/workflows/ci.yml` 执行内容校验、图解校验、类型检查、lint、构建与 Playwright 冒烟，全部通过才可合并；推送到 `main` 会触发 `.github/workflows/deploy.yml` 执行 lint、构建并部署到 GitHub Pages。
 - 站点地址（域名与 base 路径）只在 `scripts/site-config.mjs` 配置一处，
   `vite.config.ts`、sitemap 与预渲染均从该文件读取。
 
@@ -77,8 +78,9 @@ npm run build
 ```bash
 npm run content:check        # 结构 / 元数据 / KaTeX 公式 / 站内链接 / 图片路径（error），加粗与套话（warn）
 npm run diagram:check        # 内联 SVG 图解版面与登记校验
-npm run links:check          # 参考资料 URL 在线可达性（需联网）
+npm run links:check          # 参考资料 URL 在线可达性（403/429 记为「需人工复核」，404/超时才判失效）
 npm run traceability:check   # 生成 docs/待溯源参数清单.md，逐条核对数字与参数出处
+npm run smoke                # 构建后跑 Playwright 冒烟（首页→文章→返回、导航搜索、搜索页、404 与标题）
 npm run clean                # 清理 dist 与生成物（索引、正文副本、sitemap），下次 dev/build 自动重建
 ```
 

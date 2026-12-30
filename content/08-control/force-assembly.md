@@ -19,7 +19,7 @@ related:
   - admittance-control
   - torque
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Quasi-static assembly of compliantly supported rigid parts'
     url: 'https://doi.org/10.1115/1.3149634'

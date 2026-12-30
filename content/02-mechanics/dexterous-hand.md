@@ -19,7 +19,7 @@ related:
   - in-hand-manipulation
   - tactile-sensor
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Shadow Dexterous Hand Series'
     url: 'https://www.shadowrobot.com/dexterous-hand-series/'

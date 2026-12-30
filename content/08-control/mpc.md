@@ -17,7 +17,7 @@ related:
   - trajectory-planning
   - optimization
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Model Predictive Control'
     url: 'https://www.mathworks.com/discovery/model-predictive-control.html'

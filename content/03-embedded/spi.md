@@ -17,7 +17,7 @@ related:
   - imu
   - mcu
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Serial Peripheral Interface (SPI) Tutorial'
     url: 'https://learn.sparkfun.com/tutorials/serial-peripheral-interface-spi/all'

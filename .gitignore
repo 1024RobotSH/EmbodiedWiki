@@ -27,6 +27,11 @@ dist-ssr
 *.sln
 *.sw?
 
+# Playwright
+test-results/
+playwright-report/
+blob-report/
+
 # IDE 生成的临时分享包 / 截图
 .trae-html-share-packages/
 .screenshots/

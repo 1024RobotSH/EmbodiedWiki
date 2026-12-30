@@ -19,7 +19,7 @@ related:
   - mpc
   - torque
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Optimization-based locomotion planning, estimation, and control design for the Atlas humanoid robot'
     url: 'https://doi.org/10.1007/s10514-015-9479-3'

@@ -17,7 +17,7 @@ related:
   - odometry
   - mcu
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: Inertial Navigation Primer
     url: 'https://www.vectornav.com/resources/inertial-navigation-primer/'

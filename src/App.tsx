@@ -14,6 +14,7 @@ import {
 const ArticlePage = lazy(() => import('./components/ArticlePage'))
 import { loadSearchIndex, type SearchIndex } from './lib/search'
 import Breadcrumbs from './components/Breadcrumbs'
+import ErrorBoundary from './components/ErrorBoundary'
 import HeroVisual from './components/HeroVisual'
 import {
   BookOpen,
@@ -66,6 +67,9 @@ import type {
 } from './types/catalog'
 
 const CatalogContext = createContext<Catalog | null>(null)
+// 与 scripts/prerender.mjs 的 SITE_DESCRIPTION 保持一致：预渲染写进静态页，客户端路由切换用它回写。
+const SITE_DESCRIPTION =
+  '具知 Embodied Wiki，面向初学者的具身智能通识百科。通过分类、搜索和生活化解释，快速理解机器人技术概念。'
 const CATEGORY_ICONS: Record<string, LucideIcon> = {
   mathematics: Sigma,
   mechanics: Bot,
@@ -105,6 +109,110 @@ function useCatalog(): Catalog {
   return catalog
 }
 
+function describeRoute(
+  pathname: string,
+  categories: Category[],
+  items: KnowledgeItem[],
+): { title: string; description: string } {
+  const suffix = ' · 具知 Embodied Wiki'
+  const path = pathname.replace(/\/+$/, '') || '/'
+  const segments = path.split('/').filter(Boolean)
+  const publishedCount = items.filter((item) => item.published).length
+
+  if (path === '/') {
+    return { title: '具知 Embodied Wiki · 具身智能通识百科', description: SITE_DESCRIPTION }
+  }
+  if (segments[0] === 'categories') {
+    return {
+      title: `知识分类${suffix}`,
+      description: `按 ${categories.length} 个知识领域浏览具身智能与机器人技术：${categories.map((entry) => entry.name).join('、')}。`,
+    }
+  }
+  if (segments[0] === 'category' && segments[1]) {
+    const category = categories.find((entry) => entry.id === segments[1])
+    if (category) {
+      const total = items.filter((item) => item.category === category.id).length
+      return {
+        title: `${category.name} · 知识分类${suffix}`,
+        description: `${category.desc} ${category.name}领域共 ${total} 个知识点。`,
+      }
+    }
+  }
+  if (segments[0] === 'all') {
+    const pendingCount = items.length - publishedCount
+    return {
+      title: `全部知识${suffix}`,
+      description:
+        pendingCount > 0
+          ? `跨领域浏览全部 ${items.length} 个知识点目录。已发布文章可直接阅读，待发布条目可进入内容占位页。`
+          : `跨领域浏览全部 ${items.length} 个知识点目录，全部条目均已发布，可直接阅读完整正文。`,
+    }
+  }
+  if (segments[0] === 'knowledge' && segments[1]) {
+    const item = items.find((entry) => entry.id === segments[1])
+    if (item) {
+      return { title: `${item.title}（${item.english}）${suffix}`, description: item.summary }
+    }
+  }
+  if (segments[0] === 'search') {
+    return {
+      title: `搜索${suffix}`,
+      description: `在 ${publishedCount} 篇已发布知识中按关键词检索，支持标题、英文名、缩写与摘要。`,
+    }
+  }
+  if (segments[0] === 'favorites') {
+    return {
+      title: `我的收藏${suffix}`,
+      description: '保存在本机浏览器中的收藏知识列表，可随时回看或取消收藏。',
+    }
+  }
+  if (segments[0] === 'planned') {
+    return {
+      title: `待发布目录${suffix}`,
+      description: '已收录于目录、尚未正式发布的知识点占位页。',
+    }
+  }
+  return {
+    title: `页面未找到${suffix}`,
+    description: '这个页面不存在或已移动，可返回首页重新浏览知识领域。',
+  }
+}
+
+// 客户端路由切换时同步 title / description / OG / canonical；
+// 预渲染已为每个静态页写好这些标签，这里保证 SPA 导航后仍与当前页一致。
+function useRouteMeta(): void {
+  const location = useLocation()
+  const { categories, items } = useCatalog()
+
+  useEffect(() => {
+    const meta = describeRoute(location.pathname, categories, items)
+    document.title = meta.title
+    const cleanups = [
+      setMeta('name', 'description', meta.description),
+      setMeta('property', 'og:title', meta.title),
+      setMeta('property', 'og:description', meta.description),
+    ]
+
+    const routePath = location.pathname.replace(/^\/+/, '')
+    const canonical = `${window.location.origin}${import.meta.env.BASE_URL}${routePath}`
+    cleanups.push(setMeta('property', 'og:url', canonical))
+
+    let canonicalLink = document.head.querySelector<HTMLLinkElement>('link[rel="canonical"]')
+    const createdLink = !canonicalLink
+    if (!canonicalLink) {
+      canonicalLink = document.createElement('link')
+      canonicalLink.rel = 'canonical'
+      document.head.appendChild(canonicalLink)
+    }
+    canonicalLink.href = canonical
+
+    return () => {
+      for (const cleanup of cleanups) cleanup()
+      if (createdLink) canonicalLink?.remove()
+    }
+  }, [location.pathname, categories, items])
+}
+
 function usePublishedIds(): Set<string> {
   const { items } = useCatalog()
   return useMemo(
@@ -119,6 +227,7 @@ export default function App() {
   return (
     <BrowserRouter basename={import.meta.env.BASE_URL}>
       <CatalogContext.Provider value={catalog}>
+        <ErrorBoundary>
         <Routes>
           <Route element={<SiteLayout />}>
             <Route index element={<HomePage />} />
@@ -133,6 +242,7 @@ export default function App() {
             <Route path="*" element={<NotFoundPage />} />
           </Route>
         </Routes>
+        </ErrorBoundary>
       </CatalogContext.Provider>
     </BrowserRouter>
   )
@@ -144,6 +254,7 @@ function SiteLayout() {
   const favorites = useFavorites(publishedIds)
   const location = useLocation()
   const [menuOpen, setMenuOpen] = useState(false)
+  useRouteMeta()
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'smooth' })
@@ -498,8 +609,25 @@ function HomePage() {
 }
 
 function CategoriesPage() {
-  const { categories } = useCatalog()
-  return <CategoryBrowser activeId={categories[0]?.id ?? ''} />
+  const { categories, items } = useCatalog()
+  return (
+    <div className="wrap">
+      <Breadcrumbs current="知识分类" />
+      <PageHeader
+        title="知识分类"
+        description={`按 ${categories.length} 个知识领域浏览具身智能与机器人技术：${categories.map((entry) => entry.name).join('、')}。`}
+        tags={[
+          [`${categories.length} 个领域`, 'tag-brand'],
+          [`${items.length} 个知识点`, 'tag-green'],
+        ]}
+      />
+      <div className="grid-4">
+        {categories.map((category) => (
+          <DomainCard category={category} key={category.id} />
+        ))}
+      </div>
+    </div>
+  )
 }
 
 function CategoryPage() {
@@ -773,22 +901,6 @@ function KnowledgePage() {
     }
   }, [item, recordRecent])
 
-  useEffect(() => {
-    if (!item) return
-    const previousTitle = document.title
-    document.title = `${item.title}（${item.english}） · 具知 Embodied Wiki`
-    const cleanups = [
-      setMeta('name', 'description', item.summary),
-      setMeta('property', 'og:title', item.title),
-      setMeta('property', 'og:description', item.summary),
-      setMeta('property', 'og:url', window.location.href),
-    ]
-    return () => {
-      document.title = previousTitle
-      for (const cleanup of cleanups) cleanup()
-    }
-  }, [item])
-
   if (!item || !category) return <NotFoundPage />
   if (!item.published) return <PlannedPage item={item} category={category} />
   const articleError = articleFailure?.id === item.id ? articleFailure.message : null
@@ -986,6 +1098,23 @@ function FavoritesPage() {
 function PlannedIndexPage() {
   const { categories, items } = useCatalog()
   const pendingItems = items.filter((item) => !item.published)
+  if (pendingItems.length === 0) {
+    return (
+      <div className="wrap">
+        <Breadcrumbs current="待发布目录" />
+        <EmptyState
+          icon="✓"
+          title="没有待发布的占位页"
+          description="目录里的知识点都已正式发布，可直接阅读完整正文。"
+          action={
+            <Link className="btn btn-primary" to="/all">
+              浏览全部知识
+            </Link>
+          }
+        />
+      </div>
+    )
+  }
   return (
     <div className="wrap">
       <Breadcrumbs current="待发布目录" />

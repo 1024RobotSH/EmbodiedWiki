@@ -17,7 +17,7 @@ related:
   - vla
   - rag
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'PEFT: Parameter-Efficient Fine-Tuning'
     url: 'https://huggingface.co/docs/peft'

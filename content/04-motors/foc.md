@@ -16,7 +16,7 @@ related:
   - encoder
   - pid
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: Sensorless Field Oriented Control (FOC) of a PMSM (AN1292)
     url: 'https://ww1.microchip.com/downloads/en/Appnotes/01292A.pdf'

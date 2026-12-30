@@ -17,7 +17,7 @@ related:
   - admittance-control
   - servo-motor
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Force/Torque Sensors'
     url: 'https://www.ati-ia.com/products/ft/ft_models.aspx'

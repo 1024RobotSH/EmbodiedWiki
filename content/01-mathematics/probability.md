@@ -19,7 +19,7 @@ related:
   - kalman-filter
   - particle-filter
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Introduction to Probability (Stat 110)'
     url: 'https://stat110.hsites.harvard.edu/'

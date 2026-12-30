@@ -17,7 +17,7 @@ related:
   - dynamics
   - kalman-filter
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Linear Algebra (18.06)'
     url: 'https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/'

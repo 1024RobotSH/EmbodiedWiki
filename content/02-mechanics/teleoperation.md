@@ -19,7 +19,7 @@ related:
   - kinematics
   - imitation-learning
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware'
     url: 'https://arxiv.org/abs/2304.13705'

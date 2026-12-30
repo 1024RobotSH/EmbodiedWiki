@@ -19,7 +19,7 @@ related:
   - costmap
   - path-search
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'A frontier-based approach for autonomous exploration'
     url: 'https://doi.org/10.1109/CIRA.1997.613851'

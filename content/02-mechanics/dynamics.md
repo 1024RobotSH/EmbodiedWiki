@@ -17,7 +17,7 @@ related:
   - impedance-control
   - mujoco
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Modern Robotics: Mechanics, Planning, and Control'
     url: 'https://hades.mech.northwestern.edu/index.php/Modern_Robotics'

@@ -17,7 +17,7 @@ related:
   - sim2real
   - domain-randomization
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'NVIDIA Isaac Sim'
     url: 'https://developer.nvidia.com/isaac/sim'

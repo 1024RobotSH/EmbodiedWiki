@@ -19,7 +19,7 @@ related:
   - synthetic-data
   - finetuning
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning'
     url: 'https://arxiv.org/abs/1011.0686'

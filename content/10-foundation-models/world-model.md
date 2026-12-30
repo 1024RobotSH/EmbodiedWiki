@@ -19,7 +19,7 @@ related:
   - transformer
   - llm
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'World Models'
     url: 'https://arxiv.org/abs/1803.10122'

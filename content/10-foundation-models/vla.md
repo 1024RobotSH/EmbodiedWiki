@@ -17,7 +17,7 @@ related:
   - llm
   - diffusion-policy
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control'
     url: 'https://arxiv.org/abs/2307.15818'

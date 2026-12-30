@@ -17,7 +17,7 @@ related:
   - foc
   - motor-drive
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'sensor_msgs/msg/JointState'
     url: 'https://docs.ros.org/en/humble/p/sensor_msgs/msg/JointState.html'

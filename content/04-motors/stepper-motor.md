@@ -17,7 +17,7 @@ related:
   - torque
   - motor-drive
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Stepper Motor'
     url: 'https://www.mathworks.com/help/sps/ref/steppermotor.html'

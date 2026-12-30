@@ -17,7 +17,7 @@ related:
   - trajectory-planning
   - urdf
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'MoveIt Documentation'
     url: 'https://moveit.picknik.ai/'

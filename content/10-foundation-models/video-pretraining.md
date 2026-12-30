@@ -19,7 +19,7 @@ related:
   - vla
   - transformer
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Video PreTraining (VPT): Learning to Act by Watching Unlabeled Online Videos'
     url: 'https://arxiv.org/abs/2206.11795'

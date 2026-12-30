@@ -19,7 +19,7 @@ related:
   - gnss
   - point-cloud
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Multisensor Data Fusion: A Review of the State-of-the-Art'
     url: 'https://doi.org/10.1016/j.inffus.2011.08.001'

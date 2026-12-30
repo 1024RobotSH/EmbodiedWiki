@@ -17,7 +17,7 @@ related:
   - prompt-engineering
   - finetuning
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks'
     url: 'https://arxiv.org/abs/2005.11401'

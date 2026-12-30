@@ -17,7 +17,7 @@ related:
   - adc
   - can
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Cortex-M Processors'
     url: 'https://developer.arm.com/Processors/Cortex-M'

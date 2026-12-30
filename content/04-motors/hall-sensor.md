@@ -17,7 +17,7 @@ related:
   - foc
   - encoder
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Hall sensors'
     url: 'https://docs.simplefoc.com/hall_sensors'

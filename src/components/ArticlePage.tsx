@@ -37,7 +37,7 @@ export default function ArticlePage({
   const categoryName = categories.find((entry) => entry.id === item.category)?.name
   const charCount = articleBody.replace(/[#>*_`$~\s]/g, '').length
   const readingMinutes = Math.max(1, Math.ceil(charCount / 500))
-  const diagram = useArticleDiagram(item.id)
+  const { state: diagramState, diagram } = useArticleDiagram(item.id)
   const toc = [
     ...sections,
     ...(item.sources.length ? [{ title: '参考资料', id: 'sources' }] : []),
@@ -97,12 +97,16 @@ export default function ArticlePage({
               ) : section.title === '通俗解释' ? (
                 <>
                   <MarkdownContent markdown={section.body} />
-                  {diagram && (
+                  {diagramState === 'ready' && diagram ? (
                     <figure className="article-diagram">
                       <div className="diagram-svg" dangerouslySetInnerHTML={{ __html: diagram.svg }} />
                       <figcaption>{diagram.caption}</figcaption>
                     </figure>
-                  )}
+                  ) : diagramState === 'loading' ? (
+                    <figure className="article-diagram" aria-busy="true">
+                      <div className="diagram-svg diagram-loading" role="status" aria-label="图解加载中" />
+                    </figure>
+                  ) : null}
                 </>
               ) : (
                 <MarkdownContent markdown={section.body} />

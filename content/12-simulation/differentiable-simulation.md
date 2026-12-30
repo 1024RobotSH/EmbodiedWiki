@@ -19,7 +19,7 @@ related:
   - sim2real
   - optimization
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Brax - A Differentiable Physics Engine for Large Scale Rigid Body Simulation'
     url: 'https://arxiv.org/abs/2106.13281'

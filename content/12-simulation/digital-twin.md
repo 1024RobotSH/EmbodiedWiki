@@ -17,7 +17,7 @@ related:
   - mujoco
   - sim2real
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'What is a digital twin?'
     url: 'https://www.ibm.com/think/topics/digital-twin'

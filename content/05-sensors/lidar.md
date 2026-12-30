@@ -17,7 +17,7 @@ related:
   - slam
   - depth-camera
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'sensor_msgs/msg/PointCloud2'
     url: 'https://docs.ros.org/en/humble/p/sensor_msgs/msg/PointCloud2.html'

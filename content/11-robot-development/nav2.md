@@ -17,7 +17,7 @@ related:
   - costmap
   - path-search
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Nav2 Documentation'
     url: 'https://docs.nav2.org/'

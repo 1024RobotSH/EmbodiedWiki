@@ -19,7 +19,7 @@ related:
   - imitation-learning
   - vla
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Scaling Laws for Neural Language Models'
     url: 'https://arxiv.org/abs/2001.08361'

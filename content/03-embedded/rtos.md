@@ -19,7 +19,7 @@ related:
   - can
   - ros2-control
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'FreeRTOS Documentation'
     url: 'https://www.freertos.org/'

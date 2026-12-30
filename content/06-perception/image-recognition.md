@@ -16,7 +16,7 @@ related:
   - image-segmentation
   - deep-learning
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'CS231n: Deep Learning for Computer Vision'
     url: 'https://cs231n.stanford.edu/'

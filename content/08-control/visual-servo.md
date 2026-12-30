@@ -17,7 +17,7 @@ related:
   - pid
   - pose-estimation
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Camera Calibration and 3D Reconstruction'
     url: 'https://docs.opencv.org/4.x/d9/d0c/group__calib3d.html'

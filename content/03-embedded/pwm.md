@@ -16,7 +16,7 @@ related:
   - motor-drive
   - foc
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: analogWrite() Language Reference
     url: 'https://docs.arduino.cc/language-reference/en/functions/analog-io/analogWrite/'

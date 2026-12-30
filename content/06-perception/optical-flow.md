@@ -17,7 +17,7 @@ related:
   - odometry
   - visual-servo
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Optical Flow'
     url: 'https://docs.opencv.org/4.x/d4/dee/tutorial_optical_flow.html'

@@ -17,7 +17,7 @@ related:
   - point-cloud
   - slam
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'OpenPose: Realtime Multi-Person 2D Pose Estimation using Part Affinity Fields'
     url: 'https://arxiv.org/abs/1812.08008'

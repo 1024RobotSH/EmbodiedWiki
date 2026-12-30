@@ -19,7 +19,7 @@ related:
   - point-cloud
   - tactile-sensor
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Dex-Net 2.0: Deep Learning to Plan Robust Grasps with Synthetic Point Clouds and Analytic Grasp Metrics'
     url: 'https://arxiv.org/abs/1703.09312'

@@ -318,7 +318,7 @@ if (errors.length) {
     await writeFile(join(articlesDir, `${article.id}.md`), article.body.trimStart(), 'utf8')
   }
 
-  const staticRoutes = ['', 'categories', 'all', 'planned']
+  const staticRoutes = ['', 'categories', 'all']
   const urls = [
     ...staticRoutes.map((route) => `  <url><loc>${siteUrl}/${route}</loc></url>`),
     ...categories.map((category) => `  <url><loc>${siteUrl}/category/${category.id}</loc></url>`),

@@ -17,7 +17,7 @@ related:
   - kinematics
   - dynamics
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Linear Algebra (18.06SC, Fall 2011)'
     url: 'https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/'

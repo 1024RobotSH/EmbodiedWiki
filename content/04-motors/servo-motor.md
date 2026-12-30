@@ -17,7 +17,7 @@ related:
   - motor-drive
   - bldc
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'SimpleFOC Documentation'
     url: 'https://docs.simplefoc.com/'

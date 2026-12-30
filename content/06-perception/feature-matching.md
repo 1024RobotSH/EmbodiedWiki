@@ -17,7 +17,7 @@ related:
   - optical-flow
   - pose-estimation
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Feature Detection and Description'
     url: 'https://docs.opencv.org/4.x/db/d27/tutorial_py_table_of_contents_feature2d.html'

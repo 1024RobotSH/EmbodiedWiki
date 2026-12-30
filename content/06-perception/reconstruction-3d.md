@@ -19,7 +19,7 @@ related:
   - pose-estimation
   - feature-matching
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Structure-from-Motion Revisited'
     url: 'https://doi.org/10.1109/CVPR.2016.445'

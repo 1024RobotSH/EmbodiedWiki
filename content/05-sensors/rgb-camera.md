@@ -16,7 +16,7 @@ related:
   - image-recognition
   - lidar
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'OpenCV Documentation (4.x)'
     url: 'https://docs.opencv.org/4.x/'

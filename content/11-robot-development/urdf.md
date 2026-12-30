@@ -17,7 +17,7 @@ related:
   - link
   - tf
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Building a Visual Robot Model with URDF'
     url: 'https://docs.ros.org/en/humble/Tutorials/Intermediate/URDF/URDF-Main.html'

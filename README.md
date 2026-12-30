@@ -15,6 +15,7 @@ npm run dev
 npm run typecheck
 npm run lint
 npm run build
+npm run smoke     # 构建后用 Playwright 跑 4 条冒烟：首页→文章（含图解）→返回、导航搜索、搜索页、404 与标题
 ```
 
 生产构建输出到 `dist/`。推送到 `main` 会触发 `.github/workflows/deploy.yml`，构建后发布到 GitHub Pages。仓库需在 Settings → Pages 中选择 GitHub Actions 作为部署源；项目站地址为 `https://1024robotsh.github.io/EmbodiedWiki/`。
@@ -26,6 +27,7 @@ npm run build
 - `design/`：视觉设计指南、设计 Token 和交互原型（`assets/design-tokens.css` 同时被产品样式引用；`assets/design-studio.css` 只服务评审预览页，不进应用产物）。
 - `docs/`：产品需求与知识内容规范。
 - `public/`：静态资源（`favicon.svg`、`robots.txt`、构建生成的 `sitemap.xml`）；知识配图目前以内联 SVG 机制图解为主，见下段。
+- `tests/` + `playwright.config.ts`：Playwright 冒烟测试，跑在 `vite preview` 起的构建产物上；本地默认用已安装的 Chrome（`PLAYWRIGHT_CHANNEL` 可覆盖），CI 用 Playwright 自带 chromium。
 
 ## 参与贡献与许可
 
@@ -44,7 +46,7 @@ npm run build
 ```bash
 npm run content:check        # 结构、元数据、KaTeX 公式、站内链接、图片路径（error）；加粗、字数、套话（warn）
 npm run diagram:check        # 内联 SVG 图解版面与登记校验
-npm run links:check          # 参考资料 URL 在线可达性（需联网）
+npm run links:check          # 参考资料 URL 在线可达性（需联网；带浏览器 UA，403/429 单列为「需人工复核」，404/超时才判失效）
 npm run traceability:check   # 生成 docs/待溯源参数清单.md
 npm run clean                # 清理 dist 与生成物（索引、正文副本、sitemap），下次 dev/build 自动重建
 ```

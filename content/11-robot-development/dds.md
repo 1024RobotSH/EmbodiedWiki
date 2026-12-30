@@ -17,7 +17,7 @@ related:
   - can
   - i2c
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Data Distribution Service (DDS) Specification, Version 1.4'
     url: 'https://www.omg.org/spec/DDS/'

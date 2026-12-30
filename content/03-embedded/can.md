@@ -17,7 +17,7 @@ related:
   - motor-drive
   - ros2
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'CAN Knowledge'
     url: 'https://www.can-cia.org/can-knowledge/'

@@ -17,7 +17,7 @@ related:
   - deep-learning
   - image-recognition
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'CS231n: Convolutional Neural Networks for Visual Recognition'
     url: 'https://cs231n.github.io/'

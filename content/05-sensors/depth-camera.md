@@ -19,7 +19,7 @@ related:
   - point-cloud
   - pose-estimation
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Depth Map from Stereo Images'
     url: 'https://docs.opencv.org/4.x/dd/d53/tutorial_py_depthmap.html'

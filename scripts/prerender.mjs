@@ -287,6 +287,19 @@ function categoryStaticHtml(category) {
 </div>`
 }
 
+function categoriesStaticHtml() {
+  const description = `按 ${categories.length} 个知识领域浏览具身智能与机器人技术：${categories.map((category) => category.name).join('、')}。`
+  return `<div class="wrap">
+<nav class="crumb" aria-label="面包屑"><a href="${href('')}">首页</a><span class="cur">知识分类</span></nav>
+<section class="page-head">
+<h1 class="nowrap">知识分类</h1>
+<p>${escapeHtml(description)}</p>
+<div class="head-tags"><span class="tag tag-brand">${categories.length} 个领域</span><span class="tag tag-green">${catalog.length} 个知识点</span></div>
+</section>
+<div class="grid-4">${categories.map(domainCardHtml).join('')}</div>
+</div>`
+}
+
 function allStaticHtml() {
   const pendingCount = catalog.length - published.length
   const description =
@@ -407,7 +420,7 @@ await writePage('', homeStaticHtml(), {
 const listPages = [
   {
     dir: 'categories',
-    body: categoryStaticHtml(categories[0]),
+    body: categoriesStaticHtml(),
     title: '知识分类 · 具知 Embodied Wiki',
     description: `按 ${categories.length} 个知识领域浏览具身智能与机器人技术：${categories.map((category) => category.name).join('、')}。`,
   },

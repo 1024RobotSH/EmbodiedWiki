@@ -17,7 +17,7 @@ related:
   - pid
   - dynamics
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Underactuated Robotics'
     url: 'https://ocw.mit.edu/courses/6-832-underactuated-robotics-spring-2009/'

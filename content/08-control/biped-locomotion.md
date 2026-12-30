@@ -19,7 +19,7 @@ related:
   - mpc
   - imu
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Biped walking pattern generation by using preview control of zero-moment point'
     url: 'https://doi.org/10.1109/ROBOT.2003.1241826'

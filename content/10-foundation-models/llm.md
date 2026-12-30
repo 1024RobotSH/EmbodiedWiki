@@ -17,7 +17,7 @@ related:
   - vlm
   - vla
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Attention Is All You Need'
     url: 'https://arxiv.org/abs/1706.03762'

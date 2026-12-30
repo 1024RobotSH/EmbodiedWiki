@@ -17,7 +17,7 @@ related:
   - kinematics
   - servo-motor
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'URDF XML: joint'
     url: 'https://wiki.ros.org/urdf/XML/joint'

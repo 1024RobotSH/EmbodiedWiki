@@ -32,35 +32,60 @@ const loaderById = new Map(
   ]),
 )
 
+// 已加载的图解留在内存里：同一次会话内来回切文章不必重新拉取，也不再闪一次占位。
+const diagramCache = new Map<string, ArticleDiagram>()
+
 export function hasArticleDiagram(id: string): boolean {
   return loaderById.has(id) && Boolean(registry[id])
 }
 
 export async function loadArticleDiagram(id: string): Promise<ArticleDiagram | null> {
+  const cached = diagramCache.get(id)
+  if (cached) return cached
   const load = loaderById.get(id)
   const entry = registry[id]
   if (!load || !entry) return null
   const svg = await load()
-  return {
+  const diagram: ArticleDiagram = {
     svg,
     caption: entry.caption,
     kind: (entry.kind as ArticleDiagram['kind']) ?? 'static',
     alt: entry.alt ?? entry.caption,
   }
+  diagramCache.set(id, diagram)
+  return diagram
 }
 
-export function useArticleDiagram(id: string): ArticleDiagram | null {
-  const [state, setState] = useState<{ id: string; diagram: ArticleDiagram | null } | null>(null)
+export type ArticleDiagramState = 'none' | 'loading' | 'ready' | 'error'
+
+export function useArticleDiagram(id: string): {
+  state: ArticleDiagramState
+  diagram: ArticleDiagram | null
+} {
+  const [entry, setEntry] = useState<{
+    id: string
+    diagram: ArticleDiagram | null
+    failed: boolean
+  } | null>(null)
+
   useEffect(() => {
+    if (!hasArticleDiagram(id)) return
     let active = true
-    loadArticleDiagram(id).then((diagram) => {
-      if (active) setState({ id, diagram })
-    })
+    loadArticleDiagram(id)
+      .then((diagram) => {
+        if (active) setEntry({ id, diagram, failed: false })
+      })
+      .catch(() => {
+        // 单张图解拉取失败不应打断正文阅读，也不抛未处理的 Promise 拒绝。
+        if (active) setEntry({ id, diagram: null, failed: true })
+      })
     return () => {
       active = false
     }
   }, [id])
-  if (!hasArticleDiagram(id)) return null
-  if (state?.id === id) return state.diagram
-  return null
+
+  if (!hasArticleDiagram(id)) return { state: 'none', diagram: null }
+  if (entry?.id !== id) return { state: 'loading', diagram: null }
+  if (entry.diagram) return { state: 'ready', diagram: entry.diagram }
+  return { state: 'error', diagram: null }
 }

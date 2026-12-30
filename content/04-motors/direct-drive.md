@@ -19,7 +19,7 @@ related:
   - reducer
   - motor-drive
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Design Principles for Energy-Efficient Legged Locomotion and Implementation on the MIT Cheetah Robot'
     url: 'https://doi.org/10.1109/TMECH.2014.2339013'

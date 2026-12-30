@@ -18,7 +18,7 @@ related:
   - dynamics
   - physics-engine
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Single Variable Calculus (18.01SC, Fall 2010)'
     url: 'https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/'

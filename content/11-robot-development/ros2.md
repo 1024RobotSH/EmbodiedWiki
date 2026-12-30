@@ -18,7 +18,7 @@ related:
   - urdf
   - rviz
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: ROS 2 Documentation
     url: 'https://docs.ros.org/en/humble/'

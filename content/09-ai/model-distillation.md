@@ -19,7 +19,7 @@ related:
   - transformer
   - edge-deployment
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Distilling the Knowledge in a Neural Network'
     url: 'https://arxiv.org/abs/1503.02531'

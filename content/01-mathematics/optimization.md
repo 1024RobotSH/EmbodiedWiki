@@ -17,7 +17,7 @@ related:
   - trajectory-planning
   - deep-learning
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Convex Optimization'
     url: 'https://web.stanford.edu/~boyd/cvxbook/'

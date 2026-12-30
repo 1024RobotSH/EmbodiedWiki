@@ -18,7 +18,7 @@ related:
   - foc
   - trajectory-planning
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: PID Control (Chapter 11, Feedback Systems)
     url: 'https://fbswiki.org/wiki/index.php/PID_Control'

@@ -18,7 +18,7 @@ related:
   - loss-function
   - particle-filter
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'A Mathematical Theory of Communication'
     url: 'https://ieeexplore.ieee.org/document/6769990'

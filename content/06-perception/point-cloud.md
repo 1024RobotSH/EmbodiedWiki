@@ -17,7 +17,7 @@ related:
   - depth-camera
   - object-detection
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Open3D Documentation'
     url: 'https://www.open3d.org/docs/'

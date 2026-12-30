@@ -17,7 +17,7 @@ related:
   - gpio
   - pwm
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'attachInterrupt()'
     url: 'https://docs.arduino.cc/language-reference/en/functions/external-interrupts/attachInterrupt/'

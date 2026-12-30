@@ -19,7 +19,7 @@ related:
   - lidar
   - least-squares
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'A Flexible New Technique for Camera Calibration'
     url: 'https://doi.org/10.1109/34.888718'

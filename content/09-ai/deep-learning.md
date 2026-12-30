@@ -17,7 +17,7 @@ related:
   - machine-learning
   - transformer
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Deep Learning'
     url: 'https://www.deeplearningbook.org/'

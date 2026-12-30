@@ -17,7 +17,7 @@ related:
   - obstacle-avoidance
   - trajectory-planning
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'Introduction to A*'
     url: 'https://www.redblobgames.com/pathfinding/a-star/introduction.html'

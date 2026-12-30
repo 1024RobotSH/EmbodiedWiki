@@ -17,7 +17,7 @@ related:
   - odometry
   - slam
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'sensor_msgs/msg/NavSatFix'
     url: 'https://docs.ros.org/en/humble/p/sensor_msgs/msg/NavSatFix.html'

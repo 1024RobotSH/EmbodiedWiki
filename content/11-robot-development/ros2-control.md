@@ -17,7 +17,7 @@ related:
   - moveit2
   - urdf
 status: published
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-30'
 sources:
   - title: 'ros2_control Documentation'
     url: 'https://control.ros.org/'
