@@ -245,12 +245,18 @@ function homeStaticHtml() {
 
 function categoryStaticHtml(category) {
   const categoryItems = catalog.filter((item) => item.category === category.id)
-  const beginnerCount = categoryItems.filter((item) => item.difficulty === 'beginner').length
-  const typeCounts = new Map()
-  for (const item of categoryItems) {
-    typeCounts.set(item.type, (typeCounts.get(item.type) ?? 0) + 1)
-  }
-  const sortedTypes = [...typeCounts.entries()].sort((a, b) => b[1] - a[1])
+  const levels = ['beginner', 'intermediate', 'advanced']
+  const levelStats = levels
+    .map((level) => ({
+      level,
+      label: DIFFICULTY_LABELS[level] || level,
+      count: categoryItems.filter((item) => item.difficulty === level).length,
+    }))
+    .filter((entry) => entry.count > 0 || entry.level === 'beginner')
+  const barLevels = levelStats.filter((entry) => entry.count > 0)
+  const starter =
+    categoryItems.find((item) => item.difficulty === 'beginner') ?? categoryItems[0]
+  const levelAria = levelStats.map((entry) => `${entry.label} ${entry.count} 篇`).join('，')
   return `<div class="wrap">
 <header class="cat-head"><h1>知识分类</h1><span class="cat-head-en">Browse by Domain</span></header>
 <div class="cat-layout">
@@ -270,14 +276,20 @@ function categoryStaticHtml(category) {
 <aside class="cat-facts" aria-label="领域速览">
 <div class="cat-facts-stats">
 <div class="cat-fact"><strong>${categoryItems.length}</strong><span>个知识点</span></div>
-<div class="cat-fact"><strong class="is-warm">${beginnerCount}</strong><span>篇入门</span></div>
-</div>
-<div class="cat-facts-types">${sortedTypes
+${levelStats
     .map(
-      ([type, count]) =>
-        `<span class="cat-type">${escapeHtml(TYPE_LABELS[type] || type)}<b>${count}</b></span>`,
+      (entry) =>
+        `<div class="cat-fact"><strong class="is-${entry.level}">${entry.count}</strong><span>篇${escapeHtml(entry.label)}</span></div>`,
+    )
+    .join('\n')}
+</div>
+<div class="cat-facts-bar" role="img" aria-label="难度分布：${escapeHtml(levelAria)}">${barLevels
+    .map(
+      (entry) =>
+        `<span class="cat-facts-seg is-${entry.level}" style="width:${((entry.count / categoryItems.length) * 100).toFixed(1)}%"></span>`,
     )
     .join('')}</div>
+${starter ? `<a class="cat-start" href="${href(`knowledge/${starter.id}`)}" aria-label="从这里开始阅读：${escapeHtml(starter.title)}"><span class="cat-start-kicker">从这里开始</span><span class="cat-start-title nowrap">${escapeHtml(starter.title)}</span><span class="cat-start-go" aria-hidden="true">→</span></a>` : ''}
 </aside>
 </div>
 </section>

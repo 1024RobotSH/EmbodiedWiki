@@ -305,17 +305,20 @@
 }
 
 .cat-facts {
-  flex: 0 0 300px;
+  flex: 0 1 300px;
+  min-width: 240px;
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 10px;
   padding-left: 26px;
   border-left: 1px dashed rgba(120, 138, 190, 0.4);
 }
 
 .cat-facts-stats {
-  display: flex;
-  gap: 26px;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  gap: 8px;
 }
 
 .cat-fact {
@@ -333,8 +336,16 @@
   color: var(--brand-deep);
 }
 
-.cat-fact strong.is-warm {
+.cat-fact strong.is-beginner {
+  color: var(--accent-green);
+}
+
+.cat-fact strong.is-intermediate {
   color: var(--accent-warm);
+}
+
+.cat-fact strong.is-advanced {
+  color: var(--brand);
 }
 
 .cat-fact span {
@@ -344,32 +355,73 @@
   white-space: nowrap;
 }
 
-.cat-facts-types {
+.cat-facts-bar {
   display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
+  width: 100%;
+  height: 7px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: rgba(206, 217, 238, 0.6);
 }
 
-.cat-type {
-  display: inline-flex;
+.cat-facts-seg {
+  height: 100%;
+  min-width: 4px;
+}
+
+.cat-facts-seg.is-beginner {
+  background: var(--accent-green);
+}
+
+.cat-facts-seg.is-intermediate {
+  background: var(--accent-warm);
+}
+
+.cat-facts-seg.is-advanced {
+  background: var(--brand);
+}
+
+.cat-start {
+  display: flex;
   align-items: center;
-  gap: 5px;
-  padding: 3px 8px;
+  gap: 8px;
+  padding: 7px 10px;
   border: 1px solid rgba(206, 217, 238, 0.9);
-  border-radius: 6px;
-  background: rgba(255, 255, 255, 0.7);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.74);
+  font-size: 12px;
+  color: var(--ink-2);
+  transition: border-color 0.16s ease, background 0.16s ease, color 0.16s ease;
+}
+
+.cat-start:hover {
+  border-color: rgba(69, 88, 232, 0.4);
+  background: #fff;
+  color: var(--brand-deep);
+}
+
+.cat-start-kicker {
+  flex: 0 0 auto;
   font-size: 11px;
   font-weight: 700;
-  color: var(--ink-2);
-  white-space: nowrap;
+  color: var(--ink-3);
 }
 
-.cat-type b {
+.cat-start-title {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ink-1);
+}
+
+.cat-start-go {
+  flex: 0 0 auto;
   font-family: var(--font-en);
-  font-variant-numeric: tabular-nums;
-  font-size: 11px;
-  font-weight: 800;
-  color: var(--brand-deep);
+  font-weight: 700;
+  color: var(--brand);
 }
 
 .know-grid {
@@ -489,12 +541,13 @@
   }
 
   .cat-facts {
-    flex: 0 0 260px;
+    flex: 0 1 260px;
+    min-width: 210px;
     padding-left: 20px;
   }
 
   .cat-facts-stats {
-    gap: 20px;
+    gap: 6px;
   }
 }
 

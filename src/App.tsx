@@ -647,14 +647,18 @@ function CategoryBrowser({ activeId }: { activeId: string }) {
   if (!category) return <NotFoundPage />
 
   const categoryItems = items.filter((item) => item.category === category.id)
-  const beginnerCount = categoryItems.filter(
-    (item) => item.difficulty === 'beginner',
-  ).length
-  const typeCounts = new Map<string, number>()
-  for (const item of categoryItems) {
-    typeCounts.set(item.type, (typeCounts.get(item.type) ?? 0) + 1)
-  }
-  const sortedTypes = [...typeCounts.entries()].sort((a, b) => b[1] - a[1])
+  const levels = ['beginner', 'intermediate', 'advanced'] as const
+  const levelStats = levels
+    .map((level) => ({
+      level,
+      label: DIFFICULTY_LABELS[level] || level,
+      count: categoryItems.filter((item) => item.difficulty === level).length,
+    }))
+    .filter((entry) => entry.count > 0 || entry.level === 'beginner')
+  const barLevels = levelStats.filter((entry) => entry.count > 0)
+  const starter =
+    categoryItems.find((item) => item.difficulty === 'beginner') ?? categoryItems[0]
+  const levelAria = levelStats.map((entry) => `${entry.label} ${entry.count} 篇`).join('，')
 
   return (
     <div className="wrap">
@@ -699,19 +703,41 @@ function CategoryBrowser({ activeId }: { activeId: string }) {
                     <strong>{categoryItems.length}</strong>
                     <span>个知识点</span>
                   </div>
-                  <div className="cat-fact">
-                    <strong className="is-warm">{beginnerCount}</strong>
-                    <span>篇入门</span>
-                  </div>
-                </div>
-                <div className="cat-facts-types">
-                  {sortedTypes.map(([type, count]) => (
-                    <span className="cat-type" key={type}>
-                      {TYPE_LABELS[type] || type}
-                      <b>{count}</b>
-                    </span>
+                  {levelStats.map((entry) => (
+                    <div className="cat-fact" key={entry.level}>
+                      <strong className={`is-${entry.level}`}>{entry.count}</strong>
+                      <span>篇{entry.label}</span>
+                    </div>
                   ))}
                 </div>
+                <div
+                  className="cat-facts-bar"
+                  role="img"
+                  aria-label={`难度分布：${levelAria}`}
+                >
+                  {barLevels.map((entry) => (
+                    <span
+                      className={`cat-facts-seg is-${entry.level}`}
+                      key={entry.level}
+                      style={{
+                        width: `${((entry.count / categoryItems.length) * 100).toFixed(1)}%`,
+                      }}
+                    />
+                  ))}
+                </div>
+                {starter && (
+                  <Link
+                    className="cat-start"
+                    to={`/knowledge/${starter.id}`}
+                    aria-label={`从这里开始阅读：${starter.title}`}
+                  >
+                    <span className="cat-start-kicker">从这里开始</span>
+                    <span className="cat-start-title nowrap">{starter.title}</span>
+                    <span className="cat-start-go" aria-hidden="true">
+                      →
+                    </span>
+                  </Link>
+                )}
               </aside>
             </div>
           </section>
