@@ -288,8 +288,10 @@ function SiteLayout() {
                 <path d="M9.9 16.9h4.2" stroke="#fff" strokeWidth="1.9" strokeLinecap="round" />
               </svg>
             </span>
-            <span className="brand-cn nowrap">具知</span>
-            <span className="brand-en nowrap">EMBODIED WIKI</span>
+            <span className="brand-text">
+              <span className="brand-cn nowrap">具知</span>
+              <span className="brand-en nowrap">EMBODIED WIKI</span>
+            </span>
           </Link>
           <nav className={`nav-links ${menuOpen ? 'open' : ''}`} aria-label="主导航">
             <NavLink to="/" end className={activePage === 'home' ? 'on' : ''}>
