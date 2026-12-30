@@ -1,27 +1,38 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="信息论对比：信息熵衡量平均意外程度，交叉熵等于熵加 KL 散度" xmlns="http://www.w3.org/2000/svg" data-layout="table">
-<defs>
-    <marker id="information-theory-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#4f46b8" />
-    </marker>
-  </defs>
-  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">信息论：意外越多，信息越大</text>
-  <text x="16" y="45" font-size="10.5" fill="#7c879d">概率越小信息越大；熵是平均意外程度，也是压缩下限</text>
-  <rect x="14" y="52" width="532" height="140" rx="12" fill="#ffffff" stroke="#d8d6ef" stroke-width="1.5" />
-  <text x="147" text-anchor="middle" y="78" font-size="12.5" font-weight="700" fill="#36307d">信息熵</text>
-  <text x="413" text-anchor="middle" y="78" font-size="12.5" font-weight="700" fill="#36307d">交叉熵</text>
-  <circle cx="280" cy="70" r="11" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
-  <text x="280" y="73.4" font-size="10.5" font-weight="700" fill="#4c5770" text-anchor="middle">VS</text>
-  <line x1="30" y1="90" x2="530" y2="90" stroke="#d8d6ef" stroke-width="1.5" />
-  <line x1="280" y1="97" x2="280" y2="181" stroke="#d8d6ef" stroke-width="1.5" />
-  <text x="147" text-anchor="middle" y="112" font-size="10.5" fill="#4c5770">概率越小，信息量越大</text>
-  <text x="413" text-anchor="middle" y="112" font-size="10.5" fill="#4c5770">衡量两个分布差多远</text>
-  <text x="147" text-anchor="middle" y="135" font-size="10.5" fill="#4c5770">熵是平均意外程度</text>
-  <text x="413" text-anchor="middle" y="135" font-size="10.5" fill="#4c5770">交叉熵 = 熵 + KL 散度</text>
-  <text x="147" text-anchor="middle" y="158" font-size="10.5" fill="#4c5770">底数决定单位：比特或奈特</text>
-  <text x="413" text-anchor="middle" y="158" font-size="10.5" fill="#4c5770">分类损失的常用写法</text>
-  <text x="147" text-anchor="middle" y="181" font-size="10.5" fill="#4c5770">无损压缩压不到熵以下</text>
-  <text x="413" text-anchor="middle" y="181" font-size="10.5" fill="#4c5770">奈特换比特要乘 ln2</text>
-  <rect x="16" y="196" width="528" height="26" rx="9" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
-  <text x="280" y="212.6" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">log 取自然对数时单位是奈特，换比特要乘 ln2 换算</text>
-  <text x="16" y="239" font-size="10.5" fill="#7c879d">10 类均匀瞎猜：log₂10 ≈ 3.32 比特，换自然对数是 2.30 奈特</text>
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" data-layout="chart" aria-label="信息量比特块与交叉熵堆叠柱示意图">
+  <text x="16" y="24" font-size="13" font-weight="700" fill="#161d2e">意外程度 → 要几个比特</text>
+  <text x="16" y="42" font-size="10.5" fill="#7c879d">信息量 = −log₂p：概率越小，编码越长</text>
+
+  <rect x="14" y="52" width="252" height="152" rx="12" fill="#faf9ff" stroke="#d8d6ef" data-bg="1"/>
+  <text x="26" y="72" font-size="11" font-weight="700" fill="#36307d">同一件事，发生的概率不同</text>
+  <text x="26" y="106" font-size="10.5" fill="#4c5770">常见 p = 0.9</text>
+  <rect x="112" y="90" width="20" height="20" rx="4" fill="#c9b6e4" stroke="#fff" stroke-width="1.5"/>
+  <text x="140" y="105" font-size="10.5" font-weight="700" fill="#36307d">0.15 bit</text>
+  <text x="26" y="166" font-size="10.5" fill="#4c5770">罕见 p = 0.1</text>
+  <rect x="112" y="150" width="20" height="20" rx="4" fill="#4f46b8" stroke="#fff" stroke-width="1.5"/>
+  <rect x="134" y="150" width="20" height="20" rx="4" fill="#6c5fd0" stroke="#fff" stroke-width="1.5"/>
+  <rect x="156" y="150" width="20" height="20" rx="4" fill="#8a7ede" stroke="#fff" stroke-width="1.5"/>
+  <rect x="178" y="150" width="20" height="20" rx="4" fill="#a99fea" stroke="#fff" stroke-width="1.5"/>
+  <text x="208" y="165" font-size="10.5" font-weight="700" fill="#36307d">3.32 bit</text>
+  <path d="M112 134 H198" stroke="#d8d6ef" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <text x="26" y="192" font-size="10.5" fill="#7c879d">越意外，需要越多比特</text>
+
+  <rect x="280" y="52" width="266" height="152" rx="12" fill="#faf9ff" stroke="#d8d6ef" data-bg="1"/>
+  <text x="292" y="72" font-size="11" font-weight="700" fill="#36307d">模型猜错的部分，就是 KL</text>
+  <g font-size="10.5" fill="#4c5770">
+    <text x="294" y="106">真分布 p</text>
+    <text x="294" y="142">模型 q</text>
+  </g>
+  <rect x="360" y="90" width="76" height="14" rx="3" fill="#4f46b8"/>
+  <rect x="360" y="126" width="44" height="14" rx="3" fill="#e6b45a"/>
+  <text x="444" y="102" font-size="10.5" fill="#4c5770">猜得准</text>
+  <text x="412" y="138" font-size="10.5" fill="#8a5a13">偏了</text>
+  <path d="M360 158 H440" stroke="#d8d6ef" stroke-width="1.5"/>
+  <text x="294" y="180" font-size="10.5" fill="#4c5770">交叉熵 =</text>
+  <rect x="358" y="164" width="58" height="22" rx="4" fill="#4f46b8" data-bg="1"/>
+  <rect x="418" y="164" width="34" height="22" rx="4" fill="#e6b45a" data-bg="1"/>
+  <text x="387" y="179" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">熵 H</text>
+  <text x="435" y="179" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">KL</text>
+  <text x="460" y="179" font-size="10.5" font-weight="700" fill="#36307d">额外意外</text>
+
+  <text x="16" y="232" font-size="10.5" fill="#7c879d">10 类均匀瞎猜：log₂10 ≈ 3.32 比特 = 2.30 奈特（换底别搞混）</text>
 </svg>

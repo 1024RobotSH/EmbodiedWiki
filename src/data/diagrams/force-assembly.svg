@@ -1,43 +1,10 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="轴孔装配力曲线：接触时出现小尖峰，滑入阶段力很低并伴有摩擦抖动，到底瞬间力急剧上升超过阈值；左下螺旋轨迹表示力超阈值就改方向、边转边找孔，轴径 10 毫米、间隙 0.02 毫米" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <marker id="asm-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#4558e8" />
-    </marker>
-  </defs>
-
-  <!-- 右侧说明面板 -->
-  <rect x="326" y="24" width="226" height="200" rx="14" fill="#f5f7fc" stroke="#d8e0ee" />
-  <text x="342" y="52" font-size="12.5" font-weight="700" fill="#161d2e">插孔三步：碰、滑、到底</text>
-  <line x1="342" y1="64" x2="536" y2="64" stroke="#d8e0ee" stroke-width="1.5" />
-  <text x="342" y="88" font-size="11" fill="#4c5770">接触一个尖峰，说明碰到孔口了</text>
-  <text x="342" y="108" font-size="11" fill="#4c5770">滑入力很小，靠螺旋轨迹找正</text>
-  <text x="342" y="128" font-size="11" fill="#4c5770">到底力骤升，必须立刻停手</text>
-  <text x="342" y="148" font-size="11" fill="#4c5770">先对中再下压，别指望硬插进去</text>
-  <text x="342" y="172" font-size="11" fill="#b8862b">阈值太高压坏轴，太低找不准</text>
-  <text x="342" y="196" font-size="10.5" fill="#7c879d">间隙只有 0.02 毫米，全靠力觉试探</text>
-
-  <!-- 力曲线坐标框 -->
-  <line x1="44" y1="36" x2="44" y2="116" stroke="#b9c4ef" stroke-width="1.5" />
-  <line x1="44" y1="116" x2="290" y2="116" stroke="#b9c4ef" stroke-width="1.5" />
-  <line x1="110" y1="42" x2="110" y2="116" stroke="#dbe2f0" stroke-width="2" stroke-dasharray="4 4" />
-  <line x1="190" y1="42" x2="190" y2="116" stroke="#dbe2f0" stroke-width="2" stroke-dasharray="4 4" />
-  <line x1="44" y1="86" x2="290" y2="86" stroke="#b8862b" stroke-width="2" stroke-dasharray="6 4" />
-  <text x="52" y="80" font-size="10.5" fill="#b8862b">力阈值 30 N</text>
-
-  <!-- 三阶段力曲线 -->
-  <path d="M44 112 C62 112, 68 112, 76 112 C84 112, 86 100, 94 98 C102 96, 106 110, 118 111 C132 113, 140 106, 152 107 C164 108, 174 103, 184 104 C198 105, 202 104, 210 96 C226 80, 240 52, 262 50 L290 50" fill="none" stroke="#4558e8" stroke-width="2.4" />
-
-  <text x="77" y="131" font-size="11" font-weight="600" fill="#4c5770" text-anchor="middle">接触</text>
-  <text x="150" y="131" font-size="11" font-weight="600" fill="#4c5770" text-anchor="middle">滑入</text>
-  <text x="240" y="131" font-size="11" font-weight="600" fill="#4c5770" text-anchor="middle">到底</text>
-
-  <!-- 螺旋搜索轨迹 -->
-  <path d="M88 186 a5 5 0 1 1 10 0 a10 10 0 1 1 -20 0 a15 15 0 1 1 30 0 a20 20 0 1 1 -40 0 a25 25 0 1 1 50 0 a30 30 0 1 1 -60 0" fill="none" stroke="#4558e8" stroke-width="2" />
-  <circle cx="88" cy="186" r="3" fill="#2f3fc4" />
-  <text x="88" y="236" font-size="10.5" fill="#7c879d" text-anchor="middle">螺旋搜索</text>
-
-  <!-- 关键数字 -->
-  <text x="140" y="160" font-size="11" fill="#2f3fc4">轴径 10 毫米、间隙 0.02 毫米</text>
-  <text x="140" y="180" font-size="11" fill="#2f3fc4">力超阈值就改方向，沿螺旋找孔</text>
-  <text x="140" y="200" font-size="11" fill="#7c879d">孔口倒角能兜住一点偏差</text>
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="轴孔装配示意图：轴插入孔的力曲线分接触、滑入、到底三段，右侧为螺旋搜索轨迹与力阈值判据" data-layout="flow">
+<defs>
+  <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#2f3fc4"/></marker>
+  <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#b8862b"/></marker>
+</defs>
+<text x="16" y="23" font-size="13" font-weight="700" fill="#161d2e" text-anchor="start">力控装配</text>
+<text x="16" y="40" font-size="10.5" fill="#7c879d" text-anchor="start">接触一个尖峰，说明碰到孔口了</text>
+<rect x="16" y="62" width="528" height="140" rx="8" fill="#f9f9fd" stroke="#c5c9ee" stroke-width="1.6" data-bg="1"/><circle cx="91" cy="126" r="22" fill="#b8862b" stroke="#b8862b" stroke-width="2" data-bg="1"/><text x="91" y="130" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">1</text><text x="91" y="172" font-size="10.5" font-weight="600" fill="#b8862b" text-anchor="middle">接触</text><line x1="115" y1="126" x2="193" y2="126" stroke="#2f3fc4" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/><circle cx="217" cy="126" r="22" fill="#fff" stroke="#2f3fc4" stroke-width="2" data-bg="1"/><text x="217" y="130" font-size="12" font-weight="700" fill="#2f3fc4" text-anchor="middle">2</text><text x="217" y="172" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">滑入</text><line x1="241" y1="126" x2="319" y2="126" stroke="#2f3fc4" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/><circle cx="343" cy="126" r="22" fill="#fff" stroke="#2f3fc4" stroke-width="2" data-bg="1"/><text x="343" y="130" font-size="12" font-weight="700" fill="#2f3fc4" text-anchor="middle">3</text><text x="343" y="172" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">到底</text><line x1="367" y1="126" x2="445" y2="126" stroke="#2f3fc4" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/><circle cx="469" cy="126" r="22" fill="#fff" stroke="#2f3fc4" stroke-width="2" data-bg="1"/><text x="469" y="130" font-size="12" font-weight="700" fill="#2f3fc4" text-anchor="middle">4</text><text x="469" y="172" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">螺旋搜索</text><rect x="204" y="180" width="152" height="20" rx="5" fill="#f6f0e6" stroke="#dcc395" stroke-width="1.6" data-bg="1"/><text x="280" y="193.8" font-size="10.5" font-weight="700" fill="#b8862b" text-anchor="middle">力阈值 30 N</text>
 </svg>

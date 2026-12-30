@@ -1,36 +1,11 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="仿真评测与真机评测对比：仿真快而可复现，真机可信但昂贵" xmlns="http://www.w3.org/2000/svg" data-layout="columns">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="仿真评测与真机评测对比图：仿真可复现适合筛选，真机最可信但每任务需至少 20 次试验并记录失败类型" data-layout="columns">
 <defs>
-    <marker id="arr-7tgx0l" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#2f5fd0" />
-    </marker>
-  </defs>
-  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">仿真评测与真机评测：互补不是替代</text>
-  <text x="16" y="45" font-size="10.5" fill="#7c879d">仿真负责快速筛选，真机负责最终签字</text>
-  <rect x="14" y="52" width="240" height="136" rx="12" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" />
-  <text x="134" y="78" font-size="13" font-weight="700" fill="#1e3a8a" text-anchor="middle">仿真评测</text>
-  <line x1="28" y1="89" x2="240" y2="89" stroke="#d3dfff" stroke-width="1.5" />
-  <circle cx="32" cy="103.4" r="2.8" fill="#2f5fd0" />
-  <text x="43" y="107" font-size="10.5" fill="#4c5770">跑得快，可大规模重复</text>
-  <circle cx="32" cy="126.4" r="2.8" fill="#2f5fd0" />
-  <text x="43" y="130" font-size="10.5" fill="#4c5770">版本与随机种子可复现</text>
-  <circle cx="32" cy="149.4" r="2.8" fill="#2f5fd0" />
-  <text x="43" y="153" font-size="10.5" fill="#4c5770">存在现实差距，分数偏高</text>
-  <circle cx="32" cy="172.4" r="2.8" fill="#2f5fd0" />
-  <text x="43" y="176" font-size="10.5" fill="#4c5770">适合前期筛选与消融</text>
-  <rect x="306" y="52" width="240" height="136" rx="12" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" />
-  <text x="426" y="78" font-size="13" font-weight="700" fill="#1e3a8a" text-anchor="middle">真机评测</text>
-  <line x1="320" y1="89" x2="532" y2="89" stroke="#d3dfff" stroke-width="1.5" />
-  <circle cx="324" cy="103.4" r="2.8" fill="#2f5fd0" />
-  <text x="335" y="107" font-size="10.5" fill="#4c5770">结果最可信，成本最高</text>
-  <circle cx="324" cy="126.4" r="2.8" fill="#2f5fd0" />
-  <text x="335" y="130" font-size="10.5" fill="#4c5770">每任务至少 20 次独立试验</text>
-  <circle cx="324" cy="149.4" r="2.8" fill="#2f5fd0" />
-  <text x="335" y="153" font-size="10.5" fill="#4c5770">连续跑要防标定漂移</text>
-  <circle cx="324" cy="172.4" r="2.8" fill="#2f5fd0" />
-  <text x="335" y="176" font-size="10.5" fill="#4c5770">记录失败类型与干预次数</text>
-  <circle cx="280" cy="120" r="14" fill="#fffdf9" stroke="#d3dfff" stroke-width="1.5" />
-  <text x="280" y="123.8" font-size="11" font-weight="700" fill="#1e3a8a" text-anchor="middle">VS</text>
-  <rect x="16" y="196" width="528" height="26" rx="9" fill="#f7f9ff" stroke="#d3dfff" stroke-width="1.5" />
-  <text x="280" y="212.6" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">先仿真筛选，再真机验证：每任务 20 到 50 次，公开全部结果</text>
-  <text x="16" y="239" font-size="10.5" fill="#7c879d">只拿最好的一次当结论，是评测里最常见的自欺欺人</text>
+  <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#1e3a8a"/></marker>
+  <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#b8862b"/></marker>
+</defs>
+<text x="16" y="23" font-size="13" font-weight="700" fill="#161d2e" text-anchor="start">真机评测与指标</text>
+<text x="16" y="40" font-size="10.5" fill="#7c879d" text-anchor="start">仿真负责快速筛选，真机负责最终签字</text>
+<text x="16" y="232" font-size="10.5" fill="#7c879d" text-anchor="start">只拿最好的一次当结论，是评测里最常见的自欺欺人</text>
+<rect x="16" y="60" width="252" height="144" rx="8" fill="#f4f5f9" stroke="#8f9dc5" stroke-width="1.6" data-bg="1"/><rect x="28" y="72" width="228" height="22" rx="5" fill="#dde1ed" data-bg="1"/><text x="142" y="87" font-size="11" font-weight="700" fill="#1e3a8a" text-anchor="middle">仿真评测</text><circle cx="78" cy="128" r="13" fill="#fff" stroke="#1e3a8a" stroke-width="1.6"/><circle cx="78" cy="128" r="5" fill="#1e3a8a"/><path d="M148 128 H153 L155 122 L159 134 L163 122 L167 134 L171 122 L175 134 L179 128 H184" fill="none" stroke="#1e3a8a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="202" y="118" width="22" height="20" rx="3" fill="#b0bad6" stroke="#1e3a8a" stroke-width="1.6" data-bg="1"/><text x="142" y="174" font-size="10.5" font-weight="700" fill="#1e3a8a" text-anchor="middle">快、可复现</text><rect x="292" y="60" width="252" height="144" rx="8" fill="#fbf9f4" stroke="#dcc395" stroke-width="1.6" data-bg="1"/><rect x="304" y="72" width="228" height="22" rx="5" fill="#f4eddf" data-bg="1"/><text x="418" y="87" font-size="11" font-weight="700" fill="#b8862b" text-anchor="middle">真机评测</text><rect x="357" y="119" width="18" height="18" rx="2" fill="#fff" stroke="#b8862b" stroke-width="1.6" data-bg="1"/><line x1="360" y1="115" x2="360" y2="119" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round"/><line x1="360" y1="137" x2="360" y2="141" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round"/><line x1="353" y1="122" x2="357" y2="122" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round"/><line x1="375" y1="122" x2="379" y2="122" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round"/><line x1="366" y1="115" x2="366" y2="119" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round"/><line x1="366" y1="137" x2="366" y2="141" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round"/><line x1="353" y1="128" x2="357" y2="128" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round"/><line x1="375" y1="128" x2="379" y2="128" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round"/><line x1="372" y1="115" x2="372" y2="119" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round"/><line x1="372" y1="137" x2="372" y2="141" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round"/><line x1="353" y1="134" x2="357" y2="134" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round"/><line x1="375" y1="134" x2="379" y2="134" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round"/><rect x="362" y="124" width="8" height="8" rx="1" fill="#eadbbf" data-bg="1"/><path d="M444 130 Q449 117 454 130 T464 130 T474 130" fill="none" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><line x1="388" y1="128" x2="434" y2="128" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/><text x="418" y="174" font-size="10.5" font-weight="700" fill="#b8862b" text-anchor="middle">最可信、成本高</text><circle cx="280" cy="132" r="14" fill="#fff" stroke="#7c879d" stroke-width="1.6" data-bg="1"/><text x="280" y="136" font-size="10.5" font-weight="700" fill="#7c879d" text-anchor="middle">VS</text>
 </svg>

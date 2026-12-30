@@ -1,0 +1,76 @@
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" data-layout="cutaway" aria-label="八组机械臂逆解姿态与限位筛选示意图">
+  <text x="16" y="24" font-size="12.5" font-weight="700" fill="#161d2e">正解：24 个数 → 6 个矩阵 → 末端位姿</text>
+
+  <rect x="18" y="40" width="88" height="102" rx="6" fill="#fdf7f0" stroke="#e4c9a8" data-bg="1"/>
+  <g stroke="#ecd9c2" stroke-width="1.6">
+    <line x1="22" y1="57" x2="102" y2="57"/><line x1="22" y1="74" x2="102" y2="74"/>
+    <line x1="22" y1="91" x2="102" y2="91"/><line x1="22" y1="108" x2="102" y2="108"/>
+    <line x1="22" y1="125" x2="102" y2="125"/>
+    <line x1="40" y1="40" x2="40" y2="142"/><line x1="60" y1="40" x2="60" y2="142"/>
+    <line x1="80" y1="40" x2="80" y2="142"/>
+  </g>
+  <g font-size="10.5" fill="#8a4a10" text-anchor="middle">
+    <text x="29" y="53">a</text><text x="50" y="53">α</text><text x="70" y="53">d</text><text x="91" y="53">θ</text>
+  </g>
+  <g fill="#f0c89b">
+    <rect x="22" y="58" width="18" height="15"/><rect x="41" y="58" width="19" height="15"/><rect x="61" y="58" width="19" height="15"/><rect x="81" y="58" width="19" height="15"/>
+    <rect x="22" y="75" width="18" height="15"/><rect x="41" y="75" width="19" height="15"/><rect x="61" y="75" width="19" height="15"/><rect x="81" y="75" width="19" height="15"/>
+    <rect x="22" y="92" width="18" height="15"/><rect x="41" y="92" width="19" height="15"/><rect x="61" y="92" width="19" height="15"/><rect x="81" y="92" width="19" height="15"/>
+    <rect x="22" y="109" width="18" height="15"/><rect x="41" y="109" width="19" height="15"/><rect x="61" y="109" width="19" height="15"/><rect x="81" y="109" width="19" height="15"/>
+    <rect x="22" y="126" width="18" height="15"/><rect x="41" y="126" width="19" height="15"/><rect x="61" y="126" width="19" height="15"/><rect x="81" y="126" width="19" height="15"/>
+  </g>
+  <text x="62" y="158" font-size="10.5" fill="#8a4a10" text-anchor="middle">6 行 × 4 列 = 24 个数</text>
+
+  <line x1="110" y1="92" x2="128" y2="92" stroke="#b8651b" stroke-width="2"/>
+  <rect x="132" y="56" width="80" height="72" rx="8" fill="#fdf7f0" stroke="#b8651b" stroke-width="1.8" data-bg="1"/>
+  <g font-size="10.5" fill="#161d2e" text-anchor="middle">
+    <text x="152" y="76">T1·T2</text><text x="192" y="76">T3·T4</text>
+    <text x="152" y="106">T5·T6</text>
+    <text x="192" y="106" font-weight="700" fill="#b8651b">→ 末端</text>
+  </g>
+  <line x1="216" y1="92" x2="234" y2="92" stroke="#b8651b" stroke-width="2"/>
+  <circle cx="252" cy="92" r="16" fill="#fffdf9" stroke="#b8651b" stroke-width="2"/>
+  <path d="M236 92 H268 M252 76 V108" stroke="#b8651b" stroke-width="1.5"/>
+  <text x="236" y="148" font-size="10.5" fill="#7c879d" text-anchor="middle">位置 3 + 姿态 3</text>
+  <text x="18" y="208" font-size="10.5" fill="#8a4a10" font-weight="600">目标固定：8 组逆解 → 限位筛到 1~2 组</text>
+
+  <line x1="282" y1="24" x2="282" y2="232" stroke="#ecd9c2" stroke-width="1.5"/>
+  <text x="298" y="24" font-size="12.5" font-weight="700" fill="#161d2e">同一个目标点，8 种手臂姿势</text>
+  <g>
+    <rect x="296" y="38" width="58" height="82" rx="8" fill="#fff7eb" stroke="#d98b38" stroke-width="1.6" data-bg="1"/>
+    <rect x="364" y="38" width="58" height="82" rx="8" fill="#f7f7f8" stroke="#d8dee8" data-bg="1"/>
+    <rect x="432" y="38" width="58" height="82" rx="8" fill="#f7f7f8" stroke="#d8dee8" data-bg="1"/>
+    <rect x="500" y="38" width="46" height="82" rx="8" fill="#f7f7f8" stroke="#d8dee8" data-bg="1"/>
+    <rect x="296" y="132" width="58" height="82" rx="8" fill="#f7f7f8" stroke="#d8dee8" data-bg="1"/>
+    <rect x="364" y="132" width="58" height="82" rx="8" fill="#fff7eb" stroke="#d98b38" stroke-width="1.6" data-bg="1"/>
+    <rect x="432" y="132" width="58" height="82" rx="8" fill="#f7f7f8" stroke="#d8dee8" data-bg="1"/>
+    <rect x="500" y="132" width="46" height="82" rx="8" fill="#f7f7f8" stroke="#d8dee8" data-bg="1"/>
+  </g>
+  <g stroke="#b8651b" stroke-width="2.2" fill="none" stroke-linecap="round">
+    <path d="M312 108 L326 78 L340 60"/><path d="M380 108 L394 68 L408 60"/>
+    <path d="M448 108 L462 92 L476 60"/><path d="M514 108 L526 80 L538 60"/>
+    <path d="M312 202 L326 174 L340 154"/><path d="M380 202 L394 168 L408 154"/>
+    <path d="M448 202 L462 184 L476 154"/><path d="M514 202 L526 176 L538 154"/>
+  </g>
+  <g fill="#fff" stroke="#b8651b" stroke-width="1.6">
+    <circle cx="312" cy="108" r="3"/><circle cx="326" cy="78" r="3"/><circle cx="312" cy="202" r="3"/><circle cx="326" cy="174" r="3"/>
+    <circle cx="380" cy="108" r="3"/><circle cx="394" cy="68" r="3"/><circle cx="380" cy="202" r="3"/><circle cx="394" cy="168" r="3"/>
+    <circle cx="448" cy="108" r="3"/><circle cx="462" cy="92" r="3"/><circle cx="448" cy="202" r="3"/><circle cx="462" cy="184" r="3"/>
+    <circle cx="514" cy="108" r="3"/><circle cx="526" cy="80" r="3"/><circle cx="514" cy="202" r="3"/><circle cx="526" cy="176" r="3"/>
+  </g>
+  <g fill="#c13c4a">
+    <circle cx="340" cy="60" r="4"/><circle cx="408" cy="60" r="4"/><circle cx="476" cy="60" r="4"/><circle cx="538" cy="60" r="4"/>
+    <circle cx="340" cy="154" r="4"/><circle cx="408" cy="154" r="4"/><circle cx="476" cy="154" r="4"/><circle cx="538" cy="154" r="4"/>
+  </g>
+  <g font-size="11" font-weight="700">
+    <text x="325" y="55" fill="#1c7f5c" text-anchor="middle">✓</text>
+    <text x="393" y="55" fill="#c13c4a" text-anchor="middle">✕</text>
+    <text x="461" y="55" fill="#c13c4a" text-anchor="middle">✕</text>
+    <text x="523" y="55" fill="#c13c4a" text-anchor="middle">✕</text>
+    <text x="325" y="149" fill="#c13c4a" text-anchor="middle">✕</text>
+    <text x="393" y="149" fill="#1c7f5c" text-anchor="middle">✓</text>
+    <text x="461" y="149" fill="#c13c4a" text-anchor="middle">✕</text>
+    <text x="523" y="149" fill="#c13c4a" text-anchor="middle">✕</text>
+  </g>
+  <text x="298" y="234" font-size="10.5" fill="#7c879d">红点＝同一目标　✓ 限位内　✕ 超限位 / 碰撞</text>
+</svg>

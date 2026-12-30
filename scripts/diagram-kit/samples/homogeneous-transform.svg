@@ -1,0 +1,36 @@
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="齐次变换示意：把 3×3 旋转矩阵 R 与 3×1 平移向量 t 拼成 4×4 齐次矩阵 T，使旋转与平移可用一次矩阵乘法完成" data-layout="grid">
+  <defs>
+    <marker id="ht-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#c13c4a"/></marker>
+  </defs>
+  <text x="16" y="23" font-size="13" font-weight="700" fill="#161d2e" text-anchor="start">齐次变换</text>
+  <text x="16" y="40" font-size="10.5" fill="#7c879d" text-anchor="start">把旋转 R 与平移 t 拼成一个 4×4，连乘即可</text>
+
+  <rect x="48" y="86" width="72" height="72" rx="3" fill="#ece9f8" stroke="#36307d" stroke-width="1.6" data-bg="1"/>
+  <line x1="72" y1="86" x2="72" y2="158" stroke="#9d95cf" stroke-width="1.6"/>
+  <line x1="96" y1="86" x2="96" y2="158" stroke="#9d95cf" stroke-width="1.6"/>
+  <line x1="48" y1="110" x2="120" y2="110" stroke="#9d95cf" stroke-width="1.6"/>
+  <line x1="48" y1="134" x2="120" y2="134" stroke="#9d95cf" stroke-width="1.6"/>
+  <rect x="136" y="86" width="24" height="72" rx="3" fill="#fae7e9" stroke="#c13c4a" stroke-width="1.6" data-bg="1"/>
+  <line x1="136" y1="110" x2="160" y2="110" stroke="#d98f97" stroke-width="1.6"/>
+  <line x1="136" y1="134" x2="160" y2="134" stroke="#d98f97" stroke-width="1.6"/>
+
+  <line x1="184" y1="122" x2="316" y2="122" stroke="#c13c4a" stroke-width="2.2" marker-end="url(#ht-r)"/>
+  <rect x="202" y="98" width="68" height="20" rx="5" fill="#f8e8e9" stroke="#e09ea5" stroke-width="1.6" data-bg="1"/>
+  <text x="236" y="111.8" font-size="10.5" font-weight="700" fill="#c13c4a" text-anchor="middle">拼装</text>
+
+  <rect x="320" y="74" width="112" height="112" rx="3" fill="#fff" stroke="#36307d" stroke-width="1.6" data-bg="1"/>
+  <rect x="320" y="74" width="84" height="84" fill="#ece9f8" data-bg="1"/>
+  <rect x="404" y="74" width="28" height="84" fill="#fae7e9" data-bg="1"/>
+  <rect x="320" y="158" width="112" height="28" fill="#e1f2ec" data-bg="1"/>
+  <line x1="348" y1="74" x2="348" y2="186" stroke="#9d95cf" stroke-width="1.6"/>
+  <line x1="376" y1="74" x2="376" y2="186" stroke="#9d95cf" stroke-width="1.6"/>
+  <line x1="404" y1="74" x2="404" y2="186" stroke="#9d95cf" stroke-width="1.6"/>
+  <line x1="320" y1="102" x2="432" y2="102" stroke="#9d95cf" stroke-width="1.6"/>
+  <line x1="320" y1="130" x2="432" y2="130" stroke="#9d95cf" stroke-width="1.6"/>
+  <line x1="320" y1="158" x2="432" y2="158" stroke="#9d95cf" stroke-width="1.6"/>
+
+  <text x="92" y="182" font-size="10.5" font-weight="700" fill="#36307d" text-anchor="middle">3×3 R 旋转</text>
+  <text x="148" y="204" font-size="10.5" font-weight="700" fill="#c13c4a" text-anchor="middle">3×1 t 平移</text>
+  <text x="376" y="206" font-size="10.5" font-weight="700" fill="#1c7f5c" text-anchor="middle">4×4 T 齐次矩阵</text>
+  <text x="16" y="232" font-size="10.5" fill="#7c879d" text-anchor="start">T = [R t ; 0 0 0 1] · 旋转与平移统一成一次矩阵乘法，末行固定补 1</text>
+</svg>

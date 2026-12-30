@@ -1,27 +1,11 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="全量微调与 LoRA 对比：全量更新全部参数，LoRA 冻结主干只训练低秩旁路" xmlns="http://www.w3.org/2000/svg" data-layout="table">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="全量微调与 LoRA 对比：全量更新全部参数，LoRA 冻结主干只训练低秩旁路" data-layout="stack">
 <defs>
-    <marker id="finetuning-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#7a3fb8" />
-    </marker>
-  </defs>
-  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">微调：用专有数据改模型</text>
-  <text x="16" y="45" font-size="10.5" fill="#7c879d">预训练给通用能力，微调让它在某个任务或领域里更对路</text>
-  <rect x="14" y="52" width="532" height="140" rx="12" fill="#ffffff" stroke="#e2d5ef" stroke-width="1.5" />
-  <text x="147" text-anchor="middle" y="78" font-size="12.5" font-weight="700" fill="#532b7d">全量微调</text>
-  <text x="413" text-anchor="middle" y="78" font-size="12.5" font-weight="700" fill="#532b7d">LoRA 低秩适配</text>
-  <circle cx="280" cy="70" r="11" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
-  <text x="280" y="73.4" font-size="10.5" font-weight="700" fill="#4c5770" text-anchor="middle">VS</text>
-  <line x1="30" y1="90" x2="530" y2="90" stroke="#e2d5ef" stroke-width="1.5" />
-  <line x1="280" y1="97" x2="280" y2="181" stroke="#e2d5ef" stroke-width="1.5" />
-  <text x="147" text-anchor="middle" y="112" font-size="10.5" fill="#4c5770">更新全部参数</text>
-  <text x="413" text-anchor="middle" y="112" font-size="10.5" fill="#4c5770">冻结主干只训旁路</text>
-  <text x="147" text-anchor="middle" y="135" font-size="10.5" fill="#4c5770">显存和算力开销大</text>
-  <text x="413" text-anchor="middle" y="135" font-size="10.5" fill="#4c5770">可训参数不到 1%</text>
-  <text x="147" text-anchor="middle" y="158" font-size="10.5" fill="#4c5770">每个任务存一份权重</text>
-  <text x="413" text-anchor="middle" y="158" font-size="10.5" fill="#4c5770">单卡就能跑起来</text>
-  <text x="147" text-anchor="middle" y="181" font-size="10.5" fill="#4c5770">效果上限通常最高</text>
-  <text x="413" text-anchor="middle" y="181" font-size="10.5" fill="#4c5770">多任务各挂一份适配器</text>
-  <rect x="16" y="196" width="528" height="26" rx="9" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
-  <text x="280" y="212.6" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">数据少、算力紧优先 LoRA，要极致效果再考虑全量</text>
-  <text x="16" y="239" font-size="10.5" fill="#7c879d">微调改的是行为与格式，塞不进大量新知识，新知识该走 RAG</text>
+  <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#6b4bd6"/></marker>
+  <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#b8862b"/></marker>
+</defs>
+<text x="16" y="23" font-size="13" font-weight="700" fill="#161d2e" text-anchor="start">微调</text>
+<text x="16" y="40" font-size="10.5" fill="#7c879d" text-anchor="start">预训练给通用能力，微调让它在某个任务或领域里更对路</text>
+<text x="16" y="232" font-size="10.5" fill="#7c879d" text-anchor="start">微调改的是行为与格式，塞不进大量新知识，新知识该走 RAG</text>
+<rect x="120" y="62" width="320" height="28" rx="6" fill="#f5f2fc" stroke="#b2a1ea" stroke-width="1.6" data-bg="1"/><text x="280" y="79.7" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">冻结底座</text><line x1="280" y1="91" x2="280" y2="99" stroke="#6b4bd6" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/><rect x="120" y="100" width="320" height="28" rx="6" fill="#f8f3ea" stroke="#b8862b" stroke-width="1.8" data-bg="1"/><text x="280" y="117.7" font-size="10.5" font-weight="600" fill="#b8862b" text-anchor="middle">LoRA 旁路</text><line x1="280" y1="129" x2="280" y2="137" stroke="#6b4bd6" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/><rect x="120" y="138" width="320" height="28" rx="6" fill="#f5f2fc" stroke="#b2a1ea" stroke-width="1.6" data-bg="1"/><text x="280" y="155.7" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">可训参数 &lt; 1%</text><line x1="280" y1="167" x2="280" y2="175" stroke="#6b4bd6" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/><rect x="120" y="176" width="320" height="28" rx="6" fill="#f5f2fc" stroke="#b2a1ea" stroke-width="1.6" data-bg="1"/><text x="280" y="193.7" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">输出头</text><rect x="16" y="113" width="78" height="40" rx="6" fill="#f0edfb" stroke="#ae9ce8" stroke-width="1.6" data-bg="1"/><text x="55" y="136.7" font-size="10.5" font-weight="700" fill="#6b4bd6" text-anchor="middle">预训练权重</text><rect x="466" y="113" width="78" height="40" rx="6" fill="#f8f3ea" stroke="#d8bc8a" stroke-width="1.6" data-bg="1"/><text x="505" y="136.7" font-size="10.5" font-weight="700" fill="#b8862b" text-anchor="middle">微调后模型</text><line x1="96" y1="133" x2="116" y2="133" stroke="#6b4bd6" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/><line x1="444" y1="133" x2="464" y2="133" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round" marker-end="url(#aa)"/>
 </svg>

@@ -1,15 +1,11 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="动作表示与动作分块示意图：动作表示与动作分块四步：动作空间、编码形式、动作分块预测、频率与重规划" xmlns="http://www.w3.org/2000/svg" data-layout="stack">
-  <defs>
-    <marker id="arr5701" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#6b4bd6" />
-    </marker>
-  </defs>
-  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">动作表示与动作分块：动作怎么进出模型</text>
-  <text x="16" y="45" font-size="10.5" fill="#7c879d">离散好复用，连续精度高，分块降延迟但怕迟钝</text>
-  <rect x="16" y="62" width="528" height="32" rx="9" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><rect x="16" y="62" width="6" height="32" rx="3" fill="#6b4bd6" /><text x="34" y="83" font-size="12" font-weight="700" fill="#3f2a8a">选空间</text><text x="176" y="83" font-size="10.5" fill="#4c5770">关节或末端增量，统一维度与归一化</text>
-  <rect x="16" y="102" width="528" height="32" rx="9" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><rect x="16" y="102" width="6" height="32" rx="3" fill="#6b4bd6" /><text x="34" y="123" font-size="12" font-weight="700" fill="#3f2a8a">定形式</text><text x="176" y="123" font-size="10.5" fill="#4c5770">离散词元或连续，权衡精度与多峰</text>
-  <rect x="16" y="142" width="528" height="32" rx="9" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><rect x="16" y="142" width="6" height="32" rx="3" fill="#6b4bd6" /><text x="34" y="163" font-size="12" font-weight="700" fill="#3f2a8a">切动作块</text><text x="176" y="163" font-size="10.5" fill="#4c5770">预测未来多步，滚动执行或集成</text>
-  <rect x="16" y="182" width="528" height="32" rx="9" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><rect x="16" y="182" width="6" height="32" rx="3" fill="#6b4bd6" /><text x="34" y="203" font-size="12" font-weight="700" fill="#3f2a8a">配频率</text><text x="176" y="203" font-size="10.5" fill="#4c5770">推理与执行步长，保留安全重规划</text>
-  <text x="16" y="236" font-size="10.5" fill="#7c879d">分块越长越连贯，也越迟钝，块内要能被打断</text>
-  <text x="16" y="246" font-size="10.5" fill="#7c879d">换机器人不重算归一化，动作尺度全错直接飞车</text>
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="动作表示与动作分块示意图：动作表示与动作分块示意图：动作空间统一、离散或连续编码、动作块预测与滚动执行" data-layout="chart">
+<defs>
+  <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#6b4bd6"/></marker>
+  <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#b8862b"/></marker>
+</defs>
+<text x="16" y="23" font-size="13" font-weight="700" fill="#161d2e" text-anchor="start">动作表示与动作分块</text>
+<text x="16" y="40" font-size="10.5" fill="#7c879d" text-anchor="start">离散好复用，连续精度高，分块降延迟但怕迟钝</text>
+<text x="16" y="232" font-size="10.5" fill="#7c879d" text-anchor="start">换机器人不重算归一化，动作尺度全错直接飞车</text>
+<line x1="46" y1="182" x2="382" y2="182" stroke="#98a3b8" stroke-width="1.6" stroke-linecap="round" marker-end="url(#am)"/><line x1="46" y1="182" x2="46" y2="62" stroke="#98a3b8" stroke-width="1.6" stroke-linecap="round" marker-end="url(#am)"/><path d="M54 162 C116 162 136 84 196 90 S276 168 344 140 H368" fill="none" stroke="#7c879d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/><circle cx="76" cy="152" r="3.5" fill="#b8862b"/><circle cx="120" cy="118" r="3.5" fill="#b8862b"/><circle cx="164" cy="82" r="3.5" fill="#b8862b"/><circle cx="208" cy="86" r="3.5" fill="#b8862b"/><circle cx="252" cy="116" r="3.5" fill="#b8862b"/><circle cx="296" cy="138" r="3.5" fill="#b8862b"/><circle cx="340" cy="128" r="3.5" fill="#b8862b"/><path d="M54 162 H98 V162 H142 V128 H186 V92 H230 V96 H274 V126 H318 V148 H362 V138" fill="none" stroke="#6b4bd6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="400" y="68" width="144" height="118" rx="8" fill="#f5f2fc" stroke="#b5a5eb" stroke-width="1.6" data-bg="1"/><text x="472" y="88" font-size="10.5" font-weight="700" fill="#6b4bd6" text-anchor="middle">动作空间</text><rect x="418" y="106" width="20" height="20" rx="3" fill="#ae9ce8" stroke="#fff" stroke-width="1.6" data-bg="1"/><rect x="444" y="106" width="20" height="20" rx="3" fill="#b8862b" stroke="#fff" stroke-width="1.6" data-bg="1"/><rect x="470" y="106" width="20" height="20" rx="3" fill="#ae9ce8" stroke="#fff" stroke-width="1.6" data-bg="1"/><rect x="496" y="106" width="20" height="20" rx="3" fill="#b8862b" stroke="#fff" stroke-width="1.6" data-bg="1"/><text x="472" y="154" font-size="10.5" font-weight="700" fill="#b8862b" text-anchor="middle">块越长延迟越高</text><text x="472" y="174" font-size="10.5" fill="#4c5770" text-anchor="middle">离散词元</text>
 </svg>

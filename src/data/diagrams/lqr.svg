@@ -1,47 +1,11 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="LQR 闭环回路：状态 x 乘反馈增益 K 得到控制量 u，u 进入系统得到新状态，状态更新再回到输入端形成闭环；旁注倒立摆 4 个状态、Q/R 权重决定取舍、力矩限幅后最优性失效" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <marker id="lqr-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#4558e8" />
-    </marker>
-    <linearGradient id="lqr-node" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#f6f9ff" />
-      <stop offset="1" stop-color="#e6ecff" />
-    </linearGradient>
-  </defs>
-
-  <!-- 右侧说明面板 -->
-  <rect x="326" y="24" width="226" height="200" rx="14" fill="#f5f7fc" stroke="#d8e0ee" />
-  <text x="342" y="52" font-size="12.5" font-weight="700" fill="#161d2e">LQR：算一次，用一路</text>
-  <line x1="342" y1="64" x2="536" y2="64" stroke="#d8e0ee" stroke-width="1.5" />
-  <text x="342" y="88" font-size="11" fill="#4c5770">K 由 Q/R 解出来，不是手调的</text>
-  <text x="342" y="108" font-size="11" fill="#4c5770">Q 大跟得紧，R 大省力更平滑</text>
-  <text x="342" y="128" font-size="11" fill="#4c5770">本质是「状态越偏，回拉越猛」</text>
-  <text x="342" y="148" font-size="11" fill="#4c5770">线性模型假设，超出范围就不准</text>
-  <text x="342" y="172" font-size="11" fill="#b8862b">一旦限幅削顶，最优性就没了</text>
-  <text x="342" y="196" font-size="10.5" fill="#7c879d">状态估不准，增益再好也白搭</text>
-
-  <!-- 闭环：状态 → K → u → 系统 -->
-  <rect x="14" y="40" width="84" height="30" rx="9" fill="url(#lqr-node)" stroke="#aab8ea" />
-  <text x="56" y="60" font-size="11.5" font-weight="700" fill="#161d2e" text-anchor="middle">状态 x</text>
-  <line x1="98" y1="55" x2="122" y2="55" stroke="#4558e8" stroke-width="2" marker-end="url(#lqr-arrow)" />
-
-  <rect x="122" y="40" width="90" height="30" rx="9" fill="url(#lqr-node)" stroke="#aab8ea" />
-  <text x="167" y="60" font-size="11.5" font-weight="700" fill="#161d2e" text-anchor="middle">反馈增益 K</text>
-  <line x1="212" y1="55" x2="236" y2="55" stroke="#4558e8" stroke-width="2" marker-end="url(#lqr-arrow)" />
-
-  <rect x="236" y="40" width="80" height="30" rx="9" fill="url(#lqr-node)" stroke="#aab8ea" />
-  <text x="276" y="60" font-size="11.5" font-weight="700" fill="#161d2e" text-anchor="middle">控制量 u</text>
-  <line x1="276" y1="70" x2="276" y2="96" stroke="#4558e8" stroke-width="2" marker-end="url(#lqr-arrow)" />
-
-  <rect x="180" y="96" width="136" height="34" rx="9" fill="#eef2ff" stroke="#aab8ea" />
-  <text x="248" y="117" font-size="11.5" font-weight="700" fill="#2f3fc4" text-anchor="middle">系统 ẋ = A x + B u</text>
-
-  <!-- 状态更新回到输入端 -->
-  <path d="M180 113 H56 V70" fill="none" stroke="#4558e8" stroke-width="2.4" marker-end="url(#lqr-arrow)" />
-  <text x="100" y="106" font-size="10.5" fill="#7c879d">状态更新</text>
-
-  <!-- 旁注 -->
-  <text x="14" y="166" font-size="11" fill="#4c5770">倒立摆：4 个状态（角度、角速度、位置、速度）</text>
-  <text x="14" y="186" font-size="11" fill="#4c5770">Q/R 权重决定取舍：Q 大跟得紧，R 大省电</text>
-  <text x="14" y="206" font-size="11" font-weight="600" fill="#b8862b">力矩限幅后，最优性就失效了</text>
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="LQR 结构示意图：状态量经反馈增益 K 得到控制量，驱动系统后更新状态，回路闭合；旁注权重与限幅影响" data-layout="loop">
+<defs>
+  <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#2f3fc4"/></marker>
+  <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#b8862b"/></marker>
+</defs>
+<text x="16" y="23" font-size="13" font-weight="700" fill="#161d2e" text-anchor="start">线性二次型调节器</text>
+<text x="16" y="40" font-size="10.5" fill="#7c879d" text-anchor="start">K 由 Q/R 解出来，不是手调的</text>
+<text x="16" y="232" font-size="10.5" fill="#7c879d" text-anchor="start">力矩限幅后，最优性就失效了</text>
+<circle cx="54" cy="124" r="15" fill="#fff" stroke="#2f3fc4" stroke-width="1.6" data-bg="1"/><text x="54" y="128" font-size="13" font-weight="700" fill="#2f3fc4" text-anchor="middle">Σ</text><rect x="12" y="56" width="84" height="20" rx="5" fill="#e6e8f8" stroke="#979fe2" stroke-width="1.6" data-bg="1"/><text x="54" y="69.8" font-size="10.5" font-weight="700" fill="#2f3fc4" text-anchor="middle">状态 x</text><line x1="54" y1="78" x2="54" y2="109" stroke="#2f3fc4" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/><line x1="69" y1="124" x2="88" y2="124" stroke="#2f3fc4" stroke-width="1.6" stroke-linecap="round"/><line x1="88" y1="100" x2="88" y2="148" stroke="#2f3fc4" stroke-width="1.6" stroke-linecap="round"/><line x1="88" y1="100" x2="114" y2="100" stroke="#2f3fc4" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/><line x1="88" y1="148" x2="114" y2="148" stroke="#2f3fc4" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/><rect x="118" y="86" width="174" height="28" rx="6" fill="#f3f3fb" stroke="#979fe2" stroke-width="1.6" data-bg="1"/><circle cx="133" cy="100" r="4" fill="#2f3fc4"/><text x="211" y="103.7" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">反馈增益 K</text><path d="M294 100 H312 V126 H342" fill="none" stroke="#2f3fc4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ar)"/><rect x="118" y="134" width="174" height="28" rx="6" fill="#f8f3ea" stroke="#b8862b" stroke-width="1.8" data-bg="1"/><circle cx="133" cy="148" r="4" fill="#b8862b"/><text x="211" y="151.7" font-size="10.5" font-weight="600" fill="#b8862b" text-anchor="middle">控制量 u</text><path d="M294 148 H312 V126 H342" fill="none" stroke="#2f3fc4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ar)"/><rect x="346" y="92" width="168" height="68" rx="8" fill="#e6e8f8" stroke="#2f3fc4" stroke-width="1.6" data-bg="1"/><rect x="419" y="111" width="22" height="15" rx="4" fill="#fff" stroke="#2f3fc4" stroke-width="1.6" data-bg="1"/><line x1="430" y1="111" x2="430" y2="105" stroke="#2f3fc4" stroke-width="1.6" stroke-linecap="round"/><circle cx="430" cy="104" r="2.2" fill="#2f3fc4"/><circle cx="425" cy="118" r="2" fill="#2f3fc4"/><circle cx="435" cy="118" r="2" fill="#2f3fc4"/><line x1="423" y1="127" x2="423" y2="131" stroke="#2f3fc4" stroke-width="1.6" stroke-linecap="round"/><line x1="437" y1="127" x2="437" y2="131" stroke="#2f3fc4" stroke-width="1.6" stroke-linecap="round"/><text x="430" y="147" font-size="10.5" font-weight="600" fill="#2f3fc4" text-anchor="middle">机器人 / 系统</text><line x1="430" y1="160" x2="430" y2="212" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round"/><path d="M430 212 H54 V140" fill="none" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#aa)"/><rect x="183" y="177" width="118" height="20" rx="5" fill="#f6f0e6" stroke="#dcc395" stroke-width="1.6" data-bg="1"/><text x="242" y="190.8" font-size="10.5" font-weight="700" fill="#b8862b" text-anchor="middle">状态更新</text>
 </svg>

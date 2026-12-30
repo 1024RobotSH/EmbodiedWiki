@@ -1,15 +1,11 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="3D 目标检测示意图：3D 目标检测四步：点云预处理、特征提取、三维框回归、后处理跟踪" xmlns="http://www.w3.org/2000/svg" data-layout="stack">
-  <defs>
-    <marker id="arrfea" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#2f5fd0" />
-    </marker>
-  </defs>
-  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">3D 目标检测：不只找得到，还要知道朝哪</text>
-  <text x="16" y="45" font-size="10.5" fill="#7c879d">三维框含位置、尺寸与朝向，点云稀疏是难点</text>
-  <rect x="16" y="62" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="62" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="83" font-size="12" font-weight="700" fill="#1e3a8a">取点云</text><text x="176" y="83" font-size="10.5" fill="#4c5770">激光或深度输入，滤波并分割地面</text>
-  <rect x="16" y="102" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="102" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="123" font-size="12" font-weight="700" fill="#1e3a8a">提特征</text><text x="176" y="123" font-size="10.5" fill="#4c5770">体素或点网络，融合语义信息</text>
-  <rect x="16" y="142" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="142" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="163" font-size="12" font-weight="700" fill="#1e3a8a">回归框</text><text x="176" y="163" font-size="10.5" fill="#4c5770">中心尺寸与朝向，旋转框联合优化</text>
-  <rect x="16" y="182" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="182" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="203" font-size="12" font-weight="700" fill="#1e3a8a">后处理</text><text x="176" y="203" font-size="10.5" fill="#4c5770">NMS 与跟踪，输出稳定目标</text>
-  <text x="16" y="236" font-size="10.5" fill="#7c879d">二维框加平均深度不是三维框，朝向和尺寸全错</text>
-  <text x="16" y="246" font-size="10.5" fill="#7c879d">不滤地面点，算力全耗在空地与误检上</text>
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="3D 目标检测示意图：3D 目标检测示意图：点云滤波、特征提取、三维框位置尺寸朝向回归与后处理" data-layout="cutaway">
+<defs>
+  <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#2f5fd0"/></marker>
+  <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#b8862b"/></marker>
+</defs>
+<text x="16" y="23" font-size="13" font-weight="700" fill="#161d2e" text-anchor="start">3D 目标检测</text>
+<text x="16" y="40" font-size="10.5" fill="#7c879d" text-anchor="start">三维框含位置、尺寸与朝向，点云稀疏是难点</text>
+<text x="16" y="232" font-size="10.5" fill="#7c879d" text-anchor="start">不滤地面点，算力全耗在空地与误检上</text>
+<rect x="16" y="58" width="528" height="148" rx="8" fill="#f9fafe" stroke="#c5d2f2" stroke-width="1.6" data-bg="1"/><rect x="150" y="106" width="116" height="76" rx="2" fill="#fff" stroke="#2f5fd0" stroke-width="2" data-bg="1"/><rect x="184" y="84" width="116" height="76" rx="2" fill="#eaeffa" stroke="#2f5fd0" stroke-width="1.6" data-bg="1"/><line x1="150" y1="106" x2="184" y2="84" stroke="#97afe8" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 3"/><line x1="266" y1="106" x2="300" y2="84" stroke="#97afe8" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 3"/><line x1="150" y1="182" x2="184" y2="160" stroke="#97afe8" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 3"/><line x1="266" y1="182" x2="300" y2="160" stroke="#97afe8" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 3"/><circle cx="208" cy="144" r="4" fill="#b8862b"/><rect x="356" y="78" width="164" height="34" rx="6" fill="#eef2fb" stroke="#97afe8" stroke-width="1.6" data-bg="1"/><text x="438" y="99" font-size="10.5" font-weight="600" fill="#2f5fd0" text-anchor="middle">三维框位置</text><rect x="356" y="122" width="164" height="34" rx="6" fill="#f9f5ee" stroke="#dcc395" stroke-width="1.6" data-bg="1"/><text x="438" y="143" font-size="10.5" font-weight="600" fill="#b8862b" text-anchor="middle">尺寸与朝向</text><rect x="356" y="166" width="164" height="30" rx="6" fill="#fff" stroke="#8da7e5" stroke-width="1.6" data-bg="1"/><text x="438" y="185" font-size="10.5" fill="#4c5770" text-anchor="middle">位置+尺寸+朝向</text>
 </svg>

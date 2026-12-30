@@ -1,12 +1,48 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="DDS 发布订阅流程：发布者写主题、按名字与类型匹配、自动发现、QoS 契约协商" xmlns="http://www.w3.org/2000/svg" data-layout="flow">
-  <defs>
-    <marker id="dds-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#4558e8" />
-    </marker>
-  </defs>
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" data-layout="flow" aria-label="DDS 发布订阅拓扑与图像、控制两类 QoS 队列行为">
+  <text x="16" y="24" font-size="12.5" font-weight="700" fill="#161d2e">DDS：挂到主题上，谁要谁自己拿</text>
+  <text x="16" y="42" font-size="10.5" fill="#7c879d">发布者不认识订阅者，靠自动发现按主题与类型配对</text>
 
-  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">DDS：以数据为中心的发布订阅</text>
-  <text x="16" y="45" font-size="10.5" fill="#7c879d">你只管把数据挂到主题上，谁要谁自己来拿，中间不需要中心服务器</text>
-<circle cx="72.3" cy="62" r="10" fill="#4558e8" /><text x="72.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">1</text><rect x="16" y="76" width="112.5" height="68" rx="10" fill="#f0f2fd" stroke="#d6dafa" stroke-width="1.5" /><text x="72.3" y="108" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">发布者</text><text x="72.3" y="127" font-size="10.5" fill="#4c5770" text-anchor="middle">往主题写数据</text><line x1="131" y1="110" x2="151.5" y2="110" stroke="#4558e8" stroke-width="2" marker-end="url(#dds-arrow)" /><circle cx="210.8" cy="62" r="10" fill="#4558e8" /><text x="210.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">2</text><rect x="154.5" y="76" width="112.5" height="68" rx="10" fill="#f0f2fd" stroke="#d6dafa" stroke-width="1.5" /><text x="210.8" y="108" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">主题匹配</text><text x="210.8" y="127" font-size="10.5" fill="#4c5770" text-anchor="middle">按名字与类型对上</text><line x1="269.5" y1="110" x2="290" y2="110" stroke="#4558e8" stroke-width="2" marker-end="url(#dds-arrow)" /><circle cx="349.3" cy="62" r="10" fill="#4558e8" /><text x="349.3" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">3</text><rect x="293" y="76" width="112.5" height="68" rx="10" fill="#f0f2fd" stroke="#d6dafa" stroke-width="1.5" /><text x="349.3" y="108" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">自动发现</text><text x="349.3" y="127" font-size="10.5" fill="#4c5770" text-anchor="middle">新节点喊一声就通</text><line x1="408" y1="110" x2="428.5" y2="110" stroke="#4558e8" stroke-width="2" marker-end="url(#dds-arrow)" /><circle cx="487.8" cy="62" r="10" fill="#2f3c9e" /><text x="487.8" y="66" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">4</text><rect x="431.5" y="76" width="112.5" height="68" rx="10" fill="#4558e8" stroke="#4558e8" stroke-width="1.5" /><text x="487.8" y="108" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">QoS 契约</text><text x="487.8" y="127" font-size="10.5" fill="#f0f2fc" text-anchor="middle">可靠性、时效逐条谈</text><rect x="16" y="152" width="528" height="62" rx="10" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" /><text x="30" y="175" font-size="11.5" font-weight="700" fill="#2f3c9e">QoS 挂反会出事</text><text x="30" y="194" font-size="10.5" fill="#4c5770">图像话题 30 Hz 走尽力而为，丢两帧看不出来。</text><text x="30" y="210" font-size="10.5" fill="#4c5770">控制指令 1 kHz 要可靠、历史深度只留 1，别让旧指令堵队列。</text>
-  <text x="16" y="238" font-size="10.5" fill="#7c879d">ROS 2 把 DDS 包在中间件抽象层后，各家实现默认参数仍有出入</text>
+  <rect x="14" y="52" width="294" height="160" rx="12" fill="#f5f7ff" stroke="#d8e0ee" data-bg="1"/>
+  <rect x="26" y="82" width="70" height="46" rx="8" fill="#e6eaff" stroke="#4558e8" stroke-width="1.6" data-bg="1"/>
+  <text x="61" y="101" font-size="11" font-weight="700" fill="#2f3fc4" text-anchor="middle">发布者</text>
+  <text x="61" y="118" font-size="10.5" fill="#4c5770" text-anchor="middle">相机 30 Hz</text>
+
+  <rect x="128" y="70" width="66" height="24" rx="6" fill="#fff" stroke="#4558e8" data-bg="1"/>
+  <rect x="128" y="118" width="66" height="24" rx="6" fill="#fff" stroke="#4558e8" data-bg="1"/>
+  <text x="161" y="86" font-size="10.5" font-weight="700" fill="#2f3fc4" text-anchor="middle">/image</text>
+  <text x="161" y="134" font-size="10.5" font-weight="700" fill="#2f3fc4" text-anchor="middle">/cmd_vel</text>
+  <path d="M96 100 H128" stroke="#4558e8" stroke-width="2"/>
+  <path d="M96 112 Q112 122, 128 130" stroke="#4558e8" stroke-width="1.6" fill="none"/>
+
+  <rect x="226" y="70" width="70" height="24" rx="6" fill="#fff" stroke="#9aa8cc" data-bg="1"/>
+  <rect x="226" y="106" width="70" height="24" rx="6" fill="#fff" stroke="#9aa8cc" data-bg="1"/>
+  <rect x="226" y="142" width="70" height="24" rx="6" fill="#fff" stroke="#9aa8cc" data-bg="1"/>
+  <text x="261" y="86" font-size="10.5" fill="#4c5770" text-anchor="middle">SLAM</text>
+  <text x="261" y="122" font-size="10.5" fill="#4c5770" text-anchor="middle">显示界面</text>
+  <text x="261" y="158" font-size="10.5" fill="#4c5770" text-anchor="middle">控制器</text>
+  <path d="M194 82 H226 M194 82 Q210 100, 226 118 M194 130 H226" stroke="#8c9bc4" stroke-width="1.6" fill="none"/>
+  <text x="161" y="168" font-size="10.5" fill="#7c879d" text-anchor="middle">主题是中间人</text>
+  <path d="M26 188 H296" stroke="#d8e0ee" stroke-width="1.6"/>
+  <text x="161" y="204" font-size="10.5" font-weight="600" fill="#2f3fc4" text-anchor="middle">无中心服务器 · 新节点喊一声就通</text>
+
+  <line x1="316" y1="52" x2="316" y2="212" stroke="#d8e0ee" stroke-width="1.5"/>
+  <text x="330" y="72" font-size="11" font-weight="700" fill="#2f3fc4">QoS 契约：不同数据，不同待遇</text>
+  <text x="330" y="102" font-size="10.5" fill="#4c5770">图像 30 Hz</text>
+  <rect x="408" y="88" width="20" height="20" rx="3" fill="#4558e8"/>
+  <rect x="432" y="88" width="20" height="20" rx="3" fill="#d3dbff" stroke="#9aa8cc" stroke-dasharray="2 2"/>
+  <rect x="456" y="88" width="20" height="20" rx="3" fill="#4558e8"/>
+  <rect x="480" y="88" width="20" height="20" rx="3" fill="#4558e8"/>
+  <text x="330" y="124" font-size="10.5" fill="#7c879d">尽力而为：丢一帧也能看</text>
+
+  <text x="330" y="160" font-size="10.5" fill="#4c5770">控制 1 kHz</text>
+  <rect x="408" y="146" width="20" height="20" rx="3" fill="#e8ecf4" stroke="#c13c4a" data-bg="1"/>
+  <path d="M411 149 L425 163" stroke="#c13c4a" stroke-width="1.6"/>
+  <rect x="432" y="146" width="20" height="20" rx="3" fill="#e8ecf4" stroke="#c13c4a" data-bg="1"/>
+  <path d="M435 149 L449 163" stroke="#c13c4a" stroke-width="1.6"/>
+  <rect x="456" y="146" width="20" height="20" rx="3" fill="#e8ecf4" stroke="#c13c4a" data-bg="1"/>
+  <path d="M459 149 L473 163" stroke="#c13c4a" stroke-width="1.6"/>
+  <rect x="482" y="144" width="24" height="24" rx="4" fill="#1c7f5c" data-bg="1"/>
+  <text x="494" y="160" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">新</text>
+  <text x="330" y="184" font-size="10.5" fill="#7c879d">可靠 + 历史深度 1：旧指令丢弃</text>
+  <text x="330" y="220" font-size="10.5" fill="#8a5a13" font-weight="600">QoS 挂反：旧指令堵队列，机器人卡顿</text>
 </svg>

@@ -1,14 +1,11 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="人机协作安全四层防线：风险评估、本质安全、实时监控、安全控制" xmlns="http://www.w3.org/2000/svg" data-layout="stack">
-  <defs>
-    <marker id="arr-cuf14r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#b0426f" />
-    </marker>
-  </defs>
-  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">人机协作安全：四层防线</text>
-  <text x="16" y="45" font-size="10.5" fill="#7c879d">从风险评估到独立安全回路，每层都要能兜底</text>
-  <rect x="16" y="62" width="528" height="32" rx="9" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><rect x="16" y="62" width="6" height="32" rx="3" fill="#b0426f" /><text x="34" y="83" font-size="12" font-weight="700" fill="#7a2a4d">风险评估</text><text x="176" y="83" font-size="10.5" fill="#4c5770">识别挤压、夹持、冲击等危险源并定阈值</text>
-  <rect x="16" y="102" width="528" height="32" rx="9" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><rect x="16" y="102" width="6" height="32" rx="3" fill="#b0426f" /><text x="34" y="123" font-size="12" font-weight="700" fill="#7a2a4d">本质安全</text><text x="176" y="123" font-size="10.5" fill="#4c5770">圆角外形、轻量连杆、关节力与速度限幅</text>
-  <rect x="16" y="142" width="528" height="32" rx="9" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><rect x="16" y="142" width="6" height="32" rx="3" fill="#b0426f" /><text x="34" y="163" font-size="12" font-weight="700" fill="#7a2a4d">实时监控</text><text x="176" y="163" font-size="10.5" fill="#4c5770">力矩突变、触觉皮肤、相机安全区降速</text>
-  <rect x="16" y="182" width="528" height="32" rx="9" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><rect x="16" y="182" width="6" height="32" rx="3" fill="#b0426f" /><text x="34" y="203" font-size="12" font-weight="700" fill="#7a2a4d">安全控制</text><text x="176" y="203" font-size="10.5" fill="#4c5770">独立急停回路与安全扭矩关断，失效即停</text>
-  <text x="16" y="241" font-size="10.5" fill="#7c879d">协作机器人不是天然安全，末端工具与工位布局才决定风险</text>
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="人机协作安全四层防线图：风险评估、本质安全设计、实时监控、独立安全控制逐层兜底" data-layout="stack">
+<defs>
+  <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#a63a6b"/></marker>
+  <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#c13c4a"/></marker>
+</defs>
+<text x="16" y="23" font-size="13" font-weight="700" fill="#161d2e" text-anchor="start">人机协作安全</text>
+<text x="16" y="40" font-size="10.5" fill="#7c879d" text-anchor="start">从风险评估到独立安全回路，每层都要能兜底</text>
+<text x="16" y="232" font-size="10.5" fill="#7c879d" text-anchor="start">协作机器人不是天然安全，末端工具与工位布局才决定风险</text>
+<rect x="120" y="62" width="320" height="28" rx="6" fill="#f9f1f5" stroke="#d199b2" stroke-width="1.6" data-bg="1"/><text x="280" y="79.7" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">风险评估</text><line x1="280" y1="91" x2="280" y2="99" stroke="#a63a6b" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/><rect x="120" y="100" width="320" height="28" rx="6" fill="#f9eced" stroke="#c13c4a" stroke-width="1.8" data-bg="1"/><text x="280" y="117.7" font-size="10.5" font-weight="600" fill="#c13c4a" text-anchor="middle">本质安全</text><line x1="280" y1="129" x2="280" y2="137" stroke="#a63a6b" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/><rect x="120" y="138" width="320" height="28" rx="6" fill="#f9f1f5" stroke="#d199b2" stroke-width="1.6" data-bg="1"/><text x="280" y="155.7" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">实时监控</text><line x1="280" y1="167" x2="280" y2="175" stroke="#a63a6b" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/><rect x="120" y="176" width="320" height="28" rx="6" fill="#f9f1f5" stroke="#d199b2" stroke-width="1.6" data-bg="1"/><text x="280" y="193.7" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">安全控制</text><rect x="16" y="113" width="78" height="40" rx="6" fill="#f6ebf0" stroke="#ce93ae" stroke-width="1.6" data-bg="1"/><text x="55" y="136.7" font-size="10.5" font-weight="700" fill="#a63a6b" text-anchor="middle">人员靠近</text><rect x="466" y="113" width="78" height="40" rx="6" fill="#f9eced" stroke="#dd949b" stroke-width="1.6" data-bg="1"/><text x="505" y="136.7" font-size="10.5" font-weight="700" fill="#c13c4a" text-anchor="middle">安全停机</text><line x1="96" y1="133" x2="116" y2="133" stroke="#a63a6b" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/><line x1="444" y1="133" x2="464" y2="133" stroke="#c13c4a" stroke-width="1.6" stroke-linecap="round" marker-end="url(#aa)"/>
 </svg>

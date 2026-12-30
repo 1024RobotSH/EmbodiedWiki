@@ -1,36 +1,11 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="模型蒸馏对比：教师模型输出带相似度的软概率，学生模型同时学软硬标签" xmlns="http://www.w3.org/2000/svg" data-layout="columns">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="模型蒸馏对比：教师模型输出带相似度的软概率，学生模型同时学软硬标签" data-layout="flow">
 <defs>
-    <marker id="model-distillation-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#a63a6b" />
-    </marker>
-  </defs>
-  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">模型蒸馏：大模型教小模型</text>
-  <text x="16" y="45" font-size="10.5" fill="#7c879d">小模型不只看硬标签，还学老师输出的软概率分布</text>
-  <rect x="14" y="52" width="240" height="136" rx="12" fill="#f8eff3" stroke="#ebd4de" stroke-width="1.5" />
-  <text x="134" y="78" font-size="13" font-weight="700" fill="#712749" text-anchor="middle">教师模型</text>
-  <line x1="28" y1="89" x2="240" y2="89" stroke="#ebd4de" stroke-width="1.5" />
-  <circle cx="32" cy="103.4" r="2.8" fill="#a63a6b" />
-  <text x="43" y="107" font-size="10.5" fill="#4c5770">参数多、跑得慢</text>
-  <circle cx="32" cy="126.4" r="2.8" fill="#a63a6b" />
-  <text x="43" y="130" font-size="10.5" fill="#4c5770">输出各类别的软概率</text>
-  <circle cx="32" cy="149.4" r="2.8" fill="#a63a6b" />
-  <text x="43" y="153" font-size="10.5" fill="#4c5770">软标签带着相似度信息</text>
-  <circle cx="32" cy="172.4" r="2.8" fill="#a63a6b" />
-  <text x="43" y="176" font-size="10.5" fill="#4c5770">可用于云端或离线</text>
-  <rect x="306" y="52" width="240" height="136" rx="12" fill="#f8eff3" stroke="#ebd4de" stroke-width="1.5" />
-  <text x="426" y="78" font-size="13" font-weight="700" fill="#712749" text-anchor="middle">学生模型</text>
-  <line x1="320" y1="89" x2="532" y2="89" stroke="#ebd4de" stroke-width="1.5" />
-  <circle cx="324" cy="103.4" r="2.8" fill="#a63a6b" />
-  <text x="335" y="107" font-size="10.5" fill="#4c5770">参数少、延迟低</text>
-  <circle cx="324" cy="126.4" r="2.8" fill="#a63a6b" />
-  <text x="335" y="130" font-size="10.5" fill="#4c5770">同时学硬标签与软标签</text>
-  <circle cx="324" cy="149.4" r="2.8" fill="#a63a6b" />
-  <text x="335" y="153" font-size="10.5" fill="#4c5770">蒸馏后精度几乎不掉</text>
-  <circle cx="324" cy="172.4" r="2.8" fill="#a63a6b" />
-  <text x="335" y="176" font-size="10.5" fill="#4c5770">能放到机器人板子上</text>
-  <circle cx="280" cy="120" r="14" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
-  <text x="280" y="123.8" font-size="11" font-weight="700" fill="#4c5770" text-anchor="middle">VS</text>
-  <rect x="16" y="196" width="528" height="26" rx="9" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
-  <text x="280" y="212.6" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">蒸馏把暗知识搬给学生：为什么像猫不像狐狸，都在软标签里</text>
-  <text x="16" y="239" font-size="10.5" fill="#7c879d">温度系数调软分布，软硬标签按权重混合</text>
+  <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#a63a6b"/></marker>
+  <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#b8862b"/></marker>
+</defs>
+<text x="16" y="23" font-size="13" font-weight="700" fill="#161d2e" text-anchor="start">模型蒸馏</text>
+<text x="16" y="40" font-size="10.5" fill="#7c879d" text-anchor="start">小模型不只看硬标签，还学老师输出的软概率分布</text>
+<text x="16" y="232" font-size="10.5" fill="#7c879d" text-anchor="start">温度系数调软分布，软硬标签按权重混合</text>
+<rect x="20" y="96" width="157.3" height="62" rx="7" fill="#faf3f6" stroke="#d39db5" stroke-width="1.6" data-bg="1"/><path d="M84.66666666666667 123 H112.66666666666667 Q116.66666666666667 123 116.66666666666667 118 Q116.66666666666667 113 110.66666666666667 113 Q108.66666666666667 105 100.66666666666667 105 Q93.66666666666667 105 91.66666666666667 111 Q83.66666666666667 111 83.66666666666667 117 Q83.66666666666667 123 84.66666666666667 123 Z" fill="#fff" stroke="#a63a6b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><text x="98.7" y="144" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">教师模型</text><line x1="179.3" y1="127" x2="199.3" y2="127" stroke="#a63a6b" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/><rect x="201.3" y="96" width="157.3" height="62" rx="7" fill="#faf3f6" stroke="#d39db5" stroke-width="1.6" data-bg="1"/><circle cx="280" cy="112" r="4" fill="#a63a6b"/><line x1="275.7" y1="114.5" x2="265.3" y2="120.5" stroke="#c57f9f" stroke-width="1.6" stroke-linecap="round"/><line x1="277.5" y1="116.3" x2="271.5" y2="126.7" stroke="#c57f9f" stroke-width="1.6" stroke-linecap="round"/><line x1="280" y1="117" x2="280" y2="129" stroke="#c57f9f" stroke-width="1.6" stroke-linecap="round"/><line x1="282.5" y1="116.3" x2="288.5" y2="126.7" stroke="#c57f9f" stroke-width="1.6" stroke-linecap="round"/><line x1="284.3" y1="114.5" x2="294.7" y2="120.5" stroke="#c57f9f" stroke-width="1.6" stroke-linecap="round"/><rect x="271" y="118" width="18" height="5" rx="2" fill="#e4c4d3" stroke="#a63a6b" stroke-width="1.6" data-bg="1"/><text x="280" y="144" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">软概率分布</text><line x1="360.7" y1="127" x2="380.7" y2="127" stroke="#a63a6b" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/><rect x="382.7" y="96" width="157.3" height="62" rx="7" fill="#f8f3ea" stroke="#b8862b" stroke-width="1.8" data-bg="1"/><path d="M447.33333333333337 123 H475.33333333333337 Q479.33333333333337 123 479.33333333333337 118 Q479.33333333333337 113 473.33333333333337 113 Q471.33333333333337 105 463.33333333333337 105 Q456.33333333333337 105 454.33333333333337 111 Q446.33333333333337 111 446.33333333333337 117 Q446.33333333333337 123 447.33333333333337 123 Z" fill="#fff" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><text x="461.3" y="144" font-size="10.5" font-weight="600" fill="#b8862b" text-anchor="middle">学生模型</text>
 </svg>

@@ -1,0 +1,35 @@
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="卷积神经网络示意：3×3 卷积核在 6×6 特征图上滑动，同一组 9 个权重处处共享，生成 4×4 输出特征图" data-layout="grid">
+  <defs>
+    <marker id="cnn-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#c13c4a"/></marker>
+  </defs>
+  <text x="16" y="23" font-size="13" font-weight="700" fill="#161d2e" text-anchor="start">卷积神经网络</text>
+  <text x="16" y="40" font-size="10.5" fill="#7c879d" text-anchor="start">3×3 卷积核滑动扫过输入，9 个权重处处共享</text>
+
+  <rect x="44" y="70" width="120" height="120" rx="3" fill="#fff" stroke="#36307d" stroke-width="1.6" data-bg="1"/>
+  <rect x="84" y="110" width="60" height="60" fill="#fae7e9" data-bg="1"/>
+  <rect x="84" y="110" width="60" height="60" fill="none" stroke="#c13c4a" stroke-width="2.4"/>
+  <g stroke="#9d95cf" stroke-width="1.6">
+    <line x1="64" y1="70" x2="64" y2="190"/><line x1="84" y1="70" x2="84" y2="190"/>
+    <line x1="104" y1="70" x2="104" y2="190"/><line x1="124" y1="70" x2="124" y2="190"/>
+    <line x1="144" y1="70" x2="144" y2="190"/>
+    <line x1="44" y1="90" x2="164" y2="90"/><line x1="44" y1="110" x2="164" y2="110"/>
+    <line x1="44" y1="130" x2="164" y2="130"/><line x1="44" y1="150" x2="164" y2="150"/>
+    <line x1="44" y1="170" x2="164" y2="170"/>
+  </g>
+  <text x="104" y="208" font-size="10.5" font-weight="700" fill="#36307d" text-anchor="middle">6×6 输入特征图</text>
+
+  <line x1="180" y1="130" x2="334" y2="130" stroke="#c13c4a" stroke-width="2.2" marker-end="url(#cnn-r)"/>
+  <rect x="206" y="94" width="102" height="22" rx="5" fill="#f8e8e9" stroke="#e09ea5" stroke-width="1.6" data-bg="1"/>
+  <text x="257" y="108.8" font-size="10.5" font-weight="700" fill="#c13c4a" text-anchor="middle">3×3 滑窗相乘</text>
+  <rect x="206" y="148" width="102" height="22" rx="5" fill="#e1f2ec" stroke="#79bda7" stroke-width="1.6" data-bg="1"/>
+  <text x="257" y="162.8" font-size="10.5" font-weight="700" fill="#1c7f5c" text-anchor="middle">9 个权重共享</text>
+
+  <rect x="356" y="90" width="80" height="80" rx="3" fill="#fff" stroke="#1c7f5c" stroke-width="1.6" data-bg="1"/>
+  <rect x="376" y="110" width="20" height="20" fill="#e1f2ec" data-bg="1"/>
+  <g stroke="#79bda7" stroke-width="1.6">
+    <line x1="376" y1="90" x2="376" y2="170"/><line x1="396" y1="90" x2="396" y2="170"/><line x1="416" y1="90" x2="416" y2="170"/>
+    <line x1="356" y1="110" x2="436" y2="110"/><line x1="356" y1="130" x2="436" y2="130"/><line x1="356" y1="150" x2="436" y2="150"/>
+  </g>
+  <text x="396" y="208" font-size="10.5" font-weight="700" fill="#1c7f5c" text-anchor="middle">4×4 输出特征图</text>
+  <text x="16" y="232" font-size="10.5" fill="#7c879d" text-anchor="start">红框每滑一步算一次局部内积；同一组权重反复使用，参数量远小于全连接</text>
+</svg>

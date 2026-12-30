@@ -84,6 +84,20 @@ npm run smoke                # 构建后跑 Playwright 冒烟（首页→文章�
 npm run clean                # 清理 dist 与生成物（索引、正文副本、sitemap），下次 dev/build 自动重建
 ```
 
+### 图解批量重绘工具链
+
+249 张内联 SVG 图解中，230 张由模板 + 逐图语义映射生成，19 张为手工精修样本，工具链收在 `scripts/diagram-kit/`（不参与构建，仅维护图解时使用）：
+
+```bash
+node scripts/diagram-kit/generate.mjs        # 按 mapping.mjs 重生成全部图解并跑严格布局审计
+node scripts/diagram-kit/audit.mjs           # 单独跑严格布局审计（遮挡 / 压线 / 越界 / 间距）
+node scripts/diagram-kit/audit-v2.mjs        # 复审箭头连通、悬空端点、等距与结构同质化
+node scripts/diagram-kit/probe-fallback.mjs  # 检测模板兜底文案是否被命中（应恒为 0）
+```
+
+- `templates.mjs`：25 个图形化模板与几何变体；`mapping.mjs`：249 张图的模板 / 标签 / 参数 / 补充语义；`common.mjs`：基础图元与图标库；`samples/`：手工精修样本；`inventory.json`：标题、分类、图注来源。
+- 注意：`generate.mjs` 会**覆盖** `src/data/diagrams/*.svg`，手改过某张图请同时落到 `samples/` 并在 `mapping.mjs` 标为 `__SAMPLE__`，否则会被覆盖。
+
 ### 审校认领（按领域）
 
 1. 在 `docs/内容审核记录 V1.0.md` 中认领一个领域，逐篇核对 **B 项（技术准确性：定义、原理、公式、术语、参数、单位、无编造）**；

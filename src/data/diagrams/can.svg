@@ -1,51 +1,42 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="CAN 总线示意图：多个节点并接在 CAN_H 与 CAN_L 两条差分线上，两端各接 120 欧终端电阻；下方为一帧报文的编号字段与数据字段" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="CAN 总线示意：各节点挂接在差分双绞线上，两端各接 120 欧姆终端电阻，靠报文 ID 仲裁决定谁先发" data-layout="flow">
   <defs>
-    <linearGradient id="can-panel" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#f9f8ff" />
-      <stop offset="1" stop-color="#f0edfd" />
-    </linearGradient>
+    <marker id="can-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#c13c4a"/></marker>
   </defs>
+  <text x="16" y="23" font-size="13" font-weight="700" fill="#161d2e" text-anchor="start">CAN 总线</text>
+  <text x="16" y="40" font-size="10.5" fill="#7c879d" text-anchor="start">所有节点广播到一对双绞线，按 ID 仲裁优先级</text>
 
-  <!-- 三个节点 -->
-  <rect x="34" y="48" width="66" height="34" rx="8" fill="#f6f4fd" stroke="#c9c2ec" stroke-width="1.8" />
-  <text x="67" y="70" font-size="11.5" font-weight="700" fill="#161d2e" text-anchor="middle">电机</text>
-  <rect x="126" y="48" width="66" height="34" rx="8" fill="#f6f4fd" stroke="#c9c2ec" stroke-width="1.8" />
-  <text x="159" y="70" font-size="11.5" font-weight="700" fill="#161d2e" text-anchor="middle">主控</text>
-  <rect x="218" y="48" width="66" height="34" rx="8" fill="#f6f4fd" stroke="#c9c2ec" stroke-width="1.8" />
-  <text x="251" y="70" font-size="11.5" font-weight="700" fill="#161d2e" text-anchor="middle">传感器</text>
+  <rect x="176" y="50" width="208" height="20" rx="5" fill="#f8e8e9" stroke="#e09ea5" stroke-width="1.6" data-bg="1"/>
+  <text x="280" y="63.8" font-size="10.5" font-weight="700" fill="#c13c4a" text-anchor="middle">仲裁：ID 越小越先发</text>
 
-  <!-- 两节点总线下垂 -->
-  <g stroke="#8f86c9" stroke-width="1.8">
-    <line x1="67" y1="82" x2="67" y2="104" />
-    <line x1="159" y1="82" x2="159" y2="104" />
-    <line x1="251" y1="82" x2="251" y2="104" />
-  </g>
+  <text x="48" y="80" font-size="10.5" font-weight="600" fill="#7c879d" text-anchor="middle">120 Ω</text>
+  <text x="512" y="80" font-size="10.5" font-weight="600" fill="#7c879d" text-anchor="middle">120 Ω</text>
+  <line x1="48" y1="96" x2="512" y2="96" stroke="#36307d" stroke-width="2.2"/>
+  <line x1="48" y1="132" x2="512" y2="132" stroke="#c13c4a" stroke-width="2.2"/>
+  <line x1="48" y1="96" x2="48" y2="132" stroke="#7c879d" stroke-width="1.6"/>
+  <rect x="42" y="108" width="12" height="12" rx="2" fill="#eef0f6" stroke="#7c879d" stroke-width="1.6"/>
+  <line x1="512" y1="96" x2="512" y2="132" stroke="#7c879d" stroke-width="1.6"/>
+  <rect x="506" y="108" width="12" height="12" rx="2" fill="#eef0f6" stroke="#7c879d" stroke-width="1.6"/>
+  <line x1="170" y1="112" x2="230" y2="112" stroke="#c13c4a" stroke-width="2.2" marker-end="url(#can-a)"/>
 
-  <!-- 双绞差分线 -->
-  <path d="M22 108 H294" fill="none" stroke="#5b4fc4" stroke-width="2.4" />
-  <path d="M22 124 H294" fill="none" stroke="#5b4fc4" stroke-width="2.4" />
-  <text x="22" y="100" font-size="11" fill="#4c5770">CAN_H</text>
-  <text x="22" y="142" font-size="11" fill="#4c5770">CAN_L</text>
+  <line x1="146" y1="96" x2="146" y2="150" stroke="#a3acc0" stroke-width="1.6"/>
+  <rect x="100" y="150" width="92" height="48" rx="7" fill="#f4f6fa" stroke="#b9c4d8" stroke-width="1.6" data-bg="1"/>
+  <text x="146" y="170" font-size="10.5" font-weight="700" fill="#7c879d" text-anchor="middle">传感器</text>
+  <text x="146" y="188" font-size="10.5" fill="#9aa5b8" text-anchor="middle">ID 0x205</text>
 
-  <!-- 终端电阻 -->
-  <rect x="14" y="108" width="8" height="16" rx="2" fill="#fff" stroke="#b8651b" stroke-width="1.8" />
-  <rect x="294" y="108" width="8" height="16" rx="2" fill="#fff" stroke="#b8651b" stroke-width="1.8" />
-  <text x="122" y="164" font-size="11" fill="#b8651b">两端各 120 Ω</text>
+  <line x1="256" y1="96" x2="256" y2="150" stroke="#c13c4a" stroke-width="2.4"/>
+  <rect x="210" y="150" width="92" height="48" rx="7" fill="#fae7e9" stroke="#c13c4a" stroke-width="1.8" data-bg="1"/>
+  <text x="256" y="170" font-size="11" font-weight="700" fill="#c13c4a" text-anchor="middle">主控获胜</text>
+  <text x="256" y="188" font-size="10.5" font-weight="600" fill="#c13c4a" text-anchor="middle">ID 0x101</text>
 
-  <!-- 报文结构 -->
-  <rect x="34" y="184" width="88" height="30" rx="7" fill="#fff" stroke="#8f86c9" stroke-width="1.8" />
-  <text x="78" y="204" font-size="11" font-weight="600" fill="#161d2e" text-anchor="middle">帧 ID 11/29 位</text>
-  <rect x="128" y="184" width="152" height="30" rx="7" fill="#fff" stroke="#8f86c9" stroke-width="1.8" />
-  <text x="204" y="204" font-size="11" font-weight="600" fill="#161d2e" text-anchor="middle">数据 0~8 字节</text>
+  <line x1="366" y1="96" x2="366" y2="150" stroke="#a3acc0" stroke-width="1.6"/>
+  <rect x="320" y="150" width="92" height="48" rx="7" fill="#f4f6fa" stroke="#b9c4d8" stroke-width="1.6" data-bg="1"/>
+  <text x="366" y="170" font-size="10.5" font-weight="700" fill="#7c879d" text-anchor="middle">执行器</text>
+  <text x="366" y="188" font-size="10.5" fill="#9aa5b8" text-anchor="middle">ID 0x308</text>
 
-  <!-- 右侧说明 -->
-  <rect x="330" y="34" width="216" height="182" rx="14" fill="url(#can-panel)" stroke="#ddd6f8" />
-  <text x="346" y="58" font-size="12.5" font-weight="700" fill="#161d2e">速率换距离</text>
-  <text x="346" y="80" font-size="11.5" fill="#4c5770">1 Mbps 约 40 米</text>
-  <text x="346" y="100" font-size="11.5" fill="#4c5770">125 kbps 可拉几百米</text>
-  <line x1="346" y1="114" x2="528" y2="114" stroke="#e5dffa" />
-  <text x="346" y="136" font-size="11.5" fill="#4c5770">总线负载别超</text>
-  <text x="346" y="158" font-size="19" font-weight="800" fill="#3b2fa8">70%</text>
-  <text x="346" y="182" font-size="11" fill="#4c5770">靠 ID 逐位仲裁</text>
-  <text x="346" y="200" font-size="11" fill="#7c879d">不是主从，谁先谁赢看编号</text>
+  <line x1="476" y1="96" x2="476" y2="150" stroke="#a3acc0" stroke-width="1.6"/>
+  <rect x="430" y="150" width="92" height="48" rx="7" fill="#f4f6fa" stroke="#b9c4d8" stroke-width="1.6" data-bg="1"/>
+  <text x="476" y="170" font-size="10.5" font-weight="700" fill="#7c879d" text-anchor="middle">诊断仪</text>
+  <text x="476" y="188" font-size="10.5" fill="#9aa5b8" text-anchor="middle">ID 0x400</text>
+
+  <text x="16" y="232" font-size="10.5" fill="#7c879d" text-anchor="start">CAN_H / CAN_L 差分传输抗干扰 · 两端 120 Ω 匹配 · 每帧最多 8 字节数据</text>
 </svg>

@@ -1,0 +1,39 @@
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="UART 串口示意：两端 TX 与 RX 交叉相连，无时钟线，靠约定相同波特率把起始位、数据位、停止位逐位发出" data-layout="flow">
+  <defs>
+    <marker id="uart-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#c13c4a"/></marker>
+    <marker id="uart-l" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#36307d"/></marker>
+  </defs>
+  <text x="16" y="23" font-size="13" font-weight="700" fill="#161d2e" text-anchor="start">UART 串口</text>
+  <text x="16" y="40" font-size="10.5" fill="#7c879d" text-anchor="start">没有时钟线，两端先约好波特率再逐位收发</text>
+
+  <text x="280" y="62" font-size="10.5" font-weight="600" fill="#4c5770" text-anchor="middle">一帧数据：起始位 + 8 位数据 + 停止位</text>
+  <rect x="152" y="72" width="30" height="24" rx="3" fill="#fae7e9" stroke="#c13c4a" stroke-width="1.6" data-bg="1"/>
+  <text x="167" y="88" font-size="10.5" font-weight="700" fill="#c13c4a" text-anchor="middle">起</text>
+  <rect x="190" y="72" width="30" height="24" rx="3" fill="#ece9f8" stroke="#36307d" stroke-width="1.6" data-bg="1"/>
+  <text x="205" y="88" font-size="10.5" font-weight="600" fill="#36307d" text-anchor="middle">D0</text>
+  <rect x="228" y="72" width="30" height="24" rx="3" fill="#ece9f8" stroke="#36307d" stroke-width="1.6" data-bg="1"/>
+  <text x="243" y="88" font-size="10.5" font-weight="600" fill="#36307d" text-anchor="middle">D1</text>
+  <rect x="266" y="72" width="30" height="24" rx="3" fill="#ece9f8" stroke="#36307d" stroke-width="1.6" data-bg="1"/>
+  <text x="281" y="88" font-size="10.5" font-weight="600" fill="#36307d" text-anchor="middle">…</text>
+  <rect x="304" y="72" width="30" height="24" rx="3" fill="#ece9f8" stroke="#36307d" stroke-width="1.6" data-bg="1"/>
+  <text x="319" y="88" font-size="10.5" font-weight="600" fill="#36307d" text-anchor="middle">D7</text>
+  <rect x="342" y="72" width="30" height="24" rx="3" fill="#e1f2ec" stroke="#1c7f5c" stroke-width="1.6" data-bg="1"/>
+  <text x="357" y="88" font-size="10.5" font-weight="700" fill="#1c7f5c" text-anchor="middle">停</text>
+
+  <rect x="24" y="116" width="96" height="64" rx="7" fill="#ece9f8" stroke="#36307d" stroke-width="1.8" data-bg="1"/>
+  <text x="72" y="142" font-size="11" font-weight="700" fill="#36307d" text-anchor="middle">设备 A</text>
+  <text x="72" y="162" font-size="10.5" fill="#4c5770" text-anchor="middle">TX / RX</text>
+
+  <rect x="440" y="116" width="96" height="64" rx="7" fill="#ece9f8" stroke="#36307d" stroke-width="1.8" data-bg="1"/>
+  <text x="488" y="142" font-size="11" font-weight="700" fill="#36307d" text-anchor="middle">设备 B</text>
+  <text x="488" y="162" font-size="10.5" fill="#4c5770" text-anchor="middle">TX / RX</text>
+
+  <line x1="120" y1="132" x2="436" y2="132" stroke="#c13c4a" stroke-width="2.4" marker-end="url(#uart-r)"/>
+  <line x1="440" y1="164" x2="124" y2="164" stroke="#36307d" stroke-width="2.4" marker-end="url(#uart-l)"/>
+  <text x="278" y="126" font-size="10.5" font-weight="700" fill="#c13c4a" text-anchor="middle">A.TX → B.RX</text>
+  <text x="278" y="182" font-size="10.5" font-weight="700" fill="#36307d" text-anchor="middle">B.TX → A.RX</text>
+
+  <rect x="204" y="194" width="152" height="20" rx="5" fill="#f8e8e9" stroke="#e09ea5" stroke-width="1.6" data-bg="1"/>
+  <text x="280" y="207.8" font-size="10.5" font-weight="700" fill="#c13c4a" text-anchor="middle">两端波特率必须一致</text>
+  <text x="16" y="232" font-size="10.5" fill="#7c879d" text-anchor="start">异步串行 · 一收一发两根交叉线 · 115200 表示每秒 115200 位</text>
+</svg>

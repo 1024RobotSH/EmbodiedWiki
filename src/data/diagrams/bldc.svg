@@ -1,36 +1,11 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="有刷与无刷电机对比：有刷靠电刷摩擦换向，无刷由驱动电路电子换向" xmlns="http://www.w3.org/2000/svg" data-layout="columns">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="有刷与无刷电机对比：有刷靠电刷摩擦换向，无刷由驱动电路电子换向" data-layout="cutaway">
 <defs>
-    <marker id="bldc-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#b8551f" />
-    </marker>
-  </defs>
-  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">无刷直流电机：换向交给电路</text>
-  <text x="16" y="45" font-size="10.5" fill="#7c879d">转子只剩永磁体，线圈挪到定子上，靠电子换向</text>
-  <rect x="14" y="52" width="240" height="136" rx="12" fill="#f9f1ed" stroke="#efdace" stroke-width="1.5" />
-  <text x="134" y="78" font-size="13" font-weight="700" fill="#7d3a15" text-anchor="middle">有刷电机</text>
-  <line x1="28" y1="89" x2="240" y2="89" stroke="#efdace" stroke-width="1.5" />
-  <circle cx="32" cy="103.4" r="2.8" fill="#b8551f" />
-  <text x="43" y="107" font-size="10.5" fill="#4c5770">线圈在转子上</text>
-  <circle cx="32" cy="126.4" r="2.8" fill="#b8551f" />
-  <text x="43" y="130" font-size="10.5" fill="#4c5770">电刷摩擦换向</text>
-  <circle cx="32" cy="149.4" r="2.8" fill="#b8551f" />
-  <text x="43" y="153" font-size="10.5" fill="#4c5770">转速越高磨得越快</text>
-  <circle cx="32" cy="172.4" r="2.8" fill="#b8551f" />
-  <text x="43" y="176" font-size="10.5" fill="#4c5770">换向时冒火花</text>
-  <rect x="306" y="52" width="240" height="136" rx="12" fill="#f9f1ed" stroke="#efdace" stroke-width="1.5" />
-  <text x="426" y="78" font-size="13" font-weight="700" fill="#7d3a15" text-anchor="middle">无刷电机</text>
-  <line x1="320" y1="89" x2="532" y2="89" stroke="#efdace" stroke-width="1.5" />
-  <circle cx="324" cy="103.4" r="2.8" fill="#b8551f" />
-  <text x="335" y="107" font-size="10.5" fill="#4c5770">线圈在定子上</text>
-  <circle cx="324" cy="126.4" r="2.8" fill="#b8551f" />
-  <text x="335" y="130" font-size="10.5" fill="#4c5770">驱动器按时序换相</text>
-  <circle cx="324" cy="149.4" r="2.8" fill="#b8551f" />
-  <text x="335" y="153" font-size="10.5" fill="#4c5770">无摩擦寿命更长</text>
-  <circle cx="324" cy="172.4" r="2.8" fill="#b8551f" />
-  <text x="335" y="176" font-size="10.5" fill="#4c5770">需要位置检测配合</text>
-  <circle cx="280" cy="120" r="14" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
-  <text x="280" y="123.8" font-size="11" font-weight="700" fill="#4c5770" text-anchor="middle">VS</text>
-  <rect x="16" y="196" width="528" height="26" rx="9" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
-  <text x="280" y="212.6" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">更省电耐用，但接上电池不会自己转，换相错拍就抖</text>
-  <text x="16" y="239" font-size="10.5" fill="#7c879d">六步换向或正弦驱动只是控制方式，伺服的关键是闭环</text>
+  <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#b8551f"/></marker>
+  <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#b8862b"/></marker>
+</defs>
+<text x="16" y="23" font-size="13" font-weight="700" fill="#161d2e" text-anchor="start">无刷直流电机</text>
+<text x="16" y="40" font-size="10.5" fill="#7c879d" text-anchor="start">转子只剩永磁体，线圈挪到定子上，靠电子换向</text>
+<text x="16" y="232" font-size="10.5" fill="#7c879d" text-anchor="start">六步换向或正弦驱动只是控制方式，伺服的关键是闭环</text>
+<rect x="16" y="58" width="528" height="148" rx="8" fill="#fdfaf8" stroke="#ebcfc0" stroke-width="1.6" data-bg="1"/><rect x="76" y="178" width="68" height="12" rx="2" fill="#d49979" stroke="#b8551f" stroke-width="1.6" data-bg="1"/><line x1="110" y1="178" x2="198" y2="112" stroke="#b8551f" stroke-width="5" stroke-linecap="round"/><line x1="198" y1="112" x2="318" y2="90" stroke="#b8551f" stroke-width="5" stroke-linecap="round"/><circle cx="110" cy="178" r="6" fill="#fff" stroke="#b8551f" stroke-width="2"/><circle cx="198" cy="112" r="6" fill="#fff" stroke="#b8551f" stroke-width="2"/><circle cx="318" cy="90" r="6" fill="#fff" stroke="#b8551f" stroke-width="2"/><path d="M110 140 A38 38 0 0 1 142 158" fill="none" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/><circle cx="318" cy="90" r="3.5" fill="#b8862b"/><line x1="330" y1="90" x2="374" y2="90" stroke="#b8862b" stroke-width="2.2" stroke-linecap="round" marker-end="url(#aa)"/><line x1="374" y1="68" x2="374" y2="112" stroke="#7c879d" stroke-width="1.6" stroke-linecap="round" marker-end="url(#am)"/><line x1="374" y1="112" x2="414" y2="112" stroke="#7c879d" stroke-width="1.6" stroke-linecap="round" marker-end="url(#am)"/><rect x="382" y="87" width="140" height="22" rx="5" fill="#f6f0e6" stroke="#dcc395" stroke-width="1.6" data-bg="1"/><text x="452" y="101.8" font-size="10.5" font-weight="700" fill="#b8862b" text-anchor="middle">无电刷磨损</text><rect x="382" y="127" width="140" height="22" rx="5" fill="#f6ebe4" stroke="#dcaa8f" stroke-width="1.6" data-bg="1"/><text x="452" y="141.8" font-size="10.5" font-weight="700" fill="#b8551f" text-anchor="middle">电角度</text><text x="198" y="196" font-size="10.5" font-weight="600" fill="#b8551f" text-anchor="middle">定子绕组</text><text x="318" y="196" font-size="10.5" font-weight="600" fill="#b8862b" text-anchor="middle">电子换向</text>
 </svg>

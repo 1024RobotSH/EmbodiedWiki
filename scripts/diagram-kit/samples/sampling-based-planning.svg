@@ -1,0 +1,48 @@
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" data-layout="grid" aria-label="栅格穷举与 RRT 随机采样树对比及路径捷径化示意">
+  <text x="16" y="24" font-size="12.5" font-weight="700" fill="#161d2e">高维空间：不穷举格子，随机撒点找路</text>
+
+  <rect x="14" y="40" width="126" height="140" rx="10" fill="#f7fbfa" stroke="#cfe2dc" data-bg="1"/>
+  <text x="77" y="58" font-size="11" font-weight="700" fill="#20564b" text-anchor="middle">栅格穷举</text>
+  <g stroke="#e2efea" stroke-width="0.8">
+    <path d="M26 72 V166 M42 72 V166 M58 72 V166 M74 72 V166 M90 72 V166 M106 72 V166 M122 72 V166"/>
+    <path d="M26 72 H128 M26 88 H128 M26 104 H128 M26 120 H128 M26 136 H128 M26 152 H128 M26 168 H128"/>
+  </g>
+  <rect x="58" y="88" width="32" height="32" fill="#b8c7c2"/>
+  <rect x="26" y="136" width="16" height="32" fill="#b8c7c2"/>
+  <text x="77" y="190" font-size="10.5" fill="#7c879d" text-anchor="middle">格子随维度爆炸</text>
+
+  <rect x="150" y="40" width="126" height="140" rx="10" fill="#f7fbfa" stroke="#cfe2dc" data-bg="1"/>
+  <text x="213" y="58" font-size="11" font-weight="700" fill="#20564b" text-anchor="middle">RRT 撒点长树</text>
+  <rect x="194" y="88" width="32" height="32" fill="#b8c7c2"/>
+  <rect x="162" y="136" width="16" height="32" fill="#b8c7c2"/>
+  <g stroke="#8bb5a9" stroke-width="1.6" fill="none">
+    <path d="M164 162 L180 142 L186 124"/><path d="M180 142 L204 148 L228 138"/>
+    <path d="M186 124 L206 112 L236 118"/><path d="M206 112 L220 90 L248 86"/>
+    <path d="M236 118 L254 140 L262 156"/><path d="M204 148 L234 160 L262 156"/>
+  </g>
+  <g fill="#fff" stroke="#20564b" stroke-width="1.6">
+    <circle cx="180" cy="142" r="2.6"/><circle cx="186" cy="124" r="2.6"/><circle cx="204" cy="148" r="2.6"/>
+    <circle cx="206" cy="112" r="2.6"/><circle cx="220" cy="90" r="2.6"/><circle cx="236" cy="118" r="2.6"/>
+    <circle cx="234" cy="160" r="2.6"/>
+  </g>
+  <path d="M164 162 L180 142 L186 124 L206 112 L220 90 L248 86" fill="none" stroke="#20564b" stroke-width="2.6"/>
+  <circle cx="164" cy="162" r="4" fill="#20564b"/><circle cx="248" cy="86" r="4" fill="#c13c4a"/>
+  <text x="213" y="190" font-size="10.5" fill="#7c879d" text-anchor="middle">只撞该撞的点</text>
+
+  <line x1="288" y1="40" x2="288" y2="226" stroke="#d8e6e1" stroke-width="1.5"/>
+  <text x="302" y="58" font-size="11" font-weight="700" fill="#20564b">RRT* 重连：新点找更近的爹</text>
+  <circle cx="318" cy="92" r="4" fill="#20564b"/><text x="318" y="110" font-size="10.5" fill="#4c5770" text-anchor="middle">旧父</text>
+  <circle cx="382" cy="72" r="4" fill="#20564b"/>
+  <circle cx="434" cy="96" r="5" fill="#c13c4a"/><text x="434" y="116" font-size="10.5" fill="#c13c4a" text-anchor="middle">新点</text>
+  <path d="M318 92 L434 96" stroke="#c13c4a" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <path d="M382 72 L434 96" stroke="#1c7f5c" stroke-width="2.4"/>
+  <path d="M318 92 L382 72" stroke="#8bb5a9" stroke-width="1.5"/>
+  <text x="478" y="92" font-size="10.5" fill="#1c7f5c" font-weight="600">重连后更短</text>
+
+  <text x="302" y="146" font-size="11" font-weight="700" fill="#20564b">折线 → 捷径化 → 可跟踪轨迹</text>
+  <path d="M310 188 L338 166 L366 186 L396 162 L430 184 L462 164" fill="none" stroke="#c13c4a" stroke-width="2"/>
+  <text x="302" y="208" font-size="10.5" fill="#c13c4a">直接跟踪必抖</text>
+  <path d="M310 224 L366 218 L430 212 L462 206" fill="none" stroke="#1c7f5c" stroke-width="2.4"/>
+  <text x="478" y="220" font-size="10.5" fill="#1c7f5c" font-weight="600">平滑</text>
+  <text x="16" y="232" font-size="10.5" fill="#7c879d">概率完备 ≠ 单次最优；碰撞检测太慢会超时</text>
+</svg>

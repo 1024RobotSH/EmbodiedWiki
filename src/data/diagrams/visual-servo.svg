@@ -1,55 +1,9 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="视觉伺服闭环示意：相机拍图得到图像特征，与期望特征相减得到误差，乘上图像雅可比逆得到关节速度指令，机械臂移动后图像随之变化，形成闭环；右侧标出帧率与端到端延迟" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <marker id="vs-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#4558e8" />
-    </marker>
-    <linearGradient id="vs-node" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#f6f9ff" />
-      <stop offset="1" stop-color="#e6ecff" />
-    </linearGradient>
-  </defs>
-
-  <text x="26" y="24" font-size="12.5" font-weight="700" fill="#161d2e">视觉伺服：看一步，动一点</text>
-
-  <!-- 四个节点构成闭环 -->
-  <rect x="34" y="42" width="96" height="34" rx="10" fill="url(#vs-node)" stroke="#aab8ea" stroke-width="1.6" />
-  <text x="82" y="64" font-size="11.5" font-weight="700" fill="#161d2e" text-anchor="middle">相机拍图</text>
-
-  <rect x="214" y="42" width="96" height="34" rx="10" fill="url(#vs-node)" stroke="#aab8ea" stroke-width="1.6" />
-  <text x="262" y="64" font-size="11.5" font-weight="700" fill="#161d2e" text-anchor="middle">机械臂移动</text>
-
-  <rect x="34" y="152" width="96" height="34" rx="10" fill="url(#vs-node)" stroke="#aab8ea" stroke-width="1.6" />
-  <text x="82" y="174" font-size="11.5" font-weight="700" fill="#161d2e" text-anchor="middle">特征误差 e</text>
-
-  <rect x="214" y="152" width="96" height="34" rx="10" fill="url(#vs-node)" stroke="#aab8ea" stroke-width="1.6" />
-  <text x="262" y="174" font-size="11.5" font-weight="700" fill="#161d2e" text-anchor="middle">图像雅可比</text>
-
-  <line x1="82" y1="76" x2="82" y2="152" stroke="#4558e8" stroke-width="2" marker-end="url(#vs-arrow)" />
-  <line x1="130" y1="169" x2="214" y2="169" stroke="#4558e8" stroke-width="2" marker-end="url(#vs-arrow)" />
-  <line x1="262" y1="152" x2="262" y2="76" stroke="#4558e8" stroke-width="2" marker-end="url(#vs-arrow)" />
-  <line x1="214" y1="59" x2="130" y2="59" stroke="#4558e8" stroke-width="2" marker-end="url(#vs-arrow)" />
-
-  <text x="90" y="118" font-size="10.5" fill="#4c5770">拍到目标</text>
-  <text x="172" y="36" font-size="10.5" fill="#4c5770" text-anchor="middle">手臂动完再看</text>
-  <text x="272" y="118" font-size="10.5" fill="#4c5770">关节速度指令</text>
-  <text x="172" y="160" font-size="10.5" fill="#4c5770" text-anchor="middle">误差 × J⁺</text>
-
-  <text x="172" y="100" font-size="11" font-weight="600" fill="#2f3fc4" text-anchor="middle">30 帧/秒</text>
-  <text x="172" y="126" font-size="10.5" fill="#7c879d" text-anchor="middle">延迟 60 ms</text>
-
-  <text x="26" y="214" font-size="10.5" fill="#7c879d">误差 e = 期望特征减当前特征，J⁺ 把它换成关节速度</text>
-
-  <!-- 右侧说明 -->
-  <rect x="348" y="36" width="198" height="192" rx="14" fill="#f5f7fc" stroke="#d8e0ee" />
-  <text x="362" y="60" font-size="12.5" font-weight="700" fill="#161d2e">环形闭环，图像即反馈</text>
-
-  <text x="362" y="96" font-size="22" font-weight="800" fill="#2f3fc4">30</text>
-  <text x="394" y="94" font-size="11.5" fill="#4c5770">帧/秒 刷新</text>
-
-  <text x="362" y="134" font-size="22" font-weight="800" fill="#2f3fc4">60 ms</text>
-  <text x="426" y="132" font-size="11.5" fill="#4c5770">端到端延迟</text>
-
-  <rect x="360" y="150" width="176" height="58" rx="10" fill="#fff8ea" stroke="#e2c48c" stroke-width="1.6" />
-  <text x="370" y="172" font-size="11" font-weight="600" fill="#8a5a13">特征滑出画面</text>
-  <text x="370" y="192" font-size="11" fill="#8a5a13">雅可比就退化，解不准</text>
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="视觉伺服示意图：相机提取图像特征误差，经图像雅可比换算成关节速度，驱动机械臂使特征回到目标位置" data-layout="loop">
+<defs>
+  <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#2f3fc4"/></marker>
+  <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#b8862b"/></marker>
+</defs>
+<text x="16" y="23" font-size="13" font-weight="700" fill="#161d2e" text-anchor="start">视觉伺服</text>
+<circle cx="54" cy="124" r="15" fill="#fff" stroke="#2f3fc4" stroke-width="1.6" data-bg="1"/><text x="54" y="128" font-size="13" font-weight="700" fill="#2f3fc4" text-anchor="middle">Σ</text><rect x="12" y="56" width="84" height="20" rx="5" fill="#e6e8f8" stroke="#979fe2" stroke-width="1.6" data-bg="1"/><text x="54" y="69.8" font-size="10.5" font-weight="700" fill="#2f3fc4" text-anchor="middle">图像特征</text><line x1="54" y1="78" x2="54" y2="109" stroke="#2f3fc4" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/><line x1="69" y1="124" x2="88" y2="124" stroke="#2f3fc4" stroke-width="1.6" stroke-linecap="round"/><line x1="88" y1="100" x2="88" y2="148" stroke="#2f3fc4" stroke-width="1.6" stroke-linecap="round"/><line x1="88" y1="100" x2="114" y2="100" stroke="#2f3fc4" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/><line x1="88" y1="148" x2="114" y2="148" stroke="#2f3fc4" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/><rect x="118" y="86" width="174" height="28" rx="6" fill="#f3f3fb" stroke="#979fe2" stroke-width="1.6" data-bg="1"/><circle cx="133" cy="100" r="4" fill="#2f3fc4"/><text x="211" y="103.7" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">特征误差 e</text><path d="M294 100 H312 V126 H342" fill="none" stroke="#2f3fc4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ar)"/><rect x="118" y="134" width="174" height="28" rx="6" fill="#f3f3fb" stroke="#979fe2" stroke-width="1.6" data-bg="1"/><circle cx="133" cy="148" r="4" fill="#2f3fc4"/><text x="211" y="151.7" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">图像雅可比</text><path d="M294 148 H312 V126 H342" fill="none" stroke="#2f3fc4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ar)"/><rect x="346" y="92" width="168" height="68" rx="8" fill="#e6e8f8" stroke="#2f3fc4" stroke-width="1.6" data-bg="1"/><circle cx="418" cy="127" r="3.5" fill="#fff" stroke="#2f3fc4" stroke-width="1.6"/><line x1="418" y1="127" x2="428" y2="111" stroke="#2f3fc4" stroke-width="2.4" stroke-linecap="round"/><circle cx="428" cy="111" r="3" fill="#fff" stroke="#2f3fc4" stroke-width="1.6"/><line x1="428" y1="111" x2="441" y2="119" stroke="#2f3fc4" stroke-width="2.4" stroke-linecap="round"/><circle cx="441" cy="119" r="3" fill="#2f3fc4"/><text x="430" y="147" font-size="10.5" font-weight="600" fill="#2f3fc4" text-anchor="middle">机械臂 + 相机</text><line x1="430" y1="160" x2="430" y2="196" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round"/><path d="M430 196 H54 V140" fill="none" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#aa)"/><rect x="183" y="169" width="118" height="20" rx="5" fill="#f6f0e6" stroke="#dcc395" stroke-width="1.6" data-bg="1"/><text x="242" y="182.8" font-size="10.5" font-weight="700" fill="#b8862b" text-anchor="middle">关节速度</text>
 </svg>

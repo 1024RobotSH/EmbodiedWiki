@@ -1,12 +1,36 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="世界模型示意：观测加动作预测下一状态，多步推演后挑选动作执行" xmlns="http://www.w3.org/2000/svg" data-layout="loop">
-  <defs>
-    <marker id="world-model-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#7a3fb8" />
-    </marker>
-  </defs>
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" data-layout="curve" aria-label="世界模型分叉推演选最优动作与多步预测误差放大示意图">
+  <text x="16" y="24" font-size="12.5" font-weight="700" fill="#161d2e">世界模型：动手前，先在脑子里推演</text>
 
-  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">世界模型：在脑子里先推演一遍</text>
-  <text x="16" y="45" font-size="10.5" fill="#7c879d">学一个「给定观测和动作，预测未来状态」的模型，用来规划与想象训练</text>
-<rect x="16" y="56" width="160" height="52" rx="10" fill="#f4f0f9" stroke="#e2d5ef" stroke-width="1.5" /><circle cx="36" cy="74" r="9" fill="#7a3fb8" /><text x="36" y="77.5" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">1</text><text x="50" y="78" font-size="11.5" font-weight="700" fill="#161d2e">观测加动作</text><text x="28" y="97" font-size="10.5" fill="#4c5770">当前状态与打算</text><rect x="192" y="56" width="160" height="52" rx="10" fill="#f4f0f9" stroke="#e2d5ef" stroke-width="1.5" /><circle cx="212" cy="74" r="9" fill="#7a3fb8" /><text x="212" y="77.5" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">2</text><text x="226" y="78" font-size="11.5" font-weight="700" fill="#161d2e">预测下一状态</text><text x="204" y="97" font-size="10.5" fill="#4c5770">想象会发生什么</text><rect x="192" y="128" width="160" height="52" rx="10" fill="#f4f0f9" stroke="#e2d5ef" stroke-width="1.5" /><circle cx="212" cy="146" r="9" fill="#7a3fb8" /><text x="212" y="149.5" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">3</text><text x="226" y="150" font-size="11.5" font-weight="700" fill="#161d2e">多步推演</text><text x="204" y="169" font-size="10.5" fill="#4c5770">沿候选动作滚动想象</text><rect x="16" y="128" width="160" height="52" rx="10" fill="#f4f0f9" stroke="#e2d5ef" stroke-width="1.5" /><circle cx="36" cy="146" r="9" fill="#7a3fb8" /><text x="36" y="149.5" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">4</text><text x="50" y="150" font-size="11.5" font-weight="700" fill="#161d2e">挑动作执行</text><text x="28" y="169" font-size="10.5" fill="#4c5770">选回报最高的那条</text><line x1="176" y1="82" x2="192" y2="82" stroke="#7a3fb8" stroke-width="2" marker-end="url(#world-model-arrow)" /><line x1="272" y1="108" x2="272" y2="128" stroke="#7a3fb8" stroke-width="2" marker-end="url(#world-model-arrow)" /><line x1="192" y1="154" x2="176" y2="154" stroke="#7a3fb8" stroke-width="2" marker-end="url(#world-model-arrow)" /><line x1="96" y1="128" x2="96" y2="108" stroke="#7a3fb8" stroke-width="2" marker-end="url(#world-model-arrow)" /><text x="184" y="122" font-size="10.5" fill="#532b7d" text-anchor="middle">闭环：每步结果喂回下一步</text><rect x="364" y="56" width="180" height="158" rx="12" fill="#f4f0f9" stroke="#e2d5ef" stroke-width="1.5" /><text x="378" y="78" font-size="11.5" font-weight="700" fill="#532b7d">误差会滚动放大</text><text x="378" y="98" font-size="10.5" fill="#4c5770">单步预测看着准，滚动十几步就</text><text x="378" y="113.5" font-size="10.5" fill="#4c5770">偏得离谱，规划跟着走歪。</text><text x="378" y="132" font-size="10.5" fill="#4c5770">救法是短视野推演、定期用真实</text><text x="378" y="147.5" font-size="10.5" fill="#4c5770">观测校正。</text>
-  <text x="16" y="238" font-size="10.5" fill="#7c879d">它让机器人在动手前先试错，仿真、规划与数据生成都用得上</text>
+  <rect x="14" y="40" width="266" height="170" rx="12" fill="#f9f6fc" stroke="#e2d5ef" data-bg="1"/>
+  <text x="26" y="60" font-size="11" font-weight="700" fill="#532b7d">同一状态，试 3 条候选动作</text>
+  <circle cx="48" cy="150" r="9" fill="#7a3fb8"/>
+  <text x="48" y="176" font-size="10.5" fill="#4c5770" text-anchor="middle">现在</text>
+  <path d="M57 146 C 110 90, 150 74, 206 78" fill="none" stroke="#c9b6e4" stroke-width="2" stroke-dasharray="5 4"/>
+  <path d="M57 150 C 120 142, 170 132, 228 132" fill="none" stroke="#7a3fb8" stroke-width="3"/>
+  <path d="M57 154 C 110 196, 160 206, 206 202" fill="none" stroke="#c9b6e4" stroke-width="2" stroke-dasharray="5 4"/>
+  <circle cx="206" cy="78" r="5" fill="#c9b6e4"/>
+  <circle cx="228" cy="132" r="6" fill="#1c7f5c"/>
+  <circle cx="206" cy="202" r="5" fill="#c9b6e4"/>
+  <text x="222" y="82" font-size="10.5" fill="#7c879d">回报低</text>
+  <text x="244" y="136" font-size="10.5" font-weight="700" fill="#1c7f5c">回报最高</text>
+  <text x="244" y="150" font-size="10.5" font-weight="700" fill="#1c7f5c">→ 执行</text>
+  <text x="222" y="206" font-size="10.5" fill="#7c879d">回报低</text>
+  <text x="26" y="198" font-size="10.5" fill="#7c879d">模型里试错，</text>
+  <text x="26" y="214" font-size="10.5" fill="#7c879d">真机只走选中的一步</text>
+
+  <line x1="290" y1="40" x2="290" y2="226" stroke="#e2d5ef" stroke-width="1.5"/>
+  <text x="306" y="60" font-size="11" font-weight="700" fill="#532b7d">但推得越远，偏得越离谱</text>
+  <path d="M316 170 C 360 152, 400 130, 440 112 C 472 98, 500 92, 528 88" fill="none" stroke="#20564b" stroke-width="2.8"/>
+  <path d="M316 170 C 360 150, 400 114, 440 88 C 472 70, 500 60, 528 56" fill="none" stroke="#c13c4a" stroke-width="2" stroke-dasharray="5 4"/>
+  <circle cx="316" cy="170" r="4" fill="#20564b"/>
+  <circle cx="356" cy="151" r="3.5" fill="#20564b"/>
+  <text x="356" y="186" font-size="10.5" fill="#4c5770" text-anchor="middle">第 1 步：重合</text>
+  <line x1="508" y1="58" x2="508" y2="90" stroke="#c13c4a" stroke-width="1.6"/>
+  <text x="508" y="48" font-size="10.5" font-weight="600" fill="#c13c4a" text-anchor="middle">第 10 步：漂了</text>
+  <text x="306" y="84" font-size="10.5" fill="#c13c4a">预测虚线</text>
+  <text x="396" y="150" font-size="10.5" fill="#20564b">真实轨迹</text>
+
+  <rect x="306" y="196" width="234" height="28" rx="8" fill="#fff8ea" stroke="#e2c48c" data-bg="1"/>
+  <path d="M318 210 V200 M318 210 H336" stroke="#8a5a13" stroke-width="1.6"/>
+  <text x="344" y="214" font-size="10.5" font-weight="600" fill="#8a5a13">救法：短视野推演 + 真实观测定期校正</text>
 </svg>

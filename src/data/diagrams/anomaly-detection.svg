@@ -1,15 +1,11 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="视觉异常检测示意图：视觉异常检测四步：正常样本收集、正常分布建模、异常分数定位、阈值校准与回流" xmlns="http://www.w3.org/2000/svg" data-layout="stack">
-  <defs>
-    <marker id="arr4422" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#2f5fd0" />
-    </marker>
-  </defs>
-  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">视觉异常检测：只学好学生，也能抓出坏学生</text>
-  <text x="16" y="45" font-size="10.5" fill="#7c879d">正常样本覆盖要够，阈值按误报漏检校准</text>
-  <rect x="16" y="62" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="62" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="83" font-size="12" font-weight="700" fill="#1e3a8a">收正常样本</text><text x="176" y="83" font-size="10.5" fill="#4c5770">覆盖光照与批次，只训练良品图像</text>
-  <rect x="16" y="102" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="102" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="123" font-size="12" font-weight="700" fill="#1e3a8a">建正常模型</text><text x="176" y="123" font-size="10.5" fill="#4c5770">重建或特征记忆库，学正常分布</text>
-  <rect x="16" y="142" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="142" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="163" font-size="12" font-weight="700" fill="#1e3a8a">算异常分</text><text x="176" y="163" font-size="10.5" fill="#4c5770">重建误差或距离，生成异常热力图</text>
-  <rect x="16" y="182" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="182" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="203" font-size="12" font-weight="700" fill="#1e3a8a">校准报警</text><text x="176" y="203" font-size="10.5" fill="#4c5770">误报漏检权衡，回流误报再更新</text>
-  <text x="16" y="236" font-size="10.5" fill="#7c879d">全判正常也有高准确率，评估必须看漏检与误报</text>
-  <text x="16" y="246" font-size="10.5" fill="#7c879d">正常样本太单一，换个光照就整图报警</text>
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="视觉异常检测示意图：视觉异常检测示意图：正常样本、特征记忆库建模、异常热力图与阈值校准" data-layout="chart">
+<defs>
+  <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#2f5fd0"/></marker>
+  <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#c13c4a"/></marker>
+</defs>
+<text x="16" y="23" font-size="13" font-weight="700" fill="#161d2e" text-anchor="start">视觉异常检测</text>
+<text x="16" y="40" font-size="10.5" fill="#7c879d" text-anchor="start">正常样本覆盖要够，阈值按误报漏检校准</text>
+<text x="16" y="232" font-size="10.5" fill="#7c879d" text-anchor="start">正常样本太单一，换个光照就整图报警</text>
+<line x1="50" y1="184" x2="532" y2="184" stroke="#98a3b8" stroke-width="1.6" stroke-linecap="round" marker-end="url(#am)"/><line x1="50" y1="184" x2="50" y2="60" stroke="#98a3b8" stroke-width="1.6" stroke-linecap="round" marker-end="url(#am)"/><path d="M62 184 C140 184 170 86 260 86 C350 86 380 184 458 184" fill="#e6ecf9" stroke="#2f5fd0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 184 C360 184 380 126 424 126 C468 126 488 184 518 184" fill="none" stroke="#c13c4a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/><circle cx="180" cy="104" r="3.6" fill="#c13c4a"/><circle cx="212" cy="88" r="3.6" fill="#c13c4a"/><circle cx="246" cy="102" r="3.6" fill="#c13c4a"/><circle cx="352" cy="134" r="3.6" fill="#c13c4a"/><circle cx="376" cy="122" r="3.6" fill="#c13c4a"/><line x1="210" y1="86" x2="210" y2="184" stroke="#2f5fd0" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 3"/><rect x="122" y="62" width="176" height="20" rx="5" fill="#e6ecf9" stroke="#97afe8" stroke-width="1.6" data-bg="1"/><text x="210" y="75.8" font-size="10.5" font-weight="700" fill="#2f5fd0" text-anchor="middle">只学正常样本</text><text x="374" y="204" font-size="10.5" font-weight="600" fill="#c13c4a" text-anchor="middle">正常分布</text><text x="210" y="204" font-size="10.5" font-weight="600" fill="#2f5fd0" text-anchor="middle">异常分阈值</text>
 </svg>

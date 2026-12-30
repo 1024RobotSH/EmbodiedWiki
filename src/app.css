@@ -816,6 +816,16 @@
   font-weight: 700;
 }
 
+/* 自测题答案：与题目分段成行，整行加粗并用主题色突出（兼容 SPA 与预渲染静态页） */
+.article-card li > p + p {
+  margin-top: 6px;
+}
+
+.article-card li > p + p strong {
+  color: var(--brand-deep);
+  font-weight: 700;
+}
+
 .article-diagram figcaption strong {
   color: var(--ink-2);
   font-weight: 700;

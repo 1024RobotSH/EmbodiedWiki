@@ -1,15 +1,11 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="自监督与对比学习示意图：自监督与对比学习四步：无标注数据、构造正负样本、对比训练、下游迁移微调" xmlns="http://www.w3.org/2000/svg" data-layout="stack">
-  <defs>
-    <marker id="arrc22b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#2f5fd0" />
-    </marker>
-  </defs>
-  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">自监督与对比学习：自己给自己出题</text>
-  <text x="16" y="45" font-size="10.5" fill="#7c879d">同一张图的两种变形越近，不同样本越远</text>
-  <rect x="16" y="62" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="62" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="83" font-size="12" font-weight="700" fill="#1e3a8a">取无标注数据</text><text x="176" y="83" font-size="10.5" fill="#4c5770">海量图像或视频，不依赖人工标签</text>
-  <rect x="16" y="102" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="102" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="123" font-size="12" font-weight="700" fill="#1e3a8a">造正负对</text><text x="176" y="123" font-size="10.5" fill="#4c5770">同一图两种增广，不同图互为负样本</text>
-  <rect x="16" y="142" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="142" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="163" font-size="12" font-weight="700" fill="#1e3a8a">对比训练</text><text x="176" y="163" font-size="10.5" fill="#4c5770">拉近正对推远负对，学得通用特征</text>
-  <rect x="16" y="182" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="182" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="203" font-size="12" font-weight="700" fill="#1e3a8a">迁移微调</text><text x="176" y="203" font-size="10.5" fill="#4c5770">线性探测或少量标注，用于检测抓取</text>
-  <text x="16" y="236" font-size="10.5" fill="#7c879d">增广设计不对，模型学到的可能是颜色或裁剪位置捷径</text>
-  <text x="16" y="246" font-size="10.5" fill="#7c879d">batch 太小负样本不够，特征容易一起坍塌</text>
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="自监督与对比学习示意图：自监督与对比学习示意图：无标注数据、增广构造正负对、对比损失训练与下游微调" data-layout="chart">
+<defs>
+  <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#2f5fd0"/></marker>
+  <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#b8862b"/></marker>
+</defs>
+<text x="16" y="23" font-size="13" font-weight="700" fill="#161d2e" text-anchor="start">自监督与对比学习</text>
+<text x="16" y="40" font-size="10.5" fill="#7c879d" text-anchor="start">同一张图的两种变形越近，不同样本越远</text>
+<text x="16" y="232" font-size="10.5" fill="#7c879d" text-anchor="start">batch 太小负样本不够，特征容易一起坍塌</text>
+<line x1="120" y1="186" x2="512" y2="186" stroke="#98a3b8" stroke-width="1.6" stroke-linecap="round" marker-end="url(#am)"/><line x1="120" y1="186" x2="120" y2="62" stroke="#98a3b8" stroke-width="1.6" stroke-linecap="round" marker-end="url(#am)"/><line x1="313" y1="66" x2="313" y2="186" stroke="#e2e8f2" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 4"/><line x1="120" y1="126" x2="506" y2="126" stroke="#e2e8f2" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 4"/><path d="M156 166 Q300 94 476 82" fill="none" stroke="#7c879d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/><circle cx="242" cy="140" r="9" fill="#2f5fd0"/><circle cx="418" cy="92" r="9" fill="#b8862b"/><line x1="252" y1="136" x2="408" y2="96" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round" marker-end="url(#aa)"/><text x="242" y="164" font-size="10.5" font-weight="600" fill="#2f5fd0" text-anchor="middle">正样本对</text><text x="418" y="116" font-size="10.5" font-weight="600" fill="#b8862b" text-anchor="middle">负样本对</text><text x="313" y="206" font-size="10.5" fill="#7c879d" text-anchor="middle">拉近 / 推远</text><text x="24" y="124" font-size="10.5" fill="#7c879d" text-anchor="start">表示空间</text>
 </svg>

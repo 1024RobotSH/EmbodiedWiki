@@ -1,66 +1,10 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="激光雷达扫描原理示意：雷达绕轴旋转发射脉冲，遇到纸箱与墙面返回回波并换算成距离，形成点云；遇到玻璃时脉冲直接穿过，没有回波，点云上留出缺口" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <marker id="lidar-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#4558e8" />
-    </marker>
-    <linearGradient id="lidar-node" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#f6f9ff" />
-      <stop offset="1" stop-color="#e6ecff" />
-    </linearGradient>
-    <linearGradient id="lidar-panel" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#fbfcff" />
-      <stop offset="1" stop-color="#f1f4fd" />
-    </linearGradient>
-  </defs>
-
-  <!-- 旋转扫描扇区 -->
-  <g class="anim-sweep">
-    <path d="M78 130 L78 34 A96 96 0 0 1 101 37 Z" fill="#4558e8" fill-opacity="0.14" />
-    <line x1="78" y1="130" x2="78" y2="34" stroke="#4558e8" stroke-width="2" stroke-linecap="round" />
-  </g>
-
-  <!-- 雷达本体 -->
-  <rect x="56" y="108" width="44" height="44" rx="11" fill="url(#lidar-node)" stroke="#aab8ea" />
-  <circle cx="78" cy="130" r="6" fill="#4558e8" />
-  <text x="78" y="170" font-size="11" font-weight="700" fill="#2f3fc4" text-anchor="middle">10 Hz 转一圈</text>
-
-  <!-- 障碍物 -->
-  <rect x="150" y="58" width="52" height="52" rx="6" fill="#eef2ff" stroke="#b9c4ef" />
-  <text x="176" y="88" font-size="11" font-weight="600" fill="#4c5770" text-anchor="middle">纸箱</text>
-  <rect x="222" y="100" width="14" height="112" rx="3" fill="#e8ecf4" stroke="#cdd5e6" />
-  <rect x="150" y="180" width="86" height="8" rx="3" fill="#eaf7fd" stroke="#9fd3e8" stroke-dasharray="3 3" />
-  <text x="193" y="203" font-size="10.5" fill="#7c879d" text-anchor="middle">玻璃：光直接穿过去</text>
-
-  <!-- 回波点 -->
-  <g fill="#4558e8">
-    <circle cx="150" cy="72" r="2.6" />
-    <circle cx="150" cy="92" r="2.6" />
-    <circle cx="176" cy="58" r="2.6" />
-    <circle cx="202" cy="72" r="2.6" />
-    <circle cx="202" cy="100" r="2.6" />
-    <circle cx="222" cy="140" r="2.6" />
-    <circle cx="222" cy="180" r="2.6" />
-  </g>
-
-  <!-- 右侧：点云结果 -->
-  <rect x="318" y="34" width="234" height="182" rx="14" fill="url(#lidar-panel)" stroke="#d8e0ee" />
-  <text x="334" y="58" font-size="12.5" font-weight="700" fill="#161d2e">扫完一圈得到的点</text>
-
-  <g fill="#4558e8">
-    <circle cx="352" cy="80" r="2.4" /><circle cx="352" cy="92" r="2.4" /><circle cx="352" cy="104" r="2.4" />
-    <circle cx="352" cy="116" r="2.4" /><circle cx="352" cy="128" r="2.4" /><circle cx="352" cy="140" r="2.4" />
-    <circle cx="352" cy="152" r="2.4" /><circle cx="352" cy="164" r="2.4" />
-    <circle cx="378" cy="80" r="2.4" /><circle cx="390" cy="80" r="2.4" /><circle cx="402" cy="80" r="2.4" />
-    <circle cx="414" cy="80" r="2.4" /><circle cx="378" cy="124" r="2.4" /><circle cx="414" cy="124" r="2.4" />
-    <circle cx="378" cy="92" r="2.4" /><circle cx="414" cy="92" r="2.4" />
-  </g>
-  <path d="M378 80 H414 M378 124 H414 M378 80 V124 M414 80 V124" fill="none" stroke="#d9e1f7" stroke-width="1" stroke-dasharray="3 3" />
-
-  <text x="452" y="100" font-size="11" fill="#c13c4a">玻璃那段</text>
-  <text x="452" y="116" font-size="11" fill="#c13c4a">空着</text>
-  <path d="M446 108 H430" stroke="#e3a8b1" stroke-width="1.4" stroke-dasharray="3 3" />
-
-  <line x1="334" y1="146" x2="536" y2="146" stroke="#e4e9f5" />
-  <text x="334" y="168" font-size="11.5" fill="#4c5770">距离 = 光速 × 往返时间 ÷ 2</text>
-  <text x="334" y="190" font-size="11" fill="#7c879d">16 线雷达每秒约 3 万个点，每度八十来个</text>
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="激光雷达扫描示意图：扫描扇区发射测距射线，命中目标返回回波，并标出盲区与噪声区" data-layout="cutaway">
+<defs>
+  <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#1f7a8c"/></marker>
+  <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#b8862b"/></marker>
+</defs>
+<text x="16" y="23" font-size="13" font-weight="700" fill="#161d2e" text-anchor="start">激光雷达</text>
+<text x="16" y="232" font-size="10.5" fill="#7c879d" text-anchor="start">16 线雷达每秒约 3 万个点，每度八十来个</text>
+<rect x="16" y="58" width="528" height="148" rx="8" fill="#f8fbfc" stroke="#c0dadf" stroke-width="1.6" data-bg="1"/><polygon points="92,128 470,76 470,172" fill="#e4eff1" data-bg="1"/><line x1="106" y1="125.4" x2="470" y2="76" stroke="#9ac3cb" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 4"/><line x1="106" y1="126.6" x2="470" y2="100" stroke="#9ac3cb" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 4"/><line x1="106" y1="127.8" x2="470" y2="124" stroke="#9ac3cb" stroke-width="1.6" stroke-linecap="round"/><line x1="106" y1="129" x2="470" y2="148" stroke="#9ac3cb" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 4"/><line x1="106" y1="130.2" x2="470" y2="172" stroke="#9ac3cb" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 4"/><rect x="81" y="122" width="22" height="15" rx="4" fill="#fff" stroke="#1f7a8c" stroke-width="1.6" data-bg="1"/><line x1="92" y1="122" x2="92" y2="116" stroke="#1f7a8c" stroke-width="1.6" stroke-linecap="round"/><circle cx="92" cy="115" r="2.2" fill="#1f7a8c"/><circle cx="87" cy="129" r="2" fill="#1f7a8c"/><circle cx="97" cy="129" r="2" fill="#1f7a8c"/><line x1="85" y1="138" x2="85" y2="142" stroke="#1f7a8c" stroke-width="1.6" stroke-linecap="round"/><line x1="99" y1="138" x2="99" y2="142" stroke="#1f7a8c" stroke-width="1.6" stroke-linecap="round"/><rect x="310" y="84" width="44" height="44" rx="3" fill="#fff" stroke="#1f7a8c" stroke-width="1.6" data-bg="1"/><rect x="398" y="122" width="50" height="46" rx="3" fill="#f4eddf" stroke="#b8862b" stroke-width="1.6" data-bg="1"/><circle cx="454" cy="96" r="13" fill="#fff" stroke="#7c879d" stroke-width="1.6" stroke-dasharray="4 3"/><text x="332" y="198" font-size="10.5" font-weight="600" fill="#1f7a8c" text-anchor="middle">纸箱回波</text><text x="420" y="198" font-size="10.5" font-weight="600" fill="#b8862b" text-anchor="middle">玻璃无回波</text><text x="500" y="198" font-size="10.5" fill="#7c879d" text-anchor="middle">点云缺口</text><rect x="126" y="56" width="140" height="20" rx="5" fill="#e4eff1" stroke="#8fbdc6" stroke-width="1.6" data-bg="1"/><text x="196" y="69.8" font-size="10.5" font-weight="700" fill="#1f7a8c" text-anchor="middle">10 圈/秒 · 3 万点/圈</text>
 </svg>

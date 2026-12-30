@@ -1,56 +1,10 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="滚动时域控制示意：每个控制周期用未来 20 步的模型预测画出一条轨迹曲线，被约束上限与下限两条虚线夹住，只把第一段加粗后下发执行，随后预测窗口整体右移一格重新求解" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <marker id="mpc-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#7c879d" />
-    </marker>
-  </defs>
-
-  <text x="26" y="28" font-size="12.5" font-weight="700" fill="#161d2e">滚动时域：每步只走一小截</text>
-
-  <!-- 预测窗口 -->
-  <rect x="46" y="44" width="222" height="128" rx="10" fill="none" stroke="#b8862b" stroke-width="2" stroke-dasharray="6 4" />
-  <text x="58" y="58" font-size="10.5" font-weight="600" fill="#b8862b">预测窗 20 步</text>
-
-  <!-- 约束上下限 -->
-  <line x1="54" y1="62" x2="292" y2="62" stroke="#b8862b" stroke-width="2" stroke-dasharray="6 4" />
-  <text x="292" y="76" font-size="10.5" fill="#b8862b" text-anchor="end">约束上限</text>
-  <line x1="54" y1="170" x2="292" y2="170" stroke="#b8862b" stroke-width="2" stroke-dasharray="6 4" />
-  <text x="292" y="184" font-size="10.5" fill="#b8862b" text-anchor="end">约束下限</text>
-
-  <!-- 预测曲线 -->
-  <path d="M62 164 C 71 158, 81 152, 90 146 C 99 140, 109 128, 118 122 C 127 116, 137 108, 146 102 C 155 96, 165 91, 174 87 C 183 83, 193 80, 202 77 C 211 74, 221 73, 230 72 C 239 71, 249 70.5, 258 70" fill="none" stroke="#4558e8" stroke-width="2.4" stroke-linecap="round" />
-  <!-- 只执行第一段：加粗 -->
-  <path d="M62 164 C 71 158, 81 152, 90 146" fill="none" stroke="#2f3fc4" stroke-width="4" stroke-linecap="round" />
-  <g fill="#4558e8">
-    <circle cx="62" cy="164" r="2.8" />
-    <circle cx="90" cy="146" r="2.8" />
-    <circle cx="118" cy="122" r="2.8" />
-    <circle cx="146" cy="102" r="2.8" />
-    <circle cx="174" cy="87" r="2.8" />
-    <circle cx="202" cy="77" r="2.8" />
-    <circle cx="230" cy="72" r="2.8" />
-    <circle cx="258" cy="70" r="2.8" />
-  </g>
-  <text x="74" y="138" font-size="10.5" font-weight="600" fill="#2f3fc4">本步执行</text>
-
-  <!-- 窗口右移一格 -->
-  <line x1="52" y1="198" x2="80" y2="198" stroke="#7c879d" stroke-width="2" marker-end="url(#mpc-arrow)" />
-  <text x="86" y="202" font-size="10.5" fill="#7c879d">窗口右移一格</text>
-
-  <text x="26" y="224" font-size="10.5" fill="#7c879d">每步重算未来 20 步，只下发第一段</text>
-
-  <!-- 右侧说明 -->
-  <rect x="348" y="36" width="198" height="192" rx="14" fill="#f5f7fc" stroke="#d8e0ee" />
-  <text x="362" y="60" font-size="12.5" font-weight="700" fill="#161d2e">算得多，走得少</text>
-
-  <text x="362" y="96" font-size="22" font-weight="800" fill="#2f3fc4">20</text>
-  <text x="394" y="94" font-size="11.5" fill="#4c5770">步预测窗</text>
-
-  <text x="362" y="134" font-size="22" font-weight="800" fill="#2f3fc4">10 ms</text>
-  <text x="426" y="132" font-size="11.5" fill="#4c5770">控制周期</text>
-
-  <text x="362" y="172" font-size="22" font-weight="800" fill="#2f3fc4">3 ms</text>
-  <text x="414" y="170" font-size="11.5" fill="#4c5770">单次求解</text>
-
-  <text x="362" y="200" font-size="10.5" fill="#7c879d">窗口右移一格，再解一次</text>
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="MPC 滚动时域示意图：预测窗口内画出预测轨迹、采样点与上下约束，只执行第一段，窗口随后右移" data-layout="timeline">
+<defs>
+  <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#2f3fc4"/></marker>
+  <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#b8862b"/></marker>
+</defs>
+<text x="16" y="23" font-size="13" font-weight="700" fill="#161d2e" text-anchor="start">模型预测控制</text>
+<text x="16" y="40" font-size="10.5" fill="#7c879d" text-anchor="start">预测窗 20 步</text>
+<line x1="112" y1="72" x2="112" y2="86" stroke="#e4e9f2" stroke-width="1.6" stroke-linecap="round"/><line x1="112" y1="110" x2="112" y2="150" stroke="#e4e9f2" stroke-width="1.6" stroke-linecap="round"/><line x1="112" y1="174" x2="112" y2="184" stroke="#e4e9f2" stroke-width="1.6" stroke-linecap="round"/><text x="112" y="70" font-size="10.5" fill="#7c879d" text-anchor="middle">0</text><line x1="152.8" y1="72" x2="152.8" y2="86" stroke="#e4e9f2" stroke-width="1.6" stroke-linecap="round"/><line x1="152.8" y1="110" x2="152.8" y2="150" stroke="#e4e9f2" stroke-width="1.6" stroke-linecap="round"/><line x1="152.8" y1="174" x2="152.8" y2="184" stroke="#e4e9f2" stroke-width="1.6" stroke-linecap="round"/><text x="152.8" y="70" font-size="10.5" fill="#7c879d" text-anchor="middle">1</text><line x1="193.6" y1="72" x2="193.6" y2="86" stroke="#e4e9f2" stroke-width="1.6" stroke-linecap="round"/><line x1="193.6" y1="110" x2="193.6" y2="150" stroke="#e4e9f2" stroke-width="1.6" stroke-linecap="round"/><line x1="193.6" y1="174" x2="193.6" y2="184" stroke="#e4e9f2" stroke-width="1.6" stroke-linecap="round"/><text x="193.6" y="70" font-size="10.5" fill="#7c879d" text-anchor="middle">2</text><line x1="234.4" y1="72" x2="234.4" y2="86" stroke="#e4e9f2" stroke-width="1.6" stroke-linecap="round"/><line x1="234.4" y1="110" x2="234.4" y2="150" stroke="#e4e9f2" stroke-width="1.6" stroke-linecap="round"/><line x1="234.4" y1="174" x2="234.4" y2="184" stroke="#e4e9f2" stroke-width="1.6" stroke-linecap="round"/><text x="234.4" y="70" font-size="10.5" fill="#7c879d" text-anchor="middle">3</text><line x1="275.2" y1="72" x2="275.2" y2="86" stroke="#e4e9f2" stroke-width="1.6" stroke-linecap="round"/><line x1="275.2" y1="110" x2="275.2" y2="150" stroke="#e4e9f2" stroke-width="1.6" stroke-linecap="round"/><line x1="275.2" y1="174" x2="275.2" y2="184" stroke="#e4e9f2" stroke-width="1.6" stroke-linecap="round"/><text x="275.2" y="70" font-size="10.5" fill="#7c879d" text-anchor="middle">4</text><line x1="316" y1="72" x2="316" y2="86" stroke="#e4e9f2" stroke-width="1.6" stroke-linecap="round"/><line x1="316" y1="110" x2="316" y2="150" stroke="#e4e9f2" stroke-width="1.6" stroke-linecap="round"/><line x1="316" y1="174" x2="316" y2="184" stroke="#e4e9f2" stroke-width="1.6" stroke-linecap="round"/><text x="316" y="70" font-size="10.5" fill="#7c879d" text-anchor="middle">5</text><line x1="356.8" y1="72" x2="356.8" y2="86" stroke="#e4e9f2" stroke-width="1.6" stroke-linecap="round"/><line x1="356.8" y1="110" x2="356.8" y2="150" stroke="#e4e9f2" stroke-width="1.6" stroke-linecap="round"/><line x1="356.8" y1="174" x2="356.8" y2="184" stroke="#e4e9f2" stroke-width="1.6" stroke-linecap="round"/><text x="356.8" y="70" font-size="10.5" fill="#7c879d" text-anchor="middle">6</text><line x1="397.6" y1="72" x2="397.6" y2="86" stroke="#e4e9f2" stroke-width="1.6" stroke-linecap="round"/><line x1="397.6" y1="110" x2="397.6" y2="150" stroke="#e4e9f2" stroke-width="1.6" stroke-linecap="round"/><line x1="397.6" y1="174" x2="397.6" y2="184" stroke="#e4e9f2" stroke-width="1.6" stroke-linecap="round"/><text x="397.6" y="70" font-size="10.5" fill="#7c879d" text-anchor="middle">7</text><line x1="438.4" y1="72" x2="438.4" y2="86" stroke="#e4e9f2" stroke-width="1.6" stroke-linecap="round"/><line x1="438.4" y1="110" x2="438.4" y2="150" stroke="#e4e9f2" stroke-width="1.6" stroke-linecap="round"/><line x1="438.4" y1="174" x2="438.4" y2="184" stroke="#e4e9f2" stroke-width="1.6" stroke-linecap="round"/><text x="438.4" y="70" font-size="10.5" fill="#7c879d" text-anchor="middle">8</text><line x1="479.2" y1="72" x2="479.2" y2="86" stroke="#e4e9f2" stroke-width="1.6" stroke-linecap="round"/><line x1="479.2" y1="110" x2="479.2" y2="150" stroke="#e4e9f2" stroke-width="1.6" stroke-linecap="round"/><line x1="479.2" y1="174" x2="479.2" y2="184" stroke="#e4e9f2" stroke-width="1.6" stroke-linecap="round"/><text x="479.2" y="70" font-size="10.5" fill="#7c879d" text-anchor="middle">9</text><line x1="520" y1="72" x2="520" y2="86" stroke="#e4e9f2" stroke-width="1.6" stroke-linecap="round"/><line x1="520" y1="110" x2="520" y2="150" stroke="#e4e9f2" stroke-width="1.6" stroke-linecap="round"/><line x1="520" y1="174" x2="520" y2="184" stroke="#e4e9f2" stroke-width="1.6" stroke-linecap="round"/><text x="520" y="70" font-size="10.5" fill="#7c879d" text-anchor="middle">10</text><text x="24" y="102" font-size="10.5" font-weight="700" fill="#2f3fc4" text-anchor="start">预测窗口</text><text x="24" y="166" font-size="10.5" font-weight="700" fill="#b8862b" text-anchor="start">只执行本步</text><rect x="112" y="88" width="408" height="20" rx="5" fill="#eaecf9" stroke="#2f3fc4" stroke-width="1.6" data-bg="1"/><rect x="112" y="152" width="168" height="20" rx="5" fill="#f6f0e6" stroke="#b8862b" stroke-width="1.6" data-bg="1"/><circle cx="136" cy="98" r="5" fill="#2f3fc4"/><circle cx="232" cy="98" r="5" fill="#2f3fc4"/><circle cx="328" cy="98" r="5" fill="#2f3fc4"/><circle cx="424" cy="98" r="5" fill="#2f3fc4"/><circle cx="130" cy="162" r="5" fill="#b8862b"/><circle cx="174" cy="162" r="5" fill="#b8862b"/><circle cx="218" cy="162" r="5" fill="#b8862b"/><circle cx="262" cy="162" r="5" fill="#b8862b"/><line x1="280" y1="146" x2="280" y2="114" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 3"/><rect x="306" y="192" width="188" height="20" rx="5" fill="#f6f0e6" stroke="#dcc395" stroke-width="1.6" data-bg="1"/><text x="400" y="205.8" font-size="10.5" font-weight="700" fill="#b8862b" text-anchor="middle">20 步 · 10 ms · 3 ms</text>
 </svg>

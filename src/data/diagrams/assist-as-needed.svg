@@ -1,16 +1,11 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="按需辅助柱状图：从第 1 周到第 5 周，机器补上的助力比例由 90% 逐步降到 10%" xmlns="http://www.w3.org/2000/svg" data-layout="chart">
-  <defs>
-    <marker id="arr-efhzw9" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#b0426f" />
-    </marker>
-  </defs>
-  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">按需辅助：助力随能力提升逐步撤掉</text>
-  <text x="16" y="45" font-size="10.5" fill="#7c879d">横轴为训练阶段，柱高为机器补上的助力比例</text>
-  <line x1="60" y1="196" x2="516" y2="196" stroke="#c9d3e6" stroke-width="1.5" />
-  <rect x="70" y="88" width="52" height="108" rx="6" fill="#fdf1f6" stroke="#b0426f" stroke-width="1.5" /><text x="96" y="81" font-size="11" font-weight="700" fill="#7a2a4d" text-anchor="middle">90%</text><text x="96" y="215" font-size="10.5" fill="#4c5770" text-anchor="middle">第 1 周</text>
-  <rect x="162" y="110" width="52" height="86" rx="6" fill="#fdf1f6" stroke="#b0426f" stroke-width="1.5" /><text x="188" y="103" font-size="11" font-weight="700" fill="#7a2a4d" text-anchor="middle">72%</text><text x="188" y="215" font-size="10.5" fill="#4c5770" text-anchor="middle">第 2 周</text>
-  <rect x="254" y="136" width="52" height="60" rx="6" fill="#fdf1f6" stroke="#b0426f" stroke-width="1.5" /><text x="280" y="129" font-size="11" font-weight="700" fill="#7a2a4d" text-anchor="middle">50%</text><text x="280" y="215" font-size="10.5" fill="#4c5770" text-anchor="middle">第 3 周</text>
-  <rect x="346" y="162" width="52" height="34" rx="6" fill="#fdf1f6" stroke="#b0426f" stroke-width="1.5" /><text x="372" y="155" font-size="11" font-weight="700" fill="#7a2a4d" text-anchor="middle">28%</text><text x="372" y="215" font-size="10.5" fill="#4c5770" text-anchor="middle">第 4 周</text>
-  <rect x="438" y="184" width="52" height="12" rx="6" fill="#fdf1f6" stroke="#b0426f" stroke-width="1.5" /><text x="464" y="177" font-size="11" font-weight="700" fill="#7a2a4d" text-anchor="middle">10%</text><text x="464" y="215" font-size="10.5" fill="#4c5770" text-anchor="middle">第 5 周</text>
-  <text x="16" y="241" font-size="10.5" fill="#7c879d">助力过大会让人偷懒，过小又容易失败沮丧，要动态平衡</text>
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="按需辅助助力衰减柱状图：训练第 1 周助力 90%，随后逐周降到第 5 周的 10%" data-layout="chart">
+<defs>
+  <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#a63a6b"/></marker>
+  <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#b8862b"/></marker>
+</defs>
+<text x="16" y="23" font-size="13" font-weight="700" fill="#161d2e" text-anchor="start">按需辅助</text>
+<text x="16" y="40" font-size="10.5" fill="#7c879d" text-anchor="start">横轴为训练阶段，柱高为机器补上的助力比例</text>
+<text x="16" y="232" font-size="10.5" fill="#7c879d" text-anchor="start">助力过大会让人偷懒，过小又容易失败沮丧，要动态平衡</text>
+<line x1="38" y1="186" x2="538" y2="186" stroke="#98a3b8" stroke-width="1.6" stroke-linecap="round" marker-end="url(#am)"/><line x1="38" y1="186" x2="38" y2="68" stroke="#98a3b8" stroke-width="1.6" stroke-linecap="round" marker-end="url(#am)"/><rect x="79.8" y="102" width="54" height="84" rx="3" fill="#b8862b" stroke="#b8862b" stroke-width="1.6" data-bg="1"/><text x="106.8" y="95" font-size="10.5" font-weight="700" fill="#b8862b" text-anchor="middle">90%</text><text x="106.8" y="204" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">第1周</text><rect x="201.3" y="118.8" width="54" height="67.2" rx="3" fill="#ce93ae" stroke="#a63a6b" stroke-width="1.6" data-bg="1"/><text x="228.3" y="111.8" font-size="10.5" font-weight="700" fill="#a63a6b" text-anchor="middle">72%</text><text x="228.3" y="204" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">第2周</text><rect x="322.8" y="139.3" width="54" height="46.7" rx="3" fill="#ce93ae" stroke="#a63a6b" stroke-width="1.6" data-bg="1"/><text x="349.8" y="132.3" font-size="10.5" font-weight="700" fill="#a63a6b" text-anchor="middle">50%</text><text x="349.8" y="204" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">第3周</text><rect x="444.3" y="158" width="54" height="28" rx="3" fill="#b8862b" stroke="#b8862b" stroke-width="1.6" data-bg="1"/><text x="471.3" y="151" font-size="10.5" font-weight="700" fill="#b8862b" text-anchor="middle">30%</text><text x="471.3" y="204" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">第4周</text>
 </svg>

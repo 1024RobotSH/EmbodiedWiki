@@ -1,14 +1,11 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="数据飞轮四环节：部署执行、失败捕获、增量训练、灰度发布" xmlns="http://www.w3.org/2000/svg" data-layout="tiers">
-  <defs>
-    <marker id="arr-ekuedt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#2f5fd0" />
-    </marker>
-  </defs>
-  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">数据飞轮：转一圈，模型强一点</text>
-  <text x="16" y="45" font-size="10.5" fill="#7c879d">部署、回流、训练、再部署，数据和能力一起滚大</text>
-  <rect x="80" y="58" width="400" height="36" rx="10" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><text x="280" y="73" font-size="12" font-weight="700" fill="#1e3a8a" text-anchor="middle">部署执行</text><text x="280" y="88" font-size="10.5" fill="#4c5770" text-anchor="middle">机器人在真实工位跑，每周贡献新样本</text>
-  <rect x="62" y="100" width="436" height="36" rx="10" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><text x="280" y="115" font-size="12" font-weight="700" fill="#1e3a8a" text-anchor="middle">失败捕获</text><text x="280" y="130" font-size="10.5" fill="#4c5770" text-anchor="middle">自动录下失败片段，人工确认与归因</text>
-  <rect x="44" y="142" width="472" height="36" rx="10" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><text x="280" y="157" font-size="12" font-weight="700" fill="#1e3a8a" text-anchor="middle">增量训练</text><text x="280" y="172" font-size="10.5" fill="#4c5770" text-anchor="middle">新旧数据混合回放，防止遗忘旧任务</text>
-  <rect x="26" y="184" width="508" height="36" rx="10" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><text x="280" y="199" font-size="12" font-weight="700" fill="#1e3a8a" text-anchor="middle">灰度发布</text><text x="280" y="214" font-size="10.5" fill="#4c5770" text-anchor="middle">小批量先验证，稳定后再扩大范围</text>
-  <text x="16" y="244" font-size="10.5" fill="#7c879d">只用新失败数据微调会遗忘旧任务，必须混合回放</text>
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="数据飞轮示意图：部署执行、失败捕获、增量训练、灰度发布四个环节逐层收窄再循环" data-layout="flow">
+<defs>
+  <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#1e3a8a"/></marker>
+  <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#b8862b"/></marker>
+</defs>
+<text x="16" y="23" font-size="13" font-weight="700" fill="#161d2e" text-anchor="start">数据飞轮</text>
+<text x="16" y="40" font-size="10.5" fill="#7c879d" text-anchor="start">部署、回流、训练、再部署，数据和能力一起滚大</text>
+<text x="16" y="232" font-size="10.5" fill="#7c879d" text-anchor="start">只用新失败数据微调会遗忘旧任务，必须混合回放</text>
+<rect x="16" y="62" width="528" height="140" rx="8" fill="#f8f9fb" stroke="#c0c8de" stroke-width="1.6" data-bg="1"/><circle cx="91" cy="126" r="22" fill="#b8862b" stroke="#b8862b" stroke-width="2" data-bg="1"/><text x="91" y="130" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">1</text><text x="91" y="172" font-size="10.5" font-weight="600" fill="#b8862b" text-anchor="middle">部署执行</text><line x1="115" y1="126" x2="193" y2="126" stroke="#1e3a8a" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/><circle cx="217" cy="126" r="22" fill="#fff" stroke="#1e3a8a" stroke-width="2" data-bg="1"/><text x="217" y="130" font-size="12" font-weight="700" fill="#1e3a8a" text-anchor="middle">2</text><text x="217" y="172" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">失败捕获</text><line x1="241" y1="126" x2="319" y2="126" stroke="#1e3a8a" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/><circle cx="343" cy="126" r="22" fill="#fff" stroke="#1e3a8a" stroke-width="2" data-bg="1"/><text x="343" y="130" font-size="12" font-weight="700" fill="#1e3a8a" text-anchor="middle">3</text><text x="343" y="172" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">增量训练</text><line x1="367" y1="126" x2="445" y2="126" stroke="#1e3a8a" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/><circle cx="469" cy="126" r="22" fill="#fff" stroke="#1e3a8a" stroke-width="2" data-bg="1"/><text x="469" y="130" font-size="12" font-weight="700" fill="#1e3a8a" text-anchor="middle">4</text><text x="469" y="172" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">灰度发布</text><rect x="204" y="180" width="152" height="20" rx="5" fill="#f6f0e6" stroke="#dcc395" stroke-width="1.6" data-bg="1"/><text x="280" y="193.8" font-size="10.5" font-weight="700" fill="#b8862b" text-anchor="middle">越转越强</text>
 </svg>

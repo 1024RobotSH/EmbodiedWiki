@@ -1,12 +1,47 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="Transformer 结构示意：词嵌入、自注意力、多头与前馈、多层堆叠，可整段并行计算" xmlns="http://www.w3.org/2000/svg" data-layout="chart">
-  <defs>
-    <marker id="transformer-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#7a3fb8" />
-    </marker>
-  </defs>
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" data-layout="flow" aria-label="自注意力矩阵与 RNN 串行、Transformer 并行的时间步对比">
+  <text x="16" y="24" font-size="12.5" font-weight="700" fill="#161d2e">自注意力：每个词一次看全句</text>
+  <text x="16" y="42" font-size="10.5" fill="#7c879d">颜色越深，注意力权重越大</text>
 
-  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">Transformer：让每个词一次看全句</text>
-  <text x="16" y="45" font-size="10.5" fill="#7c879d">自注意力取代循环，位置编码补回顺序，整句可以并行算</text>
-<text x="132" y="68" font-size="10.5" fill="#7c879d">键（被看的词）→</text><text x="16" y="82" font-size="10.5" fill="#7c879d">查询 ↓</text><text x="148" y="84" font-size="10.5" fill="#4c5770" text-anchor="middle">机械臂</text><text x="124" y="108" font-size="10.5" fill="#4c5770" text-anchor="end">机械臂</text><text x="180" y="84" font-size="10.5" fill="#4c5770" text-anchor="middle">拿起</text><text x="124" y="140" font-size="10.5" fill="#4c5770" text-anchor="end">拿起</text><text x="212" y="84" font-size="10.5" fill="#4c5770" text-anchor="middle">红色</text><text x="124" y="172" font-size="10.5" fill="#4c5770" text-anchor="end">红色</text><text x="244" y="84" font-size="10.5" fill="#4c5770" text-anchor="middle">方块</text><text x="124" y="204" font-size="10.5" fill="#4c5770" text-anchor="end">方块</text><rect x="132" y="88" width="32" height="32" rx="4" fill="#9669c8" stroke="#ffffff" stroke-width="1.5" /><text x="148" y="108" font-size="10.5" fill="#ffffff" text-anchor="middle">0.45</text><rect x="164" y="88" width="32" height="32" rx="4" fill="#c9b6e4" stroke="#ffffff" stroke-width="1.5" /><text x="180" y="108" font-size="10.5" fill="#4c5770" text-anchor="middle">0.20</text><rect x="196" y="88" width="32" height="32" rx="4" fill="#bfa7de" stroke="#ffffff" stroke-width="1.5" /><text x="212" y="108" font-size="10.5" fill="#4c5770" text-anchor="middle">0.25</text><rect x="228" y="88" width="32" height="32" rx="4" fill="#ded4ef" stroke="#ffffff" stroke-width="1.5" /><text x="244" y="108" font-size="10.5" fill="#4c5770" text-anchor="middle">0.10</text><rect x="132" y="120" width="32" height="32" rx="4" fill="#d3c5e9" stroke="#ffffff" stroke-width="1.5" /><text x="148" y="140" font-size="10.5" fill="#4c5770" text-anchor="middle">0.15</text><rect x="164" y="120" width="32" height="32" rx="4" fill="#a079cd" stroke="#ffffff" stroke-width="1.5" /><text x="180" y="140" font-size="10.5" fill="#ffffff" text-anchor="middle">0.40</text><rect x="196" y="120" width="32" height="32" rx="4" fill="#bfa7de" stroke="#ffffff" stroke-width="1.5" /><text x="212" y="140" font-size="10.5" fill="#4c5770" text-anchor="middle">0.25</text><rect x="228" y="120" width="32" height="32" rx="4" fill="#c9b6e4" stroke="#ffffff" stroke-width="1.5" /><text x="244" y="140" font-size="10.5" fill="#4c5770" text-anchor="middle">0.20</text><rect x="132" y="152" width="32" height="32" rx="4" fill="#b597d8" stroke="#ffffff" stroke-width="1.5" /><text x="148" y="172" font-size="10.5" fill="#4c5770" text-anchor="middle">0.30</text><rect x="164" y="152" width="32" height="32" rx="4" fill="#d3c5e9" stroke="#ffffff" stroke-width="1.5" /><text x="180" y="172" font-size="10.5" fill="#4c5770" text-anchor="middle">0.15</text><rect x="196" y="152" width="32" height="32" rx="4" fill="#ab88d3" stroke="#ffffff" stroke-width="1.5" /><text x="212" y="172" font-size="10.5" fill="#ffffff" text-anchor="middle">0.35</text><rect x="228" y="152" width="32" height="32" rx="4" fill="#c9b6e4" stroke="#ffffff" stroke-width="1.5" /><text x="244" y="172" font-size="10.5" fill="#4c5770" text-anchor="middle">0.20</text><rect x="132" y="184" width="32" height="32" rx="4" fill="#ded4ef" stroke="#ffffff" stroke-width="1.5" /><text x="148" y="204" font-size="10.5" fill="#4c5770" text-anchor="middle">0.10</text><rect x="164" y="184" width="32" height="32" rx="4" fill="#bfa7de" stroke="#ffffff" stroke-width="1.5" /><text x="180" y="204" font-size="10.5" fill="#4c5770" text-anchor="middle">0.25</text><rect x="196" y="184" width="32" height="32" rx="4" fill="#c9b6e4" stroke="#ffffff" stroke-width="1.5" /><text x="212" y="204" font-size="10.5" fill="#4c5770" text-anchor="middle">0.20</text><rect x="228" y="184" width="32" height="32" rx="4" fill="#9669c8" stroke="#ffffff" stroke-width="1.5" /><text x="244" y="204" font-size="10.5" fill="#ffffff" text-anchor="middle">0.45</text><text x="132" y="226" font-size="10.5" fill="#7c879d">颜色越深，注意力权重越大</text><rect x="364" y="56" width="180" height="158" rx="12" fill="#f4f0f9" stroke="#e2d5ef" stroke-width="1.5" /><text x="378" y="77" font-size="11.5" font-weight="700" fill="#532b7d">为什么能取代 RNN</text><line x1="378" y1="85" x2="530" y2="85" stroke="#e2d5ef" stroke-width="1.5" /><circle cx="381" cy="98.6" r="2.2" fill="#7a3fb8" /><text x="389" y="102" font-size="10.5" fill="#4c5770">长距离依赖一步直达</text><circle cx="381" cy="118.1" r="2.2" fill="#7a3fb8" /><text x="389" y="121.5" font-size="10.5" fill="#4c5770">整段可以并行训练</text><circle cx="381" cy="137.6" r="2.2" fill="#7a3fb8" /><text x="389" y="141" font-size="10.5" fill="#4c5770">计算随长度平方涨</text><circle cx="381" cy="157.1" r="2.2" fill="#7a3fb8" /><text x="389" y="160.5" font-size="10.5" fill="#4c5770">长文本推理就更慢</text>
-  <text x="16" y="238" font-size="10.5" fill="#7c879d">位置编码让模型知道谁先谁后，自注意力负责找谁和谁相关</text>
+  <g font-size="10.5" fill="#4c5770" text-anchor="end">
+    <text x="76" y="78">机械臂</text><text x="76" y="106">拿起</text><text x="76" y="134">红色</text><text x="76" y="162">方块</text>
+  </g>
+  <g font-size="10.5" fill="#4c5770" text-anchor="middle">
+    <text x="98" y="64">机械臂</text><text x="136" y="64">拿起</text><text x="174" y="64">红色</text><text x="212" y="64">方块</text>
+  </g>
+  <g stroke="#fff" stroke-width="1.5">
+    <rect x="82" y="68" width="28" height="28" rx="3" fill="#9669c8" data-bg="1"/><rect x="114" y="68" width="28" height="28" rx="3" fill="#c9b6e4"/><rect x="146" y="68" width="28" height="28" rx="3" fill="#bfa7de"/><rect x="178" y="68" width="28" height="28" rx="3" fill="#ded4ef"/>
+    <rect x="82" y="96" width="28" height="28" rx="3" fill="#d3c5e9" data-bg="1"/><rect x="114" y="96" width="28" height="28" rx="3" fill="#a079cd"/><rect x="146" y="96" width="28" height="28" rx="3" fill="#bfa7de"/><rect x="178" y="96" width="28" height="28" rx="3" fill="#c9b6e4"/>
+    <rect x="82" y="124" width="28" height="28" rx="3" fill="#b597d8" data-bg="1"/><rect x="114" y="124" width="28" height="28" rx="3" fill="#d3c5e9"/><rect x="146" y="124" width="28" height="28" rx="3" fill="#ab88d3"/><rect x="178" y="124" width="28" height="28" rx="3" fill="#c9b6e4"/>
+    <rect x="82" y="152" width="28" height="28" rx="3" fill="#ded4ef" data-bg="1"/><rect x="114" y="152" width="28" height="28" rx="3" fill="#bfa7de"/><rect x="146" y="152" width="28" height="28" rx="3" fill="#c9b6e4"/><rect x="178" y="152" width="28" height="28" rx="3" fill="#9669c8"/>
+  </g>
+  <path d="M162 184 C 162 204, 192 204, 192 184" fill="none" stroke="#7a3fb8" stroke-width="2"/>
+  <text x="177" y="216" font-size="10.5" fill="#7a3fb8" text-anchor="middle">「红色」紧盯「方块」</text>
+
+  <line x1="248" y1="24" x2="248" y2="232" stroke="#e2d5ef" stroke-width="1.5"/>
+  <text x="266" y="24" font-size="12.5" font-weight="700" fill="#161d2e">同样读 4 个词，时间步差多少</text>
+
+  <rect x="264" y="40" width="280" height="78" rx="10" fill="#f7f5fa" stroke="#e2d5ef" data-bg="1"/>
+  <text x="278" y="59" font-size="11" font-weight="700" fill="#4c5770">RNN：逐词串行</text>
+  <g font-size="10.5" fill="#4c5770" text-anchor="middle">
+    <text x="296" y="86">机械臂</text><text x="360" y="86">拿起</text><text x="424" y="86">红色</text><text x="488" y="86">方块</text>
+  </g>
+  <g stroke="#a79cb8" stroke-width="2" fill="none">
+    <path d="M326 96 H348"/><path d="M390 96 H412"/><path d="M454 96 H476"/>
+    <path d="M344 92 L350 96 L344 100"/><path d="M408 92 L414 96 L408 100"/><path d="M472 92 L478 96 L472 100"/>
+  </g>
+  <text x="528" y="99" font-size="11" font-weight="700" fill="#c13c4a" text-anchor="middle">4 步</text>
+  <g font-size="10.5" fill="#7c879d" text-anchor="middle">
+    <text x="296" y="110">t1</text><text x="360" y="110">t2</text><text x="424" y="110">t3</text><text x="488" y="110">t4</text>
+  </g>
+
+  <rect x="264" y="128" width="280" height="78" rx="10" fill="#f4f0f9" stroke="#d9c8eb" data-bg="1"/>
+  <text x="278" y="147" font-size="11" font-weight="700" fill="#532b7d">Transformer：整句并行</text>
+  <g stroke="#7a3fb8" stroke-width="1.6" fill="none">
+    <path d="M296 160 V176 H424"/><path d="M360 160 V176"/><path d="M424 160 V176"/><path d="M488 160 V176 H424"/>
+  </g>
+  <rect x="382" y="176" width="84" height="20" rx="6" fill="#7a3fb8" data-bg="1"/>
+  <text x="424" y="190" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">自注意力</text>
+  <text x="528" y="190" font-size="11" font-weight="700" fill="#1c7f5c" text-anchor="middle">1 步</text>
+
+  <text x="264" y="230" font-size="10.5" fill="#7c879d">代价：文本长 n → 任意两词都要两两打分，计算量按 n² 涨</text>
 </svg>

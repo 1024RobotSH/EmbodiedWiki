@@ -289,6 +289,22 @@ function auditSvg(id, rawSvg) {
       warnings.push(`${id}: 同列矩形（${key}）纵向间距不一致：${gaps.map((g) => +g.toFixed(1)).join(' / ')}`)
     }
   }
+
+  // 图形化导向：解释性长句与文字总量软闸门，防止图解退回「文字总结卡」
+  const bodySentences = texts.filter(
+    (t) =>
+      t.box[1] > 46 &&
+      t.box[1] + t.box[3] < 224 &&
+      t.str.length >= 14 &&
+      !/[=:→·+]|\d/.test(t.str),
+  )
+  if (bodySentences.length > 2) {
+    warnings.push(`${id}: 图内解释性长句 ${bodySentences.length} 条，建议 ≤2 条，其余解释移入 registry.caption`)
+  }
+  const totalChars = texts.reduce((sum, t) => sum + t.str.length, 0)
+  if (totalChars > 195) {
+    warnings.push(`${id}: 图内文字共 ${totalChars} 字，超过 195 字预算，优先用图形或图注承接`)
+  }
 }
 
 for (const id of svgFiles) {

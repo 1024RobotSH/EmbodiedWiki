@@ -1,15 +1,11 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="信号处理基础示意图：信号从连续波形到采样量化、滤波拆频、特征提取的四步流程" xmlns="http://www.w3.org/2000/svg" data-layout="stack">
-  <defs>
-    <marker id="arr5f64" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#2f5fd0" />
-    </marker>
-  </defs>
-  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">信号处理基础：从波形到可用数字</text>
-  <text x="16" y="45" font-size="10.5" fill="#7c879d">采样、滤波、频域分析，每一步都会影响后面</text>
-  <rect x="16" y="62" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="62" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="83" font-size="12" font-weight="700" fill="#1e3a8a">连续信号</text><text x="176" y="83" font-size="10.5" fill="#4c5770">传感器输出电压，随时间连续变化</text>
-  <rect x="16" y="102" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="102" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="123" font-size="12" font-weight="700" fill="#1e3a8a">采样量化</text><text x="176" y="123" font-size="10.5" fill="#4c5770">按固定频率取值，转成离散数字</text>
-  <rect x="16" y="142" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="142" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="163" font-size="12" font-weight="700" fill="#1e3a8a">滤波拆频</text><text x="176" y="163" font-size="10.5" fill="#4c5770">低通去噪带通选频，傅里叶看成分</text>
-  <rect x="16" y="182" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="182" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="203" font-size="12" font-weight="700" fill="#1e3a8a">还原特征</text><text x="176" y="203" font-size="10.5" fill="#4c5770">看主频或积分，供控制与识别用</text>
-  <text x="16" y="236" font-size="10.5" fill="#7c879d">采样率至少是最高频率两倍，前端抗混叠滤波不能省</text>
-  <text x="16" y="246" font-size="10.5" fill="#7c879d">滤波器有相位延迟，放进控制回路前先算清稳定裕度</text>
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="信号处理基础示意图：连续信号经采样量化、滤波拆频到提取频率特征的流程图" data-layout="chart">
+<defs>
+  <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#36307d"/></marker>
+  <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#b8862b"/></marker>
+</defs>
+<text x="16" y="23" font-size="13" font-weight="700" fill="#161d2e" text-anchor="start">信号处理基础</text>
+<text x="16" y="40" font-size="10.5" fill="#7c879d" text-anchor="start">采样、滤波、频域分析，每一步都会影响后面</text>
+<text x="16" y="232" font-size="10.5" fill="#7c879d" text-anchor="start">滤波器有相位延迟，放进控制回路前先算清稳定裕度</text>
+<line x1="46" y1="182" x2="382" y2="182" stroke="#98a3b8" stroke-width="1.6" stroke-linecap="round" marker-end="url(#am)"/><line x1="46" y1="182" x2="46" y2="62" stroke="#98a3b8" stroke-width="1.6" stroke-linecap="round" marker-end="url(#am)"/><path d="M54 162 C116 162 136 84 196 90 S276 168 344 140 H368" fill="none" stroke="#7c879d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/><circle cx="76" cy="152" r="3.5" fill="#b8862b"/><circle cx="120" cy="118" r="3.5" fill="#b8862b"/><circle cx="164" cy="82" r="3.5" fill="#b8862b"/><circle cx="208" cy="86" r="3.5" fill="#b8862b"/><circle cx="252" cy="116" r="3.5" fill="#b8862b"/><circle cx="296" cy="138" r="3.5" fill="#b8862b"/><circle cx="340" cy="128" r="3.5" fill="#b8862b"/><path d="M54 162 H98 V162 H142 V128 H186 V92 H230 V96 H274 V126 H318 V148 H362 V138" fill="none" stroke="#36307d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="400" y="68" width="144" height="118" rx="8" fill="#f1f1f6" stroke="#9b98be" stroke-width="1.6" data-bg="1"/><text x="472" y="88" font-size="10.5" font-weight="700" fill="#36307d" text-anchor="middle">连续信号</text><rect x="418" y="106" width="20" height="20" rx="3" fill="#908db8" stroke="#fff" stroke-width="1.6" data-bg="1"/><rect x="444" y="106" width="20" height="20" rx="3" fill="#b8862b" stroke="#fff" stroke-width="1.6" data-bg="1"/><rect x="470" y="106" width="20" height="20" rx="3" fill="#908db8" stroke="#fff" stroke-width="1.6" data-bg="1"/><rect x="496" y="106" width="20" height="20" rx="3" fill="#b8862b" stroke="#fff" stroke-width="1.6" data-bg="1"/><text x="472" y="154" font-size="10.5" font-weight="700" fill="#b8862b" text-anchor="middle">还原特征</text><text x="472" y="174" font-size="10.5" fill="#4c5770" text-anchor="middle">采样量化</text>
 </svg>

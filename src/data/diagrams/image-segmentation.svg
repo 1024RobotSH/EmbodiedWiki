@@ -1,36 +1,11 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="语义分割与实例分割对比：前者按类别给像素贴标签，后者再区分同类个体" xmlns="http://www.w3.org/2000/svg" data-layout="columns">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="语义分割与实例分割对比：前者按类别给像素贴标签，后者再区分同类个体" data-layout="columns">
 <defs>
-    <marker id="image-segmentation-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#5b4fc4" />
-    </marker>
-  </defs>
-  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">图像分割：给每个像素贴标签</text>
-  <text x="16" y="45" font-size="10.5" fill="#7c879d">语义分割只分种类，实例分割还要区分个体</text>
-  <rect x="14" y="52" width="240" height="136" rx="12" fill="#f2f1fa" stroke="#dbd8f2" stroke-width="1.5" />
-  <text x="134" y="78" font-size="13" font-weight="700" fill="#3e3685" text-anchor="middle">语义分割</text>
-  <line x1="28" y1="89" x2="240" y2="89" stroke="#dbd8f2" stroke-width="1.5" />
-  <circle cx="32" cy="103.4" r="2.8" fill="#5b4fc4" />
-  <text x="43" y="107" font-size="10.5" fill="#4c5770">每个像素归一个类别</text>
-  <circle cx="32" cy="126.4" r="2.8" fill="#5b4fc4" />
-  <text x="43" y="130" font-size="10.5" fill="#4c5770">不区分同类个体</text>
-  <circle cx="32" cy="149.4" r="2.8" fill="#5b4fc4" />
-  <text x="43" y="153" font-size="10.5" fill="#4c5770">两张并排杯子连成一片</text>
-  <circle cx="32" cy="172.4" r="2.8" fill="#5b4fc4" />
-  <text x="43" y="176" font-size="10.5" fill="#4c5770">适合地面与可通行区域</text>
-  <rect x="306" y="52" width="240" height="136" rx="12" fill="#f2f1fa" stroke="#dbd8f2" stroke-width="1.5" />
-  <text x="426" y="78" font-size="13" font-weight="700" fill="#3e3685" text-anchor="middle">实例分割</text>
-  <line x1="320" y1="89" x2="532" y2="89" stroke="#dbd8f2" stroke-width="1.5" />
-  <circle cx="324" cy="103.4" r="2.8" fill="#5b4fc4" />
-  <text x="335" y="107" font-size="10.5" fill="#4c5770">像素掩码加个体编号</text>
-  <circle cx="324" cy="126.4" r="2.8" fill="#5b4fc4" />
-  <text x="335" y="130" font-size="10.5" fill="#4c5770">同类也能分出你我他</text>
-  <circle cx="324" cy="149.4" r="2.8" fill="#5b4fc4" />
-  <text x="335" y="153" font-size="10.5" fill="#4c5770">需要检测框先给候选</text>
-  <circle cx="324" cy="172.4" r="2.8" fill="#5b4fc4" />
-  <text x="335" y="176" font-size="10.5" fill="#4c5770">适合抓取与计数</text>
-  <circle cx="280" cy="120" r="14" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
-  <text x="280" y="123.8" font-size="11" font-weight="700" fill="#4c5770" text-anchor="middle">VS</text>
-  <rect x="16" y="196" width="528" height="26" rx="9" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
-  <text x="280" y="212.6" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">语义回答「这是什么区域」，实例回答「每个个体占哪些像素」</text>
-  <text x="16" y="239" font-size="10.5" fill="#7c879d">两者常与检测共享主干网络，一次前向同时输出</text>
+  <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#2f5fd0"/></marker>
+  <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#b8862b"/></marker>
+</defs>
+<text x="16" y="23" font-size="13" font-weight="700" fill="#161d2e" text-anchor="start">图像分割</text>
+<text x="16" y="40" font-size="10.5" fill="#7c879d" text-anchor="start">语义分割只分种类，实例分割还要区分个体</text>
+<text x="16" y="232" font-size="10.5" fill="#7c879d" text-anchor="start">两者常与检测共享主干网络，一次前向同时输出</text>
+<rect x="16" y="60" width="252" height="144" rx="8" fill="#f5f7fd" stroke="#97afe8" stroke-width="1.6" data-bg="1"/><rect x="28" y="72" width="228" height="22" rx="5" fill="#e0e7f8" data-bg="1"/><text x="142" y="87" font-size="11" font-weight="700" fill="#2f5fd0" text-anchor="middle">语义分割</text><circle cx="78" cy="128" r="13" fill="#fff" stroke="#2f5fd0" stroke-width="1.6"/><circle cx="78" cy="128" r="5" fill="#2f5fd0"/><path d="M148 128 H153 L155 122 L159 134 L163 122 L167 134 L171 122 L175 134 L179 128 H184" fill="none" stroke="#2f5fd0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="202" y="118" width="22" height="20" rx="3" fill="#b6c7ef" stroke="#2f5fd0" stroke-width="1.6" data-bg="1"/><text x="142" y="174" font-size="10.5" font-weight="700" fill="#2f5fd0" text-anchor="middle">按类 / 按个体</text><rect x="292" y="60" width="252" height="144" rx="8" fill="#fbf9f4" stroke="#dcc395" stroke-width="1.6" data-bg="1"/><rect x="304" y="72" width="228" height="22" rx="5" fill="#f4eddf" data-bg="1"/><text x="418" y="87" font-size="11" font-weight="700" fill="#b8862b" text-anchor="middle">实例分割</text><rect x="357" y="119" width="18" height="18" rx="2" fill="#fff" stroke="#b8862b" stroke-width="1.6" data-bg="1"/><line x1="360" y1="115" x2="360" y2="119" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round"/><line x1="360" y1="137" x2="360" y2="141" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round"/><line x1="353" y1="122" x2="357" y2="122" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round"/><line x1="375" y1="122" x2="379" y2="122" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round"/><line x1="366" y1="115" x2="366" y2="119" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round"/><line x1="366" y1="137" x2="366" y2="141" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round"/><line x1="353" y1="128" x2="357" y2="128" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round"/><line x1="375" y1="128" x2="379" y2="128" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round"/><line x1="372" y1="115" x2="372" y2="119" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round"/><line x1="372" y1="137" x2="372" y2="141" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round"/><line x1="353" y1="134" x2="357" y2="134" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round"/><line x1="375" y1="134" x2="379" y2="134" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round"/><rect x="362" y="124" width="8" height="8" rx="1" fill="#eadbbf" data-bg="1"/><path d="M444 130 Q449 117 454 130 T464 130 T474 130" fill="none" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><line x1="388" y1="128" x2="434" y2="128" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/><text x="418" y="174" font-size="10.5" font-weight="700" fill="#b8862b" text-anchor="middle"></text><circle cx="280" cy="132" r="14" fill="#fff" stroke="#7c879d" stroke-width="1.6" data-bg="1"/><text x="280" y="136" font-size="10.5" font-weight="700" fill="#7c879d" text-anchor="middle">VS</text>
 </svg>

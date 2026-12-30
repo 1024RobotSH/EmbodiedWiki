@@ -1,12 +1,33 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="ROS 2 结构示意：节点、话题服务动作、功能包与参数、工具链四层协作规矩" xmlns="http://www.w3.org/2000/svg" data-layout="stack">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ROS 2 示意：节点通过话题异步发布订阅，服务与动作提供请求响应和持续反馈" data-layout="flow">
   <defs>
-    <marker id="ros2-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#4558e8" />
-    </marker>
+    <marker id="ros-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#c13c4a"/></marker>
+    <marker id="ros-l" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#1c7f5c"/></marker>
   </defs>
+  <text x="16" y="23" font-size="13" font-weight="700" fill="#161d2e" text-anchor="start">ROS 2</text>
+  <text x="16" y="40" font-size="10.5" fill="#7c879d" text-anchor="start">话题异步发布订阅，服务与动作负责请求响应</text>
 
-  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">ROS 2：机器人软件的协作规矩</text>
-  <text x="16" y="45" font-size="10.5" fill="#7c879d">消息格式、通信方式、功能包规矩一次定好，谁的模块都能拼上去</text>
-<rect x="16" y="56" width="336" height="34" rx="9" fill="#f0f2fd" stroke="#d6dafa" stroke-width="1.5" /><rect x="16" y="56" width="4" height="34" rx="2" fill="#4558e8" /><text x="32" y="78" font-size="12" font-weight="700" fill="#161d2e">节点</text><text x="344" y="78" font-size="10.5" fill="#4c5770" text-anchor="end">每个进程只管一摊事</text><rect x="16" y="98" width="336" height="34" rx="9" fill="#f0f2fd" stroke="#d6dafa" stroke-width="1.5" /><rect x="16" y="98" width="4" height="34" rx="2" fill="#4558e8" /><text x="32" y="120" font-size="12" font-weight="700" fill="#161d2e">话题·服务·动作</text><text x="344" y="120" font-size="10.5" fill="#4c5770" text-anchor="end">三种通信方式各管一类</text><rect x="16" y="140" width="336" height="34" rx="9" fill="#f0f2fd" stroke="#d6dafa" stroke-width="1.5" /><rect x="16" y="140" width="4" height="34" rx="2" fill="#4558e8" /><text x="32" y="162" font-size="12" font-weight="700" fill="#161d2e">功能包与参数</text><text x="344" y="162" font-size="10.5" fill="#4c5770" text-anchor="end">目录、参数、启动文件</text><rect x="16" y="182" width="336" height="34" rx="9" fill="#f0f2fd" stroke="#d6dafa" stroke-width="1.5" /><rect x="16" y="182" width="4" height="34" rx="2" fill="#4558e8" /><text x="32" y="204" font-size="12" font-weight="700" fill="#161d2e">工具链</text><text x="344" y="204" font-size="10.5" fill="#4c5770" text-anchor="end">日志、录制、可视化</text><rect x="364" y="56" width="180" height="160" rx="12" fill="#f0f2fd" stroke="#d6dafa" stroke-width="1.5" /><text x="378" y="77" font-size="11.5" font-weight="700" fill="#2f3c9e">它不是什么</text><line x1="378" y1="85" x2="530" y2="85" stroke="#d6dafa" stroke-width="1.5" /><circle cx="381" cy="98.6" r="2.2" fill="#4558e8" /><text x="389" y="102" font-size="10.5" fill="#4c5770">不是操作系统</text><circle cx="381" cy="118.1" r="2.2" fill="#4558e8" /><text x="389" y="121.5" font-size="10.5" fill="#4c5770">只是一层约定加工具</text><circle cx="381" cy="137.6" r="2.2" fill="#4558e8" /><text x="389" y="141" font-size="10.5" fill="#4c5770">不用它照样能做机器人</text><circle cx="381" cy="157.1" r="2.2" fill="#4558e8" /><text x="389" y="160.5" font-size="10.5" fill="#4c5770">重复劳动得自己扛</text>
-  <text x="16" y="238" font-size="10.5" fill="#7c879d">控制话题 1 kHz、感知 30 Hz，时序错位会直接变成控制抖动</text>
+  <rect x="28" y="82" width="100" height="52" rx="7" fill="#ece9f8" stroke="#36307d" stroke-width="1.8" data-bg="1"/>
+  <text x="78" y="106" font-size="11" font-weight="700" fill="#36307d" text-anchor="middle">发布节点</text>
+  <text x="78" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">相机 / 规划</text>
+
+  <rect x="212" y="86" width="136" height="44" rx="7" fill="#fae7e9" stroke="#c13c4a" stroke-width="1.8" data-bg="1"/>
+  <text x="280" y="106" font-size="11" font-weight="700" fill="#c13c4a" text-anchor="middle">话题 /image</text>
+  <text x="280" y="122" font-size="10.5" fill="#4c5770" text-anchor="middle">异步多对多</text>
+
+  <rect x="432" y="82" width="100" height="52" rx="7" fill="#ece9f8" stroke="#36307d" stroke-width="1.8" data-bg="1"/>
+  <text x="482" y="106" font-size="11" font-weight="700" fill="#36307d" text-anchor="middle">订阅节点</text>
+  <text x="482" y="124" font-size="10.5" fill="#4c5770" text-anchor="middle">识别 / 控制</text>
+
+  <line x1="130" y1="108" x2="208" y2="108" stroke="#c13c4a" stroke-width="2.2" marker-end="url(#ros-r)"/>
+  <line x1="350" y1="108" x2="428" y2="108" stroke="#c13c4a" stroke-width="2.2" marker-end="url(#ros-r)"/>
+
+  <rect x="28" y="166" width="100" height="36" rx="6" fill="#f4f6fa" stroke="#b9c4d8" stroke-width="1.6" data-bg="1"/>
+  <text x="78" y="188" font-size="10.5" font-weight="700" fill="#4c5770" text-anchor="middle">客户端</text>
+  <rect x="432" y="166" width="100" height="36" rx="6" fill="#f4f6fa" stroke="#b9c4d8" stroke-width="1.6" data-bg="1"/>
+  <text x="482" y="188" font-size="10.5" font-weight="700" fill="#4c5770" text-anchor="middle">服务端</text>
+  <line x1="130" y1="176" x2="428" y2="176" stroke="#1c7f5c" stroke-width="2" marker-end="url(#ros-r)"/>
+  <line x1="428" y1="194" x2="130" y2="194" stroke="#36307d" stroke-width="2" marker-end="url(#ros-l)"/>
+  <rect x="220" y="154" width="120" height="20" rx="5" fill="#e1f2ec" stroke="#79bda7" stroke-width="1.6" data-bg="1"/>
+  <text x="280" y="167.8" font-size="10.5" font-weight="700" fill="#1c7f5c" text-anchor="middle">服务请求 / 响应</text>
+  <text x="16" y="232" font-size="10.5" fill="#7c879d" text-anchor="start">DDS 负责底层传输 · 话题适合连续数据流 · 服务一次请求一次答复 · 动作可取消有反馈</text>
 </svg>

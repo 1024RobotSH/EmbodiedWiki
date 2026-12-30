@@ -1,51 +1,11 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="力控制流程：目标力 20 到 50 N 与实测力相减得到力误差，PI 控制器把误差换成位置修正量，多压 1 毫米就多 100 N，实测力再反馈回比较点" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <marker id="frc-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#4558e8" />
-    </marker>
-    <linearGradient id="frc-node" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#f6f9ff" />
-      <stop offset="1" stop-color="#e6ecff" />
-    </linearGradient>
-  </defs>
-
-  <!-- 右侧说明面板 -->
-  <rect x="326" y="24" width="226" height="200" rx="14" fill="#f5f7fc" stroke="#d8e0ee" />
-  <text x="342" y="52" font-size="12.5" font-weight="700" fill="#161d2e">力控：压多深，力多大</text>
-  <line x1="342" y1="64" x2="536" y2="64" stroke="#d8e0ee" stroke-width="1.5" />
-  <text x="342" y="88" font-size="11" fill="#4c5770">接触刚度定了压力：压深 1 毫米</text>
-  <text x="342" y="108" font-size="11" fill="#4c5770">就是多 100 N，几乎没有缓冲</text>
-  <text x="342" y="128" font-size="11" fill="#4c5770">PI 只调压深，方向还得靠位置环</text>
-  <text x="342" y="148" font-size="11" fill="#4c5770">目标一般取 20~50 N，够用不伤件</text>
-  <text x="342" y="172" font-size="11" fill="#b8862b">追力之前，先把工具重力补掉</text>
-  <text x="342" y="196" font-size="10.5" fill="#7c879d">工件越硬，同样的位置误差越危险</text>
-
-  <!-- 目标力 → 比较点 -->
-  <text x="14" y="52" font-size="10.5" font-weight="600" fill="#161d2e">目标力 20~50 N</text>
-  <line x1="14" y1="72" x2="45" y2="72" stroke="#4558e8" stroke-width="2" marker-end="url(#frc-arrow)" />
-  <circle cx="56" cy="72" r="11" fill="#ffffff" stroke="#4558e8" stroke-width="2" />
-  <text x="56" y="77" font-size="14" font-weight="700" fill="#4558e8" text-anchor="middle">−</text>
-
-  <!-- PI → 位置修正 -->
-  <line x1="67" y1="72" x2="95" y2="72" stroke="#4558e8" stroke-width="2" marker-end="url(#frc-arrow)" />
-  <rect x="95" y="56" width="96" height="32" rx="9" fill="url(#frc-node)" stroke="#aab8ea" />
-  <text x="143" y="76" font-size="11.5" font-weight="700" fill="#161d2e" text-anchor="middle">PI 控制器</text>
-
-  <line x1="191" y1="72" x2="219" y2="72" stroke="#4558e8" stroke-width="2" marker-end="url(#frc-arrow)" />
-  <rect x="219" y="56" width="96" height="32" rx="9" fill="url(#frc-node)" stroke="#aab8ea" />
-  <text x="267" y="76" font-size="11.5" font-weight="700" fill="#161d2e" text-anchor="middle">位置修正 Δx</text>
-
-  <!-- 接触：工具压工件 -->
-  <line x1="267" y1="88" x2="267" y2="110" stroke="#4558e8" stroke-width="2" marker-end="url(#frc-arrow)" />
-  <rect x="249" y="110" width="36" height="28" rx="6" fill="#eef2ff" stroke="#aab8ea" />
-  <path d="M267 138 L259 143 L275 149 L259 155 L275 161 L267 164" fill="none" stroke="#4558e8" stroke-width="1.5" />
-  <rect x="229" y="164" width="76" height="8" rx="3" fill="#e8ecf4" stroke="#c3cde4" />
-
-  <!-- 力反馈 -->
-  <path d="M249 124 H60 V83" fill="none" stroke="#4558e8" stroke-width="2" marker-end="url(#frc-arrow)" />
-  <text x="100" y="117" font-size="11" font-weight="600" fill="#7c879d">实测力 F</text>
-
-  <!-- 关键数字 -->
-  <text x="14" y="196" font-size="11" fill="#2f3fc4">接触刚度 1×10⁵ N/m，多压 1 毫米 = 多 100 N</text>
-  <text x="14" y="216" font-size="11" font-weight="600" fill="#b8862b">力控只管压深，方向还得靠位置环</text>
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="力控制闭环示意图：目标力与实测力相减后进入 PI 调节器，输出位置修正量驱动机构压向工件" data-layout="loop">
+<defs>
+  <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#2f3fc4"/></marker>
+  <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#b8862b"/></marker>
+</defs>
+<text x="16" y="23" font-size="13" font-weight="700" fill="#161d2e" text-anchor="start">力控制</text>
+<text x="16" y="40" font-size="10.5" fill="#7c879d" text-anchor="start">接触刚度定了压力：压深 1 毫米</text>
+<text x="16" y="232" font-size="10.5" fill="#7c879d" text-anchor="start">力控只管压深，方向还得靠位置环</text>
+<circle cx="54" cy="124" r="15" fill="#fff" stroke="#2f3fc4" stroke-width="1.6" data-bg="1"/><text x="54" y="128" font-size="13" font-weight="700" fill="#2f3fc4" text-anchor="middle">Σ</text><rect x="12" y="56" width="84" height="20" rx="5" fill="#e6e8f8" stroke="#979fe2" stroke-width="1.6" data-bg="1"/><text x="54" y="69.8" font-size="10.5" font-weight="700" fill="#2f3fc4" text-anchor="middle">目标力</text><line x1="54" y1="78" x2="54" y2="109" stroke="#2f3fc4" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/><line x1="69" y1="124" x2="88" y2="124" stroke="#2f3fc4" stroke-width="1.6" stroke-linecap="round"/><line x1="88" y1="100" x2="88" y2="148" stroke="#2f3fc4" stroke-width="1.6" stroke-linecap="round"/><line x1="88" y1="100" x2="114" y2="100" stroke="#2f3fc4" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/><line x1="88" y1="148" x2="114" y2="148" stroke="#2f3fc4" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/><rect x="118" y="86" width="174" height="28" rx="6" fill="#f3f3fb" stroke="#979fe2" stroke-width="1.6" data-bg="1"/><circle cx="133" cy="100" r="4" fill="#2f3fc4"/><text x="211" y="103.7" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">PI 控制器</text><path d="M294 100 H312 V126 H342" fill="none" stroke="#2f3fc4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ar)"/><rect x="118" y="134" width="174" height="28" rx="6" fill="#f3f3fb" stroke="#979fe2" stroke-width="1.6" data-bg="1"/><circle cx="133" cy="148" r="4" fill="#2f3fc4"/><text x="211" y="151.7" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">位置修正 Δx</text><path d="M294 148 H312 V126 H342" fill="none" stroke="#2f3fc4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ar)"/><rect x="346" y="92" width="168" height="68" rx="8" fill="#e6e8f8" stroke="#2f3fc4" stroke-width="1.6" data-bg="1"/><circle cx="418" cy="127" r="3.5" fill="#fff" stroke="#2f3fc4" stroke-width="1.6"/><line x1="418" y1="127" x2="428" y2="111" stroke="#2f3fc4" stroke-width="2.4" stroke-linecap="round"/><circle cx="428" cy="111" r="3" fill="#fff" stroke="#2f3fc4" stroke-width="1.6"/><line x1="428" y1="111" x2="441" y2="119" stroke="#2f3fc4" stroke-width="2.4" stroke-linecap="round"/><circle cx="441" cy="119" r="3" fill="#2f3fc4"/><text x="430" y="147" font-size="10.5" font-weight="600" fill="#2f3fc4" text-anchor="middle">机械臂 / 工件</text><line x1="430" y1="160" x2="430" y2="196" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round"/><path d="M430 196 H54 V140" fill="none" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#aa)"/><rect x="183" y="169" width="118" height="20" rx="5" fill="#f6f0e6" stroke="#dcc395" stroke-width="1.6" data-bg="1"/><text x="242" y="182.8" font-size="10.5" font-weight="700" fill="#b8862b" text-anchor="middle">实测力 F</text>
 </svg>

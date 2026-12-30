@@ -1,0 +1,43 @@
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" data-layout="chart" aria-label="幂律损失外推、参数数据同步增长与场景多样性对比">
+  <text x="16" y="24" font-size="12.5" font-weight="700" fill="#161d2e">损失沿幂律规整下降，可以提前外推</text>
+
+  <rect x="14" y="40" width="286" height="174" rx="12" fill="#faf7fc" stroke="#e2d5ef" data-bg="1"/>
+  <path d="M34 60 V190 H282" stroke="#7c879d" stroke-width="1.5" fill="none"/>
+  <text x="32" y="64" font-size="10.5" fill="#4c5770" text-anchor="end">损失</text>
+  <text x="282" y="208" font-size="10.5" fill="#7c879d" text-anchor="end">数据量 / 算力（对数）</text>
+  <path d="M40 80 C 95 114, 140 134, 172 146" fill="none" stroke="#7a3fb8" stroke-width="2.8"/>
+  <path d="M172 146 C 210 162, 246 172, 278 178" fill="none" stroke="#7a3fb8" stroke-width="2.4" stroke-dasharray="6 4"/>
+  <g fill="#7a3fb8">
+    <circle cx="48" cy="88" r="4"/><circle cx="88" cy="112" r="4"/><circle cx="128" cy="130" r="4"/><circle cx="168" cy="144" r="4"/>
+  </g>
+  <line x1="172" y1="60" x2="172" y2="190" stroke="#c9b6e4" stroke-width="1.6" stroke-dasharray="3 3"/>
+  <text x="102" y="76" font-size="10.5" font-weight="600" fill="#532b7d">小规模实测</text>
+  <text x="226" y="112" font-size="10.5" font-weight="600" fill="#532b7d">外推预测</text>
+  <text x="226" y="130" font-size="10.5" fill="#7c879d">开训前估价</text>
+
+  <line x1="310" y1="40" x2="310" y2="214" stroke="#e2d5ef" stroke-width="1.5"/>
+  <text x="324" y="60" font-size="11" font-weight="700" fill="#532b7d">参数与数据要同步涨</text>
+  <text x="324" y="84" font-size="10.5" fill="#4c5770">参数</text>
+  <rect x="368" y="72" width="28" height="12" rx="3" fill="#b597d8"/>
+  <rect x="400" y="72" width="40" height="12" rx="3" fill="#9669c8"/>
+  <rect x="444" y="72" width="56" height="12" rx="3" fill="#7a3fb8"/>
+  <text x="324" y="110" font-size="10.5" fill="#4c5770">数据</text>
+  <rect x="368" y="98" width="28" height="12" rx="3" fill="#b597d8"/>
+  <rect x="400" y="98" width="40" height="12" rx="3" fill="#9669c8"/>
+  <rect x="444" y="98" width="56" height="12" rx="3" fill="#7a3fb8"/>
+
+  <text x="324" y="142" font-size="11" font-weight="700" fill="#532b7d">多样性比重复条数更值钱</text>
+  <text x="324" y="164" font-size="10.5" fill="#7c879d">重复 6 条</text>
+  <g fill="#dcd6e8" stroke="#bdb4d0">
+    <rect x="404" y="152" width="14" height="14" rx="3"/><rect x="422" y="152" width="14" height="14" rx="3"/>
+    <rect x="440" y="152" width="14" height="14" rx="3"/><rect x="458" y="152" width="14" height="14" rx="3"/>
+    <rect x="476" y="152" width="14" height="14" rx="3"/><rect x="494" y="152" width="14" height="14" rx="3"/>
+  </g>
+  <text x="324" y="194" font-size="10.5" fill="#4c5770">6 种场景</text>
+  <g>
+    <rect x="404" y="182" width="14" height="14" rx="3" fill="#4558e8"/><rect x="422" y="182" width="14" height="14" rx="3" fill="#1c7f5c"/>
+    <rect x="440" y="182" width="14" height="14" rx="3" fill="#b8651b"/><rect x="458" y="182" width="14" height="14" rx="3" fill="#c13c4a"/>
+    <rect x="476" y="182" width="14" height="14" rx="3" fill="#7a3fb8"/><rect x="494" y="182" width="14" height="14" rx="3" fill="#2f9aa8"/>
+  </g>
+  <text x="324" y="228" font-size="10.5" font-weight="600" fill="#8a5a13">真机数据贵：先换场景，再堆条数</text>
+</svg>

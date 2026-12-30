@@ -1,50 +1,10 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="奇异位形示意：机械臂完全伸直时拉成一条直线，雅可比矩阵降秩，末端沿臂方向几乎推不动，而切向还能走；右侧给出末端想挪一毫米、关节角速度被放大到每秒几百弧度，伺服随后报跟随误差超限停机" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <marker id="sing-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#b8651b" />
-    </marker>
-    <marker id="sing-arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#7c879d" />
-    </marker>
-  </defs>
-
-  <text x="14" y="26" font-size="12.5" font-weight="700" fill="#161d2e">伸直那一刻，雅可比掉了秩</text>
-  <text x="14" y="44" font-size="10.5" fill="#7c879d">六个关节都想出力，末端能干的方向只剩一个</text>
-
-  <!-- 完全伸直的臂 -->
-  <rect x="26" y="182" width="20" height="12" fill="#f0dcc4" stroke="#b8651b" stroke-width="2" />
-  <line x1="44" y1="188" x2="226" y2="120" stroke="#b8651b" stroke-width="2.4" />
-  <circle cx="98" cy="168" r="4.5" fill="#fdf7f0" stroke="#b8651b" stroke-width="2" />
-  <circle cx="152" cy="148" r="4.5" fill="#fdf7f0" stroke="#b8651b" stroke-width="2" />
-  <circle cx="200" cy="130" r="4.5" fill="#fdf7f0" stroke="#b8651b" stroke-width="2" />
-  <circle cx="226" cy="120" r="4" fill="#8a4a10" />
-
-  <!-- 能走的方向：切向 -->
-  <line x1="226" y1="120" x2="246" y2="158" stroke="#b8651b" stroke-width="2.4" marker-end="url(#sing-arrow)" />
-  <text x="250" y="160" font-size="10.5" fill="#8a4a10">这个方向能走</text>
-
-  <!-- 走不动的方向：沿臂 -->
-  <line x1="230" y1="116" x2="268" y2="102" stroke="#7c879d" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#sing-arrow-gray)" />
-  <text x="240" y="92" font-size="10.5" fill="#7c879d">沿臂推，几乎不动</text>
-
-  <text x="40" y="108" font-size="10.5" font-weight="600" fill="#8a4a10">雅可比秩 6 → 5</text>
-  <text x="40" y="132" font-size="10.5" fill="#7c879d">臂拉成一条直线</text>
-
-  <text x="14" y="214" font-size="10.5" fill="#7c879d">末端 1 毫米进来，关节速度被放大到每秒几百弧度</text>
-  <text x="14" y="234" font-size="10.5" fill="#7c879d">伺服报跟随误差超限，自我保护停机</text>
-
-  <!-- 右侧说明面板 -->
-  <rect x="348" y="12" width="198" height="226" rx="14" fill="#fdf7f0" stroke="#ecd9c2" />
-  <text x="362" y="36" font-size="12.5" font-weight="700" fill="#161d2e">一毫米，换几百弧度</text>
-
-  <text x="362" y="70" font-size="20" font-weight="800" fill="#8a4a10">1 mm</text>
-  <text x="410" y="68" font-size="11" fill="#4c5770">末端要挪的距离</text>
-
-  <text x="362" y="104" font-size="20" font-weight="800" fill="#8a4a10">几百</text>
-  <text x="412" y="102" font-size="11" fill="#4c5770">rad/s 关节速度</text>
-
-  <text x="362" y="138" font-size="11" fill="#4c5770">秩 6 → 5，少的那一维没了</text>
-  <text x="362" y="164" font-size="11" fill="#8a4a10">跟随误差超限 → 停机</text>
-  <text x="362" y="188" font-size="11" fill="#7c879d">不是坏了，是除法放大了误差</text>
-  <text x="362" y="212" font-size="11" fill="#7c879d">靠近伸直要主动限速</text>
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="左侧机械臂被拉成一条直线，三个关节排在一条斜线上，末端画出两个方向箭头：沿臂方向的灰色虚线箭头标注几乎不动，垂直方向的实线箭头标注这个方向能走；右侧面板写着一毫米的末端位移对应每秒几百弧度的关节速度，以及跟随误差超限停机" data-layout="cutaway">
+<defs>
+  <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a4a10"/></marker>
+  <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#b8862b"/></marker>
+</defs>
+<text x="16" y="23" font-size="13" font-weight="700" fill="#161d2e" text-anchor="start">奇异位形</text>
+<text x="16" y="40" font-size="10.5" fill="#7c879d" text-anchor="start">六个关节都想出力，末端能干的方向只剩一个</text>
+<rect x="16" y="58" width="528" height="148" rx="8" fill="#fbfaf8" stroke="#deccbc" stroke-width="1.6" data-bg="1"/><rect x="76" y="152" width="280" height="12" rx="2" fill="#b99270" stroke="#8a4a10" stroke-width="1.6" data-bg="1"/><rect x="204" y="118" width="44" height="34" rx="4" fill="#ede4db" stroke="#8a4a10" stroke-width="1.8" data-bg="1"/><line x1="248" y1="135" x2="330" y2="135" stroke="#8a4a10" stroke-width="5" stroke-linecap="round"/><circle cx="226" cy="135" r="5" fill="#fff" stroke="#8a4a10" stroke-width="2"/><circle cx="330" cy="135" r="6" fill="#fff" stroke="#8a4a10" stroke-width="2"/><circle cx="330" cy="135" r="3.5" fill="#b8862b"/><line x1="342" y1="135" x2="386" y2="135" stroke="#b8862b" stroke-width="2.2" stroke-linecap="round" marker-end="url(#aa)"/><line x1="386" y1="113" x2="386" y2="157" stroke="#7c879d" stroke-width="1.6" stroke-linecap="round" marker-end="url(#am)"/><line x1="386" y1="157" x2="426" y2="157" stroke="#7c879d" stroke-width="1.6" stroke-linecap="round" marker-end="url(#am)"/><rect x="382" y="87" width="140" height="22" rx="5" fill="#f6f0e6" stroke="#dcc395" stroke-width="1.6" data-bg="1"/><text x="452" y="101.8" font-size="10.5" font-weight="700" fill="#b8862b" text-anchor="middle">1 mm → 几百弧度</text><rect x="382" y="127" width="140" height="22" rx="5" fill="#f1e9e2" stroke="#c5a588" stroke-width="1.6" data-bg="1"/><text x="452" y="141.8" font-size="10.5" font-weight="700" fill="#8a4a10" text-anchor="middle">秩 6 → 5</text><text x="198" y="196" font-size="10.5" font-weight="600" fill="#8a4a10" text-anchor="middle">臂拉直</text><text x="318" y="196" font-size="10.5" font-weight="600" fill="#b8862b" text-anchor="middle">沿臂推几乎不动</text>
 </svg>

@@ -1,67 +1,52 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="SPI 总线示意：主机用 SCLK、MOSI、MISO 三根线并联三片从机，每片各占一根 CS，下方时序图画出片选依次拉低；SPI 跑 10 MHz，比 I2C 快二十几倍，但没有地址，全靠片选挑人" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SPI 总线示意：主控用 SCLK、MOSI、MISO 三条共用线加独立片选 CS0/CS1/CS2 选择从机，全双工通信" data-layout="flow">
   <defs>
-    <marker id="spi-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#5b4fc4" />
-    </marker>
-    <linearGradient id="spi-node" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#faf9fe" />
-      <stop offset="1" stop-color="#ece8fb" />
-    </linearGradient>
+    <marker id="spi-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#36307d"/></marker>
+    <marker id="spi-l" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#1c7f5c"/></marker>
+    <marker id="spi-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#c13c4a"/></marker>
   </defs>
+  <text x="16" y="23" font-size="13" font-weight="700" fill="#161d2e" text-anchor="start">SPI 总线</text>
+  <text x="16" y="40" font-size="10.5" fill="#7c879d" text-anchor="start">四根线不分地址，靠片选点谁谁应答</text>
 
-  <rect x="14" y="12" width="326" height="226" rx="14" fill="#f6f4fd" stroke="#ddd6f8" />
-  <text x="28" y="34" font-size="11.5" font-weight="700" fill="#5b4fc4">SPI：四根线，片选各拉一根</text>
+  <line x1="66" y1="62" x2="66" y2="116" stroke="#36307d" stroke-width="1.6"/>
+  <line x1="66" y1="62" x2="456" y2="62" stroke="#36307d" stroke-width="1.6" marker-end="url(#spi-r)"/>
+  <line x1="66" y1="78" x2="456" y2="78" stroke="#c13c4a" stroke-width="1.8" marker-end="url(#spi-a)"/>
+  <line x1="456" y1="94" x2="66" y2="94" stroke="#1c7f5c" stroke-width="1.8" marker-end="url(#spi-l)"/>
+  <text x="480" y="65.7" font-size="10.5" font-weight="700" fill="#36307d" text-anchor="start">SCLK</text>
+  <text x="480" y="81.7" font-size="10.5" font-weight="700" fill="#c13c4a" text-anchor="start">MOSI</text>
+  <text x="480" y="97.7" font-size="10.5" font-weight="700" fill="#1c7f5c" text-anchor="start">MISO</text>
 
-  <!-- 主机 -->
-  <rect x="26" y="54" width="54" height="46" rx="9" fill="url(#spi-node)" stroke="#b8afe8" />
-  <text x="53" y="76" font-size="11.5" font-weight="700" fill="#161d2e" text-anchor="middle">主机</text>
-  <text x="53" y="92" font-size="10.5" fill="#7c879d" text-anchor="middle">SPI</text>
-  <line x1="80" y1="78" x2="150" y2="78" stroke="#5b4fc4" stroke-width="2.4" marker-end="url(#spi-arrow)" />
+  <rect x="20" y="116" width="92" height="48" rx="7" fill="#ece9f8" stroke="#36307d" stroke-width="1.6" data-bg="1"/>
+  <text x="66" y="136" font-size="11" font-weight="700" fill="#36307d" text-anchor="middle">主控</text>
+  <text x="66" y="154" font-size="10.5" fill="#4c5770" text-anchor="middle">全双工收发</text>
 
-  <!-- 三根共享线汇成的竖干 -->
-  <line x1="150" y1="48" x2="150" y2="132" stroke="#5b4fc4" stroke-width="2.4" />
+  <line x1="196" y1="62" x2="196" y2="116" stroke="#a3acc0" stroke-width="1.6"/>
+  <line x1="196" y1="78" x2="196" y2="116" stroke="#a3acc0" stroke-width="1.6"/>
+  <line x1="196" y1="94" x2="196" y2="116" stroke="#a3acc0" stroke-width="1.6"/>
+  <rect x="150" y="116" width="92" height="48" rx="7" fill="#f4f6fa" stroke="#b9c4d8" stroke-width="1.6" data-bg="1"/>
+  <text x="196" y="136" font-size="10.5" font-weight="700" fill="#7c879d" text-anchor="middle">从机 A</text>
+  <text x="196" y="154" font-size="10.5" fill="#9aa5b8" text-anchor="middle">未选中</text>
 
-  <!-- 三片从机 -->
-  <rect x="196" y="50" width="80" height="22" rx="6" fill="#ffffff" stroke="#b8afe8" />
-  <text x="236" y="64.5" font-size="10.5" font-weight="600" fill="#4c5770" text-anchor="middle">从机 A</text>
-  <rect x="196" y="80" width="80" height="22" rx="6" fill="#ffffff" stroke="#b8afe8" />
-  <text x="236" y="94.5" font-size="10.5" font-weight="600" fill="#4c5770" text-anchor="middle">从机 B</text>
-  <rect x="196" y="110" width="80" height="22" rx="6" fill="#ffffff" stroke="#b8afe8" />
-  <text x="236" y="124.5" font-size="10.5" font-weight="600" fill="#4c5770" text-anchor="middle">从机 C</text>
+  <line x1="326" y1="62" x2="326" y2="116" stroke="#36307d" stroke-width="1.6"/>
+  <line x1="326" y1="78" x2="326" y2="116" stroke="#c13c4a" stroke-width="2"/>
+  <line x1="326" y1="94" x2="326" y2="116" stroke="#1c7f5c" stroke-width="2"/>
+  <rect x="280" y="116" width="92" height="48" rx="7" fill="#fae7e9" stroke="#c13c4a" stroke-width="1.8" data-bg="1"/>
+  <text x="326" y="136" font-size="11" font-weight="700" fill="#c13c4a" text-anchor="middle">从机 B</text>
+  <text x="326" y="154" font-size="10.5" font-weight="600" fill="#c13c4a" text-anchor="middle">✓ CS1 选中</text>
 
-  <!-- 每片从机的四根线（SCLK / MOSI / MISO / CS） -->
-  <g stroke="#a99de8" stroke-width="1.6">
-    <line x1="150" y1="52" x2="196" y2="52" /><line x1="150" y1="58" x2="196" y2="58" />
-    <line x1="150" y1="64" x2="196" y2="64" /><line x1="150" y1="70" x2="196" y2="70" />
-    <line x1="150" y1="82" x2="196" y2="82" /><line x1="150" y1="88" x2="196" y2="88" />
-    <line x1="150" y1="94" x2="196" y2="94" /><line x1="150" y1="100" x2="196" y2="100" />
-    <line x1="150" y1="112" x2="196" y2="112" /><line x1="150" y1="118" x2="196" y2="118" />
-    <line x1="150" y1="124" x2="196" y2="124" /><line x1="150" y1="130" x2="196" y2="130" />
-  </g>
+  <line x1="456" y1="62" x2="456" y2="116" stroke="#a3acc0" stroke-width="1.6"/>
+  <line x1="456" y1="78" x2="456" y2="116" stroke="#a3acc0" stroke-width="1.6"/>
+  <line x1="456" y1="94" x2="456" y2="116" stroke="#a3acc0" stroke-width="1.6"/>
+  <rect x="410" y="116" width="92" height="48" rx="7" fill="#f4f6fa" stroke="#b9c4d8" stroke-width="1.6" data-bg="1"/>
+  <text x="456" y="136" font-size="10.5" font-weight="700" fill="#7c879d" text-anchor="middle">从机 C</text>
+  <text x="456" y="154" font-size="10.5" fill="#9aa5b8" text-anchor="middle">未选中</text>
 
-  <line x1="26" y1="136" x2="328" y2="136" stroke="#ddd6f8" />
+  <line x1="66" y1="164" x2="66" y2="216" stroke="#7c879d" stroke-width="1.6"/>
+  <path d="M66 176 H196 V164" fill="none" stroke="#b9c4d8" stroke-width="1.6"/>
+  <path d="M66 194 H326 V164" fill="none" stroke="#c13c4a" stroke-width="2.2"/>
+  <path d="M66 212 H456 V164" fill="none" stroke="#b9c4d8" stroke-width="1.6"/>
+  <text x="126" y="170" font-size="10.5" fill="#9aa5b8" text-anchor="middle">CS0</text>
+  <text x="126" y="188" font-size="10.5" font-weight="700" fill="#c13c4a" text-anchor="middle">CS1</text>
+  <text x="126" y="206" font-size="10.5" fill="#9aa5b8" text-anchor="middle">CS2</text>
 
-  <!-- 时序：时钟 + 三个片选依次拉低 -->
-  <text x="88" y="151.5" font-size="10.5" font-weight="600" fill="#4c5770" text-anchor="end">SCLK</text>
-  <text x="88" y="171.5" font-size="10.5" font-weight="600" fill="#4c5770" text-anchor="end">CS0</text>
-  <text x="88" y="191.5" font-size="10.5" font-weight="600" fill="#4c5770" text-anchor="end">CS1</text>
-  <text x="88" y="211.5" font-size="10.5" font-weight="600" fill="#4c5770" text-anchor="end">CS2</text>
-
-  <path d="M96 144 H120 V152 H126 V144 H132 V152 H138 V144 H144 V152 H150 V144 H156 V152 H162 V144 H168 V152 H174 V144 H180 V152 H186 V144 H192" fill="none" stroke="#5b4fc4" stroke-width="1.6" />
-  <path d="M96 164 H120 V172 H196 V164 H320" fill="none" stroke="#5b4fc4" stroke-width="2" />
-  <path d="M96 184 H204 V192 H276 V184 H320" fill="none" stroke="#8a7fd8" stroke-width="2" />
-  <path d="M96 204 H280 V212 H320" fill="none" stroke="#8a7fd8" stroke-width="2" />
-
-  <text x="26" y="232" font-size="10.5" fill="#7c879d">同一时刻只有一片在说话，靠 CS 挑人</text>
-
-  <!-- 右侧说明面板 -->
-  <rect x="350" y="12" width="196" height="226" rx="14" fill="#f6f4fd" stroke="#ddd6f8" />
-  <text x="364" y="36" font-size="11.5" font-weight="700" fill="#5b4fc4">四根线，没有地址</text>
-  <text x="364" y="66" font-size="19" font-weight="800" fill="#3b2fa8">10 MHz</text>
-  <text x="364" y="88" font-size="10.5" fill="#4c5770">比 I2C 快二十几倍</text>
-  <line x1="364" y1="102" x2="532" y2="102" stroke="#ddd6f8" />
-  <text x="364" y="124" font-size="10.5" font-weight="600" fill="#c13c4a">模式配错，读回全零或全一</text>
-  <text x="364" y="148" font-size="10.5" fill="#4c5770">从机没有地址，全靠片选</text>
-  <text x="364" y="172" font-size="10.5" fill="#4c5770">一片一根 CS，多一片多一根</text>
-  <text x="364" y="196" font-size="10.5" fill="#7c879d">四根线：SCLK MOSI MISO CS</text>
+  <text x="16" y="232" font-size="10.5" fill="#7c879d" text-anchor="start">SCLK 同步时钟 · MOSI/MISO 同时双向传 · 每根 CS 片选线单独使能一台从机</text>
 </svg>

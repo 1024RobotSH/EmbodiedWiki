@@ -1,27 +1,11 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="四元数与欧拉角对比：四元数四个数、无死锁、可球面插值，欧拉角直观但有死锁" xmlns="http://www.w3.org/2000/svg" data-layout="table">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="四元数与欧拉角对比：四元数四个数、无死锁、可球面插值，欧拉角直观但有死锁" data-layout="curve">
 <defs>
-    <marker id="quaternion-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#4f46b8" />
-    </marker>
-  </defs>
-  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">四元数：四个数转三维</text>
-  <text x="16" y="45" font-size="10.5" fill="#7c879d">单位四元数表示旋转，q 与 −q 是同一个姿态</text>
-  <rect x="14" y="52" width="532" height="140" rx="12" fill="#ffffff" stroke="#d8d6ef" stroke-width="1.5" />
-  <text x="147" text-anchor="middle" y="78" font-size="12.5" font-weight="700" fill="#36307d">四元数</text>
-  <text x="413" text-anchor="middle" y="78" font-size="12.5" font-weight="700" fill="#36307d">欧拉角</text>
-  <circle cx="280" cy="70" r="11" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
-  <text x="280" y="73.4" font-size="10.5" font-weight="700" fill="#4c5770" text-anchor="middle">VS</text>
-  <line x1="30" y1="90" x2="530" y2="90" stroke="#d8d6ef" stroke-width="1.5" />
-  <line x1="280" y1="97" x2="280" y2="181" stroke="#d8d6ef" stroke-width="1.5" />
-  <text x="147" text-anchor="middle" y="112" font-size="10.5" fill="#4c5770">四个数加一条单位约束</text>
-  <text x="413" text-anchor="middle" y="112" font-size="10.5" fill="#4c5770">三个角直观看得懂</text>
-  <text x="147" text-anchor="middle" y="135" font-size="10.5" fill="#4c5770">没有万向节死锁</text>
-  <text x="413" text-anchor="middle" y="135" font-size="10.5" fill="#4c5770">俯仰到 ±90° 会死锁</text>
-  <text x="147" text-anchor="middle" y="158" font-size="10.5" fill="#4c5770">球面插值平滑过渡</text>
-  <text x="413" text-anchor="middle" y="158" font-size="10.5" fill="#4c5770">插值容易突然翻转</text>
-  <text x="147" text-anchor="middle" y="181" font-size="10.5" fill="#4c5770">q 与 −q 同一姿态</text>
-  <text x="413" text-anchor="middle" y="181" font-size="10.5" fill="#4c5770">适合人读，不适合连乘</text>
-  <rect x="16" y="196" width="528" height="26" rx="9" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
-  <text x="280" y="212.6" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">内部计算用四元数，界面显示再换成欧拉角</text>
-  <text x="16" y="239" font-size="10.5" fill="#7c879d">旋转矩阵能连乘，四元数能连乘也能平滑插值</text>
+  <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#36307d"/></marker>
+  <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#c13c4a"/></marker>
+</defs>
+<text x="16" y="23" font-size="13" font-weight="700" fill="#161d2e" text-anchor="start">四元数</text>
+<text x="16" y="40" font-size="10.5" fill="#7c879d" text-anchor="start">单位四元数表示旋转，q 与 −q 是同一个姿态</text>
+<text x="16" y="232" font-size="10.5" fill="#7c879d" text-anchor="start">旋转矩阵能连乘，四元数能连乘也能平滑插值</text>
+<line x1="44" y1="188" x2="532" y2="188" stroke="#98a3b8" stroke-width="1.6" stroke-linecap="round" marker-end="url(#am)"/><line x1="44" y1="188" x2="44" y2="62" stroke="#98a3b8" stroke-width="1.6" stroke-linecap="round" marker-end="url(#am)"/><path d="M54 172 C154 160 234 128 324 108 S464 82 516 76" fill="none" stroke="#36307d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M54 172 C154 160 234 126 324 98 S464 50 516 44" fill="none" stroke="#c13c4a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/><path d="M324 98 L324 108 L464 50 L464 82 Z" fill="#f4dcde"/><line x1="364" y1="62" x2="364" y2="116" stroke="#c13c4a" stroke-width="1.6" stroke-linecap="round"/><rect x="378" y="112" width="104" height="20" rx="5" fill="#f8e8e9" stroke="#e09ea5" stroke-width="1.6" data-bg="1"/><text x="430" y="125.8" font-size="10.5" font-weight="700" fill="#c13c4a" text-anchor="middle">±90° 死锁</text><circle cx="280" cy="108" r="4.5" fill="#1c7f5c"/><rect x="144" y="160" width="104" height="20" rx="5" fill="#e4f0eb" stroke="#8ebfae" stroke-width="1.6" data-bg="1"/><text x="196" y="173.8" font-size="10.5" font-weight="700" fill="#1c7f5c" text-anchor="middle">球面插值</text><line x1="196" y1="160" x2="274" y2="114" stroke="#1c7f5c" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/><text x="496" y="204" font-size="10.5" font-weight="600" fill="#36307d" text-anchor="end">欧拉角</text><text x="376" y="204" font-size="10.5" font-weight="600" fill="#c13c4a" text-anchor="end">四元数</text>
 </svg>

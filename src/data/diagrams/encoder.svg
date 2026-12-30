@@ -1,27 +1,11 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="增量式与绝对式编码器对比：增量式记相对转角需回零，绝对式上电即知位置" xmlns="http://www.w3.org/2000/svg" data-layout="table">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="增量式与绝对式编码器对比：增量式记相对转角需回零，绝对式上电即知位置" data-layout="curve">
 <defs>
-    <marker id="encoder-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#b8551f" />
-    </marker>
-  </defs>
-  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">编码器：装在轴上的刻度尺</text>
-  <text x="16" y="45" font-size="10.5" fill="#7c879d">把每个微小转角变成脉冲或数字读数，闭环全靠它</text>
-  <rect x="14" y="52" width="532" height="140" rx="12" fill="#ffffff" stroke="#efdace" stroke-width="1.5" />
-  <text x="147" text-anchor="middle" y="78" font-size="12.5" font-weight="700" fill="#7d3a15">增量式</text>
-  <text x="413" text-anchor="middle" y="78" font-size="12.5" font-weight="700" fill="#7d3a15">绝对式</text>
-  <circle cx="280" cy="70" r="11" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
-  <text x="280" y="73.4" font-size="10.5" font-weight="700" fill="#4c5770" text-anchor="middle">VS</text>
-  <line x1="30" y1="90" x2="530" y2="90" stroke="#efdace" stroke-width="1.5" />
-  <line x1="280" y1="97" x2="280" y2="181" stroke="#efdace" stroke-width="1.5" />
-  <text x="147" text-anchor="middle" y="112" font-size="10.5" fill="#4c5770">只记转了多少</text>
-  <text x="413" text-anchor="middle" y="112" font-size="10.5" fill="#4c5770">直接报现在在哪</text>
-  <text x="147" text-anchor="middle" y="135" font-size="10.5" fill="#4c5770">掉电就丢零位</text>
-  <text x="413" text-anchor="middle" y="135" font-size="10.5" fill="#4c5770">上电即知位置</text>
-  <text x="147" text-anchor="middle" y="158" font-size="10.5" fill="#4c5770">上电要重新回零</text>
-  <text x="413" text-anchor="middle" y="158" font-size="10.5" fill="#4c5770">更贵、线缆更多</text>
-  <text x="147" text-anchor="middle" y="181" font-size="10.5" fill="#4c5770">便宜、线少、常用</text>
-  <text x="413" text-anchor="middle" y="181" font-size="10.5" fill="#4c5770">省去回零流程</text>
-  <rect x="16" y="196" width="528" height="26" rx="9" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
-  <text x="280" y="212.6" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">装在电机端时，减速器里的间隙它根本看不见</text>
-  <text x="16" y="239" font-size="10.5" fill="#7c879d">光电式精度高怕灰尘，磁式耐油污分辨率略低</text>
+  <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#b8551f"/></marker>
+  <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#b8862b"/></marker>
+</defs>
+<text x="16" y="23" font-size="13" font-weight="700" fill="#161d2e" text-anchor="start">编码器</text>
+<text x="16" y="40" font-size="10.5" fill="#7c879d" text-anchor="start">把每个微小转角变成脉冲或数字读数，闭环全靠它</text>
+<text x="16" y="232" font-size="10.5" fill="#7c879d" text-anchor="start">光电式精度高怕灰尘，磁式耐油污分辨率略低</text>
+<line x1="52" y1="186" x2="532" y2="186" stroke="#98a3b8" stroke-width="1.6" stroke-linecap="round" marker-end="url(#am)"/><line x1="52" y1="186" x2="52" y2="60" stroke="#98a3b8" stroke-width="1.6" stroke-linecap="round" marker-end="url(#am)"/><path d="M58 146 Q92 100 126 138 T194 116 T262 142 T330 128 T398 144 T466 136 T522 146" fill="none" stroke="#7c879d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/><path d="M58 146 C98 124 116 102 164 112 C208 122 222 154 272 140 C322 128 372 134 428 144 H522" fill="none" stroke="#b8551f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="164" cy="112" r="4" fill="#b8862b"/><line x1="164" y1="112" x2="164" y2="74" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="3 3"/><rect x="102" y="56" width="124" height="20" rx="5" fill="#f6f0e6" stroke="#dcc395" stroke-width="1.6" data-bg="1"/><text x="164" y="69.8" font-size="10.5" font-weight="700" fill="#b8862b" text-anchor="middle">上电即知角度</text><text x="54" y="204" font-size="10.5" fill="#7c879d" text-anchor="start">时间 t</text><text x="54" y="92" font-size="10.5" fill="#7c879d" text-anchor="start">电平</text><line x1="302" y1="200" x2="330" y2="200" stroke="#7c879d" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/><text x="338" y="204" font-size="10.5" fill="#7c879d" text-anchor="start">增量脉冲</text><line x1="397" y1="200" x2="425" y2="200" stroke="#b8551f" stroke-width="2.4" stroke-linecap="round"/><text x="433" y="204" font-size="10.5" fill="#b8551f" text-anchor="start">绝对码</text>
 </svg>

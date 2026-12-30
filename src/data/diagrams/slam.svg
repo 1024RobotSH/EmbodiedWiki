@@ -1,70 +1,9 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="SLAM 示意：机器人在未知环境中边走边留下位姿节点，相邻节点由帧间约束相连；当回环检测认出曾经到过的地方，额外约束把累积漂移全局摊平。右侧传感器持续提供观测，联合估计同时解出定位与地图" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <marker id="slam-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#3f7a2e" />
-    </marker>
-    <marker id="slam-arrow-loop" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#b8862b" />
-    </marker>
-    <linearGradient id="slam-node" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#f9fef6" />
-      <stop offset="1" stop-color="#e9f6df" />
-    </linearGradient>
-    <pattern id="slam-grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0 H0 V40" fill="none" stroke="#e7f2dd" />
-    </pattern>
-  </defs>
-
-  <rect x="14" y="12" width="324" height="226" rx="14" fill="url(#slam-grid)" stroke="#cfe4c4" />
-  <text x="28" y="32" font-size="11" font-weight="600" fill="#35682c">边走边建 · 位姿图</text>
-
-  <path d="M44 44 H170 M44 44 V150" fill="none" stroke="#7fa877" stroke-width="3" stroke-linecap="round" />
-  <path d="M52 52 H178 M52 52 V158" fill="none" stroke="#cf9a92" stroke-width="2" stroke-dasharray="4 3" stroke-linecap="round" />
-  <text x="184" y="40" font-size="10.5" fill="#a05c5c">重影</text>
-
-  <g fill="none" stroke="#3f7a2e" stroke-width="2">
-    <line x1="91" y1="185" x2="144" y2="134" marker-end="url(#slam-arrow)" />
-    <line x1="157" y1="125" x2="224" y2="99" marker-end="url(#slam-arrow)" />
-    <line x1="237" y1="101" x2="282" y2="151" marker-end="url(#slam-arrow)" />
-  </g>
-  <text x="196" y="133" font-size="10.5" fill="#3f7a2e" text-anchor="middle">帧间约束</text>
-
-  <path d="M288 168 C 248 202, 146 208, 92 195" fill="none" stroke="#b8862b" stroke-width="2.4" class="diagram-flow-loop" marker-end="url(#slam-arrow-loop)" />
-
-  <circle cx="86" cy="190" r="7" fill="#fff" stroke="#3f7a2e" stroke-width="2" />
-  <circle cx="86" cy="190" r="2.5" fill="#3f7a2e" />
-  <text x="52" y="178" font-size="10.5" fill="#35682c" text-anchor="middle">出发</text>
-  <circle cx="150" cy="128" r="7" fill="#fff" stroke="#3f7a2e" stroke-width="2" />
-  <circle cx="150" cy="128" r="2.5" fill="#3f7a2e" />
-  <circle cx="232" cy="96" r="7" fill="#fff" stroke="#3f7a2e" stroke-width="2" />
-  <circle cx="232" cy="96" r="2.5" fill="#3f7a2e" />
-  <text x="238" y="80" font-size="10.5" fill="#35682c">位姿节点</text>
-
-  <path d="M288 150 V145" stroke="#3f7a2e" stroke-width="1.8" stroke-linecap="round" />
-  <circle cx="288" cy="143" r="2.2" fill="#3f7a2e" />
-  <rect x="277" y="150" width="22" height="17" rx="6" fill="#fff" stroke="#3f7a2e" stroke-width="2" />
-  <circle cx="284" cy="158" r="2" fill="#3f7a2e" />
-  <circle cx="292" cy="158" r="2" fill="#3f7a2e" />
-  <text x="306" y="164" font-size="10.5" fill="#35682c">此刻</text>
-
-  <rect x="118" y="208" width="176" height="22" rx="8" fill="#fff8ea" stroke="#e2c48c" />
-  <text x="206" y="222" font-size="10.5" font-weight="600" fill="#8a5a13" text-anchor="middle">回环检测：认出旧地，摊平漂移</text>
-
-  <text x="356" y="18" font-size="10.5" fill="#7c879d">传感器</text>
-  <g font-size="10.5" fill="#161d2e" font-weight="500">
-    <rect x="356" y="24" width="96" height="26" rx="8" fill="url(#slam-node)" stroke="#b9d8ad" />
-    <text x="404" y="41" text-anchor="middle">LiDAR</text>
-    <rect x="356" y="58" width="96" height="26" rx="8" fill="url(#slam-node)" stroke="#b9d8ad" />
-    <text x="404" y="75" text-anchor="middle">相机</text>
-    <rect x="356" y="92" width="96" height="26" rx="8" fill="url(#slam-node)" stroke="#b9d8ad" />
-    <text x="404" y="109" text-anchor="middle">IMU</text>
-  </g>
-  <path d="M452 37 H470 M452 71 H470 M452 105 H470 M470 37 V118" fill="none" stroke="#b9d8ad" stroke-width="1.6" />
-  <line x1="470" y1="118" x2="470" y2="131" stroke="#3f7a2e" stroke-width="1.8" marker-end="url(#slam-arrow)" />
-
-  <rect x="356" y="136" width="190" height="96" rx="12" fill="#fff" stroke="#b9d8ad" />
-  <text x="451" y="157" font-size="12.5" font-weight="700" fill="#161d2e" text-anchor="middle">联合估计 · 同时解</text>
-  <text x="372" y="182" font-size="11.5" fill="#161d2e">我在哪 · 定位</text>
-  <text x="372" y="212" font-size="11.5" fill="#161d2e">环境长啥样 · 建图</text>
-  <line x1="512" y1="176" x2="512" y2="206" stroke="#3f7a2e" stroke-width="1.8" marker-start="url(#slam-arrow)" marker-end="url(#slam-arrow)" />
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SLAM 示意图：相邻位姿由里程计与帧匹配串成轨迹，回环检测认出旧地后，后端把累积漂移全局摊平" data-layout="curve">
+<defs>
+  <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#20564b"/></marker>
+  <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#c13c4a"/></marker>
+</defs>
+<text x="16" y="23" font-size="13" font-weight="700" fill="#161d2e" text-anchor="start">同步定位与建图</text>
+<line x1="44" y1="188" x2="532" y2="188" stroke="#98a3b8" stroke-width="1.6" stroke-linecap="round" marker-end="url(#am)"/><line x1="44" y1="188" x2="44" y2="62" stroke="#98a3b8" stroke-width="1.6" stroke-linecap="round" marker-end="url(#am)"/><path d="M54 172 C154 160 234 128 324 108 S464 82 516 76" fill="none" stroke="#20564b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M54 172 C154 160 234 126 324 98 S464 50 516 44" fill="none" stroke="#c13c4a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/><path d="M324 98 L324 108 L464 50 L464 82 Z" fill="#f4dcde"/><line x1="364" y1="62" x2="364" y2="116" stroke="#c13c4a" stroke-width="1.6" stroke-linecap="round"/><rect x="378" y="112" width="104" height="20" rx="5" fill="#f8e8e9" stroke="#e09ea5" stroke-width="1.6" data-bg="1"/><text x="430" y="125.8" font-size="10.5" font-weight="700" fill="#c13c4a" text-anchor="middle">累积漂移</text><circle cx="280" cy="108" r="4.5" fill="#1c7f5c"/><rect x="144" y="160" width="104" height="20" rx="5" fill="#e4f0eb" stroke="#8ebfae" stroke-width="1.6" data-bg="1"/><text x="196" y="173.8" font-size="10.5" font-weight="700" fill="#1c7f5c" text-anchor="middle">回环拉回</text><line x1="196" y1="160" x2="274" y2="114" stroke="#1c7f5c" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/><text x="496" y="204" font-size="10.5" font-weight="600" fill="#20564b" text-anchor="end">真实轨迹</text><text x="376" y="204" font-size="10.5" font-weight="600" fill="#c13c4a" text-anchor="end">漂移轨迹</text>
 </svg>

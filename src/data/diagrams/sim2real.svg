@@ -1,36 +1,11 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="仿真与真机对比：仿真参数理想可无限重试，真机有噪声延迟磨损和摔坏风险" xmlns="http://www.w3.org/2000/svg" data-layout="columns">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="仿真与真机对比：仿真参数理想可无限重试，真机有噪声延迟磨损和摔坏风险" data-layout="curve">
 <defs>
-    <marker id="sim2real-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#2f7f6f" />
-    </marker>
-  </defs>
-  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">仿真到真机：那道跨不过去的沟</text>
-  <text x="16" y="45" font-size="10.5" fill="#7c879d">仿真里练成的策略，搬到真机上常常第一步就失效</text>
-  <rect x="14" y="52" width="240" height="136" rx="12" fill="#eef5f3" stroke="#d1e3df" stroke-width="1.5" />
-  <text x="134" y="78" font-size="13" font-weight="700" fill="#20564b" text-anchor="middle">仿真里</text>
-  <line x1="28" y1="89" x2="240" y2="89" stroke="#d1e3df" stroke-width="1.5" />
-  <circle cx="32" cy="103.4" r="2.8" fill="#2f7f6f" />
-  <text x="43" y="107" font-size="10.5" fill="#4c5770">物理参数理想、可无限重试</text>
-  <circle cx="32" cy="126.4" r="2.8" fill="#2f7f6f" />
-  <text x="43" y="130" font-size="10.5" fill="#4c5770">摩擦质量光照都能设</text>
-  <circle cx="32" cy="149.4" r="2.8" fill="#2f7f6f" />
-  <text x="43" y="153" font-size="10.5" fill="#4c5770">并行采数据，便宜</text>
-  <circle cx="32" cy="172.4" r="2.8" fill="#2f7f6f" />
-  <text x="43" y="176" font-size="10.5" fill="#4c5770">没有磨损，没有延迟</text>
-  <rect x="306" y="52" width="240" height="136" rx="12" fill="#eef5f3" stroke="#d1e3df" stroke-width="1.5" />
-  <text x="426" y="78" font-size="13" font-weight="700" fill="#20564b" text-anchor="middle">真机上</text>
-  <line x1="320" y1="89" x2="532" y2="89" stroke="#d1e3df" stroke-width="1.5" />
-  <circle cx="324" cy="103.4" r="2.8" fill="#2f7f6f" />
-  <text x="335" y="107" font-size="10.5" fill="#4c5770">参数带误差、会漂移</text>
-  <circle cx="324" cy="126.4" r="2.8" fill="#2f7f6f" />
-  <text x="335" y="130" font-size="10.5" fill="#4c5770">有噪声、延迟与磨损</text>
-  <circle cx="324" cy="149.4" r="2.8" fill="#2f7f6f" />
-  <text x="335" y="153" font-size="10.5" fill="#4c5770">试错一次可能摔坏</text>
-  <circle cx="324" cy="172.4" r="2.8" fill="#2f7f6f" />
-  <text x="335" y="176" font-size="10.5" fill="#4c5770">传感器读数也不干净</text>
-  <circle cx="280" cy="120" r="14" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
-  <text x="280" y="123.8" font-size="11" font-weight="700" fill="#4c5770" text-anchor="middle">VS</text>
-  <rect x="16" y="196" width="528" height="26" rx="9" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
-  <text x="280" y="212.6" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">差距写在参数里：摩擦、质量、延迟、噪声，一样样补</text>
-  <text x="16" y="239" font-size="10.5" fill="#7c879d">域随机化、系统辨识与真实数据微调，是填沟的三把铲子</text>
+  <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#2f7f6f"/></marker>
+  <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#1c7f5c"/></marker>
+</defs>
+<text x="16" y="23" font-size="13" font-weight="700" fill="#161d2e" text-anchor="start">仿真到现实迁移</text>
+<text x="16" y="40" font-size="10.5" fill="#7c879d" text-anchor="start">仿真里练成的策略，搬到真机上常常第一步就失效</text>
+<text x="16" y="232" font-size="10.5" fill="#7c879d" text-anchor="start">域随机化、系统辨识与真实数据微调，是填沟的三把铲子</text>
+<line x1="44" y1="188" x2="532" y2="188" stroke="#98a3b8" stroke-width="1.6" stroke-linecap="round" marker-end="url(#am)"/><line x1="44" y1="188" x2="44" y2="62" stroke="#98a3b8" stroke-width="1.6" stroke-linecap="round" marker-end="url(#am)"/><path d="M54 172 C154 160 234 128 324 108 S464 82 516 76" fill="none" stroke="#2f7f6f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M54 172 C154 160 234 126 324 98 S464 50 516 44" fill="none" stroke="#1c7f5c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/><path d="M324 98 L324 108 L464 50 L464 82 Z" fill="#d6e8e2"/><line x1="364" y1="62" x2="364" y2="116" stroke="#1c7f5c" stroke-width="1.6" stroke-linecap="round"/><rect x="378" y="112" width="104" height="20" rx="5" fill="#e4f0eb" stroke="#8ebfae" stroke-width="1.6" data-bg="1"/><text x="430" y="125.8" font-size="10.5" font-weight="700" fill="#1c7f5c" text-anchor="middle">参数误差</text><circle cx="280" cy="108" r="4.5" fill="#1c7f5c"/><rect x="144" y="160" width="104" height="20" rx="5" fill="#e4f0eb" stroke="#8ebfae" stroke-width="1.6" data-bg="1"/><text x="196" y="173.8" font-size="10.5" font-weight="700" fill="#1c7f5c" text-anchor="middle">真实观测校正</text><line x1="196" y1="160" x2="274" y2="114" stroke="#1c7f5c" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/><text x="496" y="204" font-size="10.5" font-weight="600" fill="#2f7f6f" text-anchor="end">仿真轨迹</text><text x="376" y="204" font-size="10.5" font-weight="600" fill="#1c7f5c" text-anchor="end">真机轨迹</text>
 </svg>

@@ -1,14 +1,11 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="具身数据格式四层结构：数据集、轨迹、时间步与字段" xmlns="http://www.w3.org/2000/svg" data-layout="stack">
-  <defs>
-    <marker id="arr-u5xcm7" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#2f5fd0" />
-    </marker>
-  </defs>
-  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">具身数据格式：四层集装箱</text>
-  <text x="16" y="45" font-size="10.5" fill="#7c879d">RLDS、LeRobot、HDF5 都在约定同一件事</text>
-  <rect x="16" y="62" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="62" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="83" font-size="12" font-weight="700" fill="#1e3a8a">数据集 Dataset</text><text x="176" y="83" font-size="10.5" fill="#4c5770">包含多条轨迹与元信息，如机器人型号、相机参数</text>
-  <rect x="16" y="102" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="102" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="123" font-size="12" font-weight="700" fill="#1e3a8a">轨迹 Episode</text><text x="176" y="123" font-size="10.5" fill="#4c5770">一条完整任务过程，从初始状态到结束标志</text>
-  <rect x="16" y="142" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="142" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="163" font-size="12" font-weight="700" fill="#1e3a8a">时间步 Step</text><text x="176" y="163" font-size="10.5" fill="#4c5770">每帧的观测、动作、奖励与完成标志</text>
-  <rect x="16" y="182" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="182" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="203" font-size="12" font-weight="700" fill="#1e3a8a">字段 Field</text><text x="176" y="203" font-size="10.5" fill="#4c5770">图像通道、动作定义、时间戳单位都要写清楚</text>
-  <text x="16" y="241" font-size="10.5" fill="#7c879d">转换格式时只转数值不管语义，是跨数据集训练的大坑</text>
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="具身数据格式的四层结构图：数据集包含轨迹，轨迹包含时间步，时间步里是观测、动作等字段" data-layout="stack">
+<defs>
+  <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#1e3a8a"/></marker>
+  <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#b8862b"/></marker>
+</defs>
+<text x="16" y="23" font-size="13" font-weight="700" fill="#161d2e" text-anchor="start">具身数据格式</text>
+<text x="16" y="40" font-size="10.5" fill="#7c879d" text-anchor="start">RLDS、LeRobot、HDF5 都在约定同一件事</text>
+<text x="16" y="232" font-size="10.5" fill="#7c879d" text-anchor="start">转换格式时只转数值不管语义，是跨数据集训练的大坑</text>
+<rect x="120" y="62" width="320" height="28" rx="6" fill="#f8f3ea" stroke="#b8862b" stroke-width="1.8" data-bg="1"/><text x="280" y="79.7" font-size="10.5" font-weight="600" fill="#b8862b" text-anchor="middle">时间步 Step</text><line x1="280" y1="91" x2="280" y2="99" stroke="#1e3a8a" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/><rect x="120" y="100" width="320" height="28" rx="6" fill="#eff1f7" stroke="#8a99c2" stroke-width="1.6" data-bg="1"/><text x="280" y="117.7" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">观测 obs</text><line x1="280" y1="129" x2="280" y2="137" stroke="#1e3a8a" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/><rect x="120" y="138" width="320" height="28" rx="6" fill="#eff1f7" stroke="#8a99c2" stroke-width="1.6" data-bg="1"/><text x="280" y="155.7" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">动作 act</text><line x1="280" y1="167" x2="280" y2="175" stroke="#1e3a8a" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/><rect x="120" y="176" width="320" height="28" rx="6" fill="#eff1f7" stroke="#8a99c2" stroke-width="1.6" data-bg="1"/><text x="280" y="193.7" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">奖励 done</text><rect x="16" y="113" width="78" height="40" rx="6" fill="#e9ebf3" stroke="#8393bf" stroke-width="1.6" data-bg="1"/><text x="55" y="136.7" font-size="10.5" font-weight="700" fill="#1e3a8a" text-anchor="middle">采集轨迹</text><rect x="466" y="113" width="78" height="40" rx="6" fill="#f8f3ea" stroke="#d8bc8a" stroke-width="1.6" data-bg="1"/><text x="505" y="136.7" font-size="10.5" font-weight="700" fill="#b8862b" text-anchor="middle">标准数据集</text><line x1="96" y1="133" x2="116" y2="133" stroke="#1e3a8a" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/><line x1="444" y1="133" x2="464" y2="133" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round" marker-end="url(#aa)"/>
 </svg>

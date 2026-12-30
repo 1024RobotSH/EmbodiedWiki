@@ -1,0 +1,46 @@
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="旋转矩阵示意：坐标系转过 theta 后，把三根新坐标轴的方向按列排成 3×3 矩阵 R" data-layout="cutaway">
+  <defs>
+    <marker id="rm-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#c13c4a"/></marker>
+    <marker id="rm-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#36307d"/></marker>
+    <marker id="rm-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#a3acc0"/></marker>
+  </defs>
+  <text x="16" y="23" font-size="13" font-weight="700" fill="#161d2e" text-anchor="start">旋转矩阵</text>
+  <text x="16" y="40" font-size="10.5" fill="#7c879d" text-anchor="start">九个数字里只有三个自由度：三列就是三根新轴</text>
+
+  <rect x="16" y="56" width="228" height="152" rx="10" fill="#f6f5fb" stroke="#dedbf0" stroke-width="1.6" data-bg="1"/>
+  <line x1="104" y1="146" x2="212" y2="146" stroke="#a3acc0" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#rm-gray)"/>
+  <line x1="104" y1="146" x2="104" y2="72" stroke="#a3acc0" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#rm-gray)"/>
+  <line x1="104" y1="146" x2="194" y2="104" stroke="#c13c4a" stroke-width="2.6" marker-end="url(#rm-red)"/>
+  <line x1="104" y1="146" x2="144" y2="68" stroke="#36307d" stroke-width="2.6" marker-end="url(#rm-purple)"/>
+  <path d="M 138 146 A 34 34 0 0 0 134.3 130.6" fill="none" stroke="#c13c4a" stroke-width="1.6"/>
+  <circle cx="104" cy="146" r="7" fill="#fff" stroke="#1c7f5c" stroke-width="1.6"/>
+  <circle cx="104" cy="146" r="2.5" fill="#1c7f5c"/>
+  <text x="220" y="150" font-size="10.5" fill="#7c879d" text-anchor="middle">x</text>
+  <text x="104" y="66" font-size="10.5" fill="#7c879d" text-anchor="middle">y</text>
+  <text x="206" y="98" font-size="11" font-weight="700" fill="#c13c4a" text-anchor="middle">x′</text>
+  <text x="154" y="66" font-size="11" font-weight="700" fill="#36307d" text-anchor="middle">y′</text>
+  <text x="150" y="134" font-size="10.5" font-weight="600" fill="#c13c4a" text-anchor="middle">θ</text>
+  <text x="186" y="178" font-size="10.5" fill="#1c7f5c" text-anchor="middle">z′ ⊙ 纸面外</text>
+  <text x="130" y="195" font-size="10.5" fill="#4c5770" text-anchor="middle">只转向，不拉伸</text>
+
+  <line x1="256" y1="136" x2="302" y2="136" stroke="#c13c4a" stroke-width="2.2" marker-end="url(#rm-red)"/>
+  <rect x="248" y="98" width="64" height="22" rx="5" fill="#f8e8e9" stroke="#e09ea5" stroke-width="1.6" data-bg="1"/>
+  <text x="280" y="112.8" font-size="10.5" font-weight="700" fill="#c13c4a" text-anchor="middle">记下新轴</text>
+
+  <text x="394" y="60" font-size="10.5" font-weight="600" fill="#4c5770" text-anchor="middle">按列排成 3×3</text>
+  <text x="354" y="78" font-size="11" font-weight="700" fill="#c13c4a" text-anchor="middle">x′</text>
+  <text x="394" y="78" font-size="11" font-weight="700" fill="#36307d" text-anchor="middle">y′</text>
+  <text x="434" y="78" font-size="11" font-weight="700" fill="#1c7f5c" text-anchor="middle">z′</text>
+  <rect x="336" y="86" width="36" height="36" rx="3" fill="#fae7e9" stroke="#d98f97" stroke-width="1.6" data-bg="1"/>
+  <rect x="376" y="86" width="36" height="36" rx="3" fill="#ece9f8" stroke="#9d95cf" stroke-width="1.6" data-bg="1"/>
+  <rect x="416" y="86" width="36" height="36" rx="3" fill="#e1f2ec" stroke="#79bda7" stroke-width="1.6" data-bg="1"/>
+  <rect x="336" y="124" width="36" height="36" rx="3" fill="#fae7e9" stroke="#d98f97" stroke-width="1.6" data-bg="1"/>
+  <rect x="376" y="124" width="36" height="36" rx="3" fill="#ece9f8" stroke="#9d95cf" stroke-width="1.6" data-bg="1"/>
+  <rect x="416" y="124" width="36" height="36" rx="3" fill="#e1f2ec" stroke="#79bda7" stroke-width="1.6" data-bg="1"/>
+  <rect x="336" y="162" width="36" height="36" rx="3" fill="#fae7e9" stroke="#d98f97" stroke-width="1.6" data-bg="1"/>
+  <rect x="376" y="162" width="36" height="36" rx="3" fill="#ece9f8" stroke="#9d95cf" stroke-width="1.6" data-bg="1"/>
+  <rect x="416" y="162" width="36" height="36" rx="3" fill="#e1f2ec" stroke="#79bda7" stroke-width="1.6" data-bg="1"/>
+  <text x="394" y="212" font-size="10.5" font-weight="600" fill="#36307d" text-anchor="middle">RᵀR = I · det = 1</text>
+
+  <text x="16" y="232" font-size="10.5" fill="#7c879d" text-anchor="start">逆就是转置 R⁻¹ = Rᵀ；连续旋转按序相乘，需要插值时换四元数</text>
+</svg>

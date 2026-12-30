@@ -1,63 +1,62 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="PID 闭环控制示意：设定值与实测值相减得到偏差，偏差同时进入比例、积分、微分三项，求和后作为控制量驱动电机或关节，输出再经传感器反馈回输入端" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="PID 闭环示意图：目标与实测的偏差等分进入 P 看当下、I 看历史、D 看趋势三张等大支路，加权求和后驱动机器人本体，输出再反馈回比较点" data-layout="loop">
   <defs>
-    <marker id="pid-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#a63a86" />
-    </marker>
-    <marker id="pid-arrow-soft" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#c77fb4" />
-    </marker>
-    <linearGradient id="pid-node" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#fdf6fc" />
-      <stop offset="1" stop-color="#f8e8f4" />
-    </linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#2f3fc4"/></marker>
+    <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#b8862b"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#1c7f5c"/></marker>
   </defs>
+  <text x="16" y="23" font-size="13" font-weight="700" fill="#161d2e" text-anchor="start">PID 控制</text>
+  <text x="16" y="40" font-size="10.5" fill="#7c879d" text-anchor="start">三项同看同一偏差，加权求和后驱动本体</text>
 
-  <!-- 输入：目标位置 -->
-  <text x="14" y="57" font-size="11" font-weight="600" fill="#161d2e">目标位置</text>
-  <line x1="16" y1="74" x2="56" y2="74" stroke="#a63a86" stroke-width="2" marker-end="url(#pid-arrow)" />
-  <circle cx="72" cy="74" r="13" fill="#fff" stroke="#a63a86" stroke-width="2" />
-  <text x="72" y="79" font-size="13" font-weight="700" fill="#a63a86" text-anchor="middle">−</text>
+  <rect x="15" y="46" width="86" height="20" rx="5" fill="#e6e8f8" stroke="#979fe2" stroke-width="1.6" data-bg="1"/>
+  <text x="58" y="59.8" font-size="10.5" font-weight="700" fill="#2f3fc4" text-anchor="middle">目标输入 r</text>
+  <line x1="58" y1="68" x2="58" y2="109" stroke="#2f3fc4" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/>
+  <circle cx="58" cy="126" r="15" fill="#fff" stroke="#2f3fc4" stroke-width="1.6" data-bg="1"/>
+  <text x="58" y="130" font-size="13" font-weight="700" fill="#2f3fc4" text-anchor="middle">Σ</text>
 
-  <!-- 偏差 e 均分为三路：竖线左移，留出完整箭杆 -->
-  <text x="87" y="64" font-size="10.5" font-style="italic" font-weight="600" fill="#a63a86" text-anchor="middle">e</text>
-  <path d="M85 74 H94 M94 38 V110" fill="none" stroke="#d07ab6" stroke-width="2" />
-  <line x1="94" y1="38" x2="114" y2="38" stroke="#d07ab6" stroke-width="2" marker-end="url(#pid-arrow-soft)" />
-  <line x1="94" y1="74" x2="114" y2="74" stroke="#d07ab6" stroke-width="2" marker-end="url(#pid-arrow-soft)" />
-  <line x1="94" y1="110" x2="114" y2="110" stroke="#d07ab6" stroke-width="2" marker-end="url(#pid-arrow-soft)" />
+  <path d="M73 126 H104 M104 80 V172" fill="none" stroke="#2f3fc4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M104 80 H126" fill="none" stroke="#2f3fc4" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/>
+  <path d="M104 126 H126" fill="none" stroke="#2f3fc4" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/>
+  <path d="M104 172 H126" fill="none" stroke="#2f3fc4" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/>
 
-  <!-- 三项并列：等宽等高，间距一致 -->
-  <g font-size="12.5" font-weight="700" fill="#161d2e">
-    <rect x="118" y="23" width="140" height="30" rx="9" fill="url(#pid-node)" stroke="#d8a3cb" />
-    <text x="130" y="36">P 比例<tspan font-weight="400" font-size="10.5" fill="#7c879d"> · 看当下</tspan></text>
-    <text x="130" y="48" font-size="10.5" font-weight="400" fill="#7c879d">差得越多，用力越猛</text>
+  <rect x="128" y="62" width="172" height="36" rx="7" fill="#f3f3fb" stroke="#979fe2" stroke-width="1.6" data-bg="1"/>
+  <circle cx="150" cy="80" r="10" fill="#e6e8f8" stroke="#2f3fc4" stroke-width="1.6" data-bg="1"/>
+  <text x="150" y="83.8" font-size="11" font-weight="700" fill="#2f3fc4" text-anchor="middle">P</text>
+  <text x="222" y="83.7" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">P 看当下</text>
+  <rect x="270" y="78" width="4" height="6" rx="1" fill="#979fe2"/>
+  <rect x="278" y="74" width="4" height="10" rx="1" fill="#6f79d6"/>
+  <rect x="286" y="70" width="4" height="14" rx="1" fill="#2f3fc4"/>
 
-    <rect x="118" y="59" width="140" height="30" rx="9" fill="url(#pid-node)" stroke="#d8a3cb" />
-    <text x="130" y="72">I 积分<tspan font-weight="400" font-size="10.5" fill="#7c879d"> · 看历史</tspan></text>
-    <text x="130" y="84" font-size="10.5" font-weight="400" fill="#7c879d">长期偏差，累计补齐</text>
+  <rect x="128" y="108" width="172" height="36" rx="7" fill="#f8f3ea" stroke="#b8862b" stroke-width="1.6" data-bg="1"/>
+  <circle cx="150" cy="126" r="10" fill="#f6e8d2" stroke="#b8862b" stroke-width="1.6" data-bg="1"/>
+  <text x="150" y="129.8" font-size="11" font-weight="700" fill="#b8862b" text-anchor="middle">I</text>
+  <text x="222" y="129.7" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">I 看历史</text>
+  <path d="M270 120 H292 M270 126 H288 M270 132 H284" fill="none" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
 
-    <rect x="118" y="95" width="140" height="30" rx="9" fill="url(#pid-node)" stroke="#d8a3cb" />
-    <text x="130" y="108">D 微分<tspan font-weight="400" font-size="10.5" fill="#7c879d"> · 看趋势</tspan></text>
-    <text x="130" y="120" font-size="10.5" font-weight="400" fill="#7c879d">快冲过头，提前收手</text>
-  </g>
+  <rect x="128" y="154" width="172" height="36" rx="7" fill="#eef6f2" stroke="#1c7f5c" stroke-width="1.6" data-bg="1"/>
+  <circle cx="150" cy="172" r="10" fill="#d9eee6" stroke="#1c7f5c" stroke-width="1.6" data-bg="1"/>
+  <text x="150" y="175.8" font-size="11" font-weight="700" fill="#1c7f5c" text-anchor="middle">D</text>
+  <text x="222" y="175.7" font-size="10.5" font-weight="600" fill="#161d2e" text-anchor="middle">D 看趋势</text>
+  <path d="M270 180 L292 164" fill="none" stroke="#1c7f5c" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ag)"/>
 
-  <!-- 三项求和 -->
-  <path d="M258 38 C 272 38, 275 70, 285 71 M258 74 H285 M258 110 C 272 110, 275 78, 285 77" fill="none" stroke="#d07ab6" stroke-width="2" />
-  <circle cx="298" cy="74" r="13" fill="#fff" stroke="#a63a86" stroke-width="2" />
-  <text x="298" y="79" font-size="13" font-weight="700" fill="#a63a86" text-anchor="middle">Σ</text>
+  <path d="M300 80 H322 M300 126 H322 M300 172 H322 M322 80 V172" fill="none" stroke="#2f3fc4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M322 126 H343" fill="none" stroke="#2f3fc4" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/>
+  <circle cx="360" cy="126" r="15" fill="#fff" stroke="#2f3fc4" stroke-width="1.6" data-bg="1"/>
+  <text x="360" y="130" font-size="13" font-weight="700" fill="#2f3fc4" text-anchor="middle">Σ</text>
+  <line x1="375" y1="126" x2="399" y2="126" stroke="#2f3fc4" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)"/>
 
-  <!-- 输出：控制量 → 机器人本体 -->
-  <text x="322" y="36" font-size="10.5" font-weight="600" fill="#7c879d" text-anchor="middle">控制量 u</text>
-  <line x1="311" y1="74" x2="330" y2="74" stroke="#a63a86" stroke-width="2" marker-end="url(#pid-arrow)" />
-  <rect x="334" y="44" width="140" height="60" rx="12" fill="url(#pid-node)" stroke="#d8a3cb" />
-  <text x="404" y="68" font-size="13.5" font-weight="700" fill="#161d2e" text-anchor="middle">机器人本体</text>
-  <text x="404" y="86" font-size="10.5" fill="#7c879d" text-anchor="middle">电机 / 关节 / 无人机</text>
+  <rect x="402" y="92" width="132" height="68" rx="8" fill="#e6e8f8" stroke="#2f3fc4" stroke-width="1.6" data-bg="1"/>
+  <rect x="457" y="110" width="22" height="15" rx="4" fill="#fff" stroke="#2f3fc4" stroke-width="1.6"/>
+  <line x1="468" y1="110" x2="468" y2="104" stroke="#2f3fc4" stroke-width="1.6"/>
+  <circle cx="468" cy="103" r="2.2" fill="#2f3fc4"/>
+  <circle cx="463" cy="117" r="2" fill="#2f3fc4"/>
+  <circle cx="473" cy="117" r="2" fill="#2f3fc4"/>
+  <line x1="461" y1="126" x2="461" y2="130" stroke="#2f3fc4" stroke-width="1.6"/>
+  <line x1="475" y1="126" x2="475" y2="130" stroke="#2f3fc4" stroke-width="1.6"/>
+  <text x="468" y="147" font-size="10.5" font-weight="600" fill="#2f3fc4" text-anchor="middle">机器人本体</text>
 
-  <!-- 反馈回路：标签置于回读线上方，不遮挡曲线 -->
-  <text x="478" y="58" font-size="10.5" font-weight="600" fill="#7c879d">实际值 y</text>
-  <line x1="474" y1="74" x2="512" y2="74" stroke="#a63a86" stroke-width="2" />
-  <path d="M512 74 V210 H72 V91" fill="none" stroke="#c77fb4" stroke-width="2.4" class="diagram-flow" marker-end="url(#pid-arrow)" />
-  <rect x="226" y="172" width="176" height="30" rx="9" fill="#fffdf9" stroke="#e6d3a3" />
-  <text x="314" y="191" font-size="11" font-weight="600" fill="#8a5a13" text-anchor="middle">编码器 / IMU 实时回读</text>
+  <path d="M468 160 V212 H58 V143" fill="none" stroke="#b8862b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#aa)"/>
+  <rect x="325" y="186" width="110" height="20" rx="5" fill="#f8f3ea" stroke="#dcc395" stroke-width="1.6" data-bg="1"/>
+  <text x="380" y="199.8" font-size="10.5" font-weight="700" fill="#b8862b" text-anchor="middle">实际值 y 回读</text>
 
-  <text x="16" y="238" font-size="10.5" fill="#7c879d">闭环三拍：测量 → 比较 → 修正；三项各管一维，加权求和成输出</text>
+  <text x="16" y="232" font-size="10.5" fill="#7c879d" text-anchor="start">偏差 e = 目标 r − 实测 y；P 看当下 · I 看历史 · D 看趋势</text>
 </svg>

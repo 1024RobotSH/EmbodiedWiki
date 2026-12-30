@@ -1,15 +1,11 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="分布外泛化与评测示意图：分布外泛化与评测四步：识别分布偏移、增广与多环境训练、分域评估、持续回归" xmlns="http://www.w3.org/2000/svg" data-layout="stack">
-  <defs>
-    <marker id="arrb328" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#b0426f" />
-    </marker>
-  </defs>
-  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">分布外泛化与评测：换个场景也要靠得住</text>
-  <text x="16" y="45" font-size="10.5" fill="#7c879d">别被同分布高分骗了，按域评估还看最差表现</text>
-  <rect x="16" y="62" width="528" height="32" rx="9" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><rect x="16" y="62" width="6" height="32" rx="3" fill="#b0426f" /><text x="34" y="83" font-size="12" font-weight="700" fill="#7a2a4d">识偏移</text><text x="176" y="83" font-size="10.5" fill="#4c5770">光照材质与背景，列出可能域变化</text>
-  <rect x="16" y="102" width="528" height="32" rx="9" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><rect x="16" y="102" width="6" height="32" rx="3" fill="#b0426f" /><text x="34" y="123" font-size="12" font-weight="700" fill="#7a2a4d">增广训练</text><text x="176" y="123" font-size="10.5" fill="#4c5770">域随机化多环境，抑制虚假相关</text>
-  <rect x="16" y="142" width="528" height="32" rx="9" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><rect x="16" y="142" width="6" height="32" rx="3" fill="#b0426f" /><text x="34" y="163" font-size="12" font-weight="700" fill="#7a2a4d">分域评估</text><text x="176" y="163" font-size="10.5" fill="#4c5770">按场景分组测试，看最差域性能</text>
-  <rect x="16" y="182" width="528" height="32" rx="9" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><rect x="16" y="182" width="6" height="32" rx="3" fill="#b0426f" /><text x="34" y="203" font-size="12" font-weight="700" fill="#7a2a4d">持续回归</text><text x="176" y="203" font-size="10.5" fill="#4c5770">收集现场失败样本，定期复评再上线</text>
-  <text x="16" y="236" font-size="10.5" fill="#7c879d">随机划分把同场景帧分到两边，测试分数全是虚高</text>
-  <text x="16" y="246" font-size="10.5" fill="#7c879d">只看平均分，最差那个场景其实已经彻底失效</text>
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="分布外泛化与评测示意图：分布外泛化与评测示意图：识别域偏移、域随机化训练、分域测试与现场失败回流" data-layout="chart">
+<defs>
+  <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#a63a6b"/></marker>
+  <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#b8862b"/></marker>
+</defs>
+<text x="16" y="23" font-size="13" font-weight="700" fill="#161d2e" text-anchor="start">分布外泛化与评测</text>
+<text x="16" y="40" font-size="10.5" fill="#7c879d" text-anchor="start">别被同分布高分骗了，按域评估还看最差表现</text>
+<text x="16" y="232" font-size="10.5" fill="#7c879d" text-anchor="start">只看平均分，最差那个场景其实已经彻底失效</text>
+<line x1="50" y1="184" x2="532" y2="184" stroke="#98a3b8" stroke-width="1.6" stroke-linecap="round" marker-end="url(#am)"/><line x1="50" y1="184" x2="50" y2="60" stroke="#98a3b8" stroke-width="1.6" stroke-linecap="round" marker-end="url(#am)"/><path d="M62 184 C140 184 170 86 260 86 C350 86 380 184 458 184" fill="#f4e7ed" stroke="#a63a6b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 184 C360 184 380 126 424 126 C468 126 488 184 518 184" fill="none" stroke="#b8862b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/><circle cx="180" cy="104" r="3.6" fill="#b8862b"/><circle cx="212" cy="88" r="3.6" fill="#b8862b"/><circle cx="246" cy="102" r="3.6" fill="#b8862b"/><circle cx="352" cy="134" r="3.6" fill="#b8862b"/><circle cx="376" cy="122" r="3.6" fill="#b8862b"/><line x1="210" y1="86" x2="210" y2="184" stroke="#a63a6b" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 3"/><rect x="122" y="62" width="176" height="20" rx="5" fill="#f4e7ed" stroke="#d39db5" stroke-width="1.6" data-bg="1"/><text x="210" y="75.8" font-size="10.5" font-weight="700" fill="#a63a6b" text-anchor="middle">增广 + 持续回归</text><text x="374" y="204" font-size="10.5" font-weight="600" fill="#b8862b" text-anchor="middle">训练分布</text><text x="210" y="204" font-size="10.5" font-weight="600" fill="#a63a6b" text-anchor="middle">分布外偏移</text>
 </svg>

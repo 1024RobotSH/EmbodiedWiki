@@ -32,8 +32,9 @@ test-results/
 playwright-report/
 blob-report/
 
-# IDE 生成的临时分享包 / 截图
+# IDE 生成的临时分享包 / 截图 / 临时产物
 .trae-html-share-packages/
 .screenshots/
+*.miora
 # 本地工作记忆与调试产物
 .workbuddy/

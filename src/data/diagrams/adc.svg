@@ -1,38 +1,10 @@
-<svg viewBox="0 0 560 250" role="img" aria-label="模数转换示意图：连续变化的模拟电压被定时采样，再按 12 位分辨率切成阶梯状的离散刻度，右侧说明每格电压与量程溢出的处理" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="adc-panel" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#f9f8ff" />
-      <stop offset="1" stop-color="#f0edfd" />
-    </linearGradient>
-  </defs>
-
-  <!-- 坐标轴 -->
-  <path d="M40 208 H292" fill="none" stroke="#c9c2ec" stroke-width="1.6" />
-  <path d="M40 208 V46" fill="none" stroke="#c9c2ec" stroke-width="1.6" />
-  <text x="44" y="38" font-size="11" fill="#7c879d">电压</text>
-  <text x="252" y="226" font-size="11" fill="#7c879d">时间</text>
-
-  <!-- 连续模拟信号 -->
-  <path d="M40 196 C 90 190, 120 150, 160 120 C 200 90, 240 62, 284 54" fill="none" stroke="#a99ede" stroke-width="2" stroke-dasharray="5 4" />
-
-  <!-- 量化阶梯 -->
-  <path d="M40 196 V172 H80 V148 H120 V124 H160 V100 H200 V76 H240 V52 H284" fill="none" stroke="#5b4fc4" stroke-width="2.4" />
-
-  <!-- 采样点 -->
-  <g fill="#3b2fa8">
-    <circle cx="80" cy="172" r="3" /><circle cx="120" cy="148" r="3" /><circle cx="160" cy="124" r="3" />
-    <circle cx="200" cy="100" r="3" /><circle cx="240" cy="76" r="3" /><circle cx="284" cy="52" r="3" />
-  </g>
-  <text x="120" y="230" font-size="11" fill="#7c879d">采样 → 量化 → 数字量</text>
-
-  <!-- 右侧说明 -->
-  <rect x="330" y="34" width="218" height="184" rx="14" fill="url(#adc-panel)" stroke="#ddd6f8" />
-  <text x="346" y="58" font-size="12.5" font-weight="700" fill="#161d2e">12 位 = 4096 格</text>
-  <text x="346" y="80" font-size="11.5" fill="#4c5770">3.3 V 参考，每格约</text>
-  <text x="346" y="102" font-size="20" font-weight="800" fill="#3b2fa8">0.8 mV</text>
-  <line x1="346" y1="118" x2="532" y2="118" stroke="#e5dffa" />
-  <text x="346" y="140" font-size="11.5" fill="#4c5770">直接量 4.2 V 电池，</text>
-  <text x="346" y="158" font-size="11.5" fill="#4c5770">读数顶在 4095 不动</text>
-  <text x="346" y="182" font-size="11" fill="#b8651b">先分压到 3.3 V 以内</text>
-  <text x="346" y="202" font-size="10.5" fill="#7c879d">分压比还得留 10% 余量</text>
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="模数转换示意图：连续变化的模拟电压被定时采样，再按 12 位分辨率分成阶梯状的离散刻度，右侧标注每格电压与量程溢出" data-layout="chart">
+<defs>
+  <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#3b2fa8"/></marker>
+  <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#b8862b"/></marker>
+</defs>
+<text x="16" y="23" font-size="13" font-weight="700" fill="#161d2e" text-anchor="start">模数转换</text>
+<text x="16" y="232" font-size="10.5" fill="#7c879d" text-anchor="start">分压比还得留 10% 余量</text>
+<line x1="46" y1="182" x2="382" y2="182" stroke="#98a3b8" stroke-width="1.6" stroke-linecap="round" marker-end="url(#am)"/><line x1="46" y1="182" x2="46" y2="62" stroke="#98a3b8" stroke-width="1.6" stroke-linecap="round" marker-end="url(#am)"/><path d="M54 162 C116 162 136 84 196 90 S276 168 344 140 H368" fill="none" stroke="#7c879d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/><circle cx="76" cy="152" r="3.5" fill="#b8862b"/><circle cx="120" cy="118" r="3.5" fill="#b8862b"/><circle cx="164" cy="82" r="3.5" fill="#b8862b"/><circle cx="208" cy="86" r="3.5" fill="#b8862b"/><circle cx="252" cy="116" r="3.5" fill="#b8862b"/><circle cx="296" cy="138" r="3.5" fill="#b8862b"/><circle cx="340" cy="128" r="3.5" fill="#b8862b"/><path d="M54 162 H98 V162 H142 V128 H186 V92 H230 V96 H274 V126 H318 V148 H362 V138" fill="none" stroke="#3b2fa8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="400" y="68" width="144" height="118" rx="8" fill="#f1f0f9" stroke="#9d97d4" stroke-width="1.6" data-bg="1"/><text x="472" y="88" font-size="10.5" font-weight="700" fill="#3b2fa8" text-anchor="middle">连续电压</text><rect x="418" y="106" width="20" height="20" rx="3" fill="#938dcf" stroke="#fff" stroke-width="1.6" data-bg="1"/><rect x="444" y="106" width="20" height="20" rx="3" fill="#b8862b" stroke="#fff" stroke-width="1.6" data-bg="1"/><rect x="470" y="106" width="20" height="20" rx="3" fill="#938dcf" stroke="#fff" stroke-width="1.6" data-bg="1"/><rect x="496" y="106" width="20" height="20" rx="3" fill="#b8862b" stroke="#fff" stroke-width="1.6" data-bg="1"/><text x="472" y="154" font-size="10.5" font-weight="700" fill="#b8862b" text-anchor="middle">12 位 = 4096 格 · 0.8 mV</text><text x="472" y="174" font-size="10.5" fill="#4c5770" text-anchor="middle">采样保持</text>
 </svg>

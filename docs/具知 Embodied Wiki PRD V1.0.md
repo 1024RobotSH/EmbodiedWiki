@@ -4,10 +4,11 @@
 **产品名称：** 具知 Embodied Wiki  
 **产品定位：** 具身智能通识百科  
 **产品版本：** V1.0  
-**文档版本：** PRD V1.2（2026-12-30 更新）  
+**文档版本：** PRD V1.3（2026-12-30 更新）  
 **日期：** 2026-12-30  
-**产品阶段：** V1.0 功能全部实现；知识体系扩展到 14 个领域、249 个知识点，249 篇文章与 249 张内联 SVG 图解全量发布，首页、`/categories`、`/all`、249 篇文章与 14 个领域页均已完成构建期预渲染；公式渲染统一为 KaTeX 0.16.47 并修复重叠，对比类图解完成版面重排与列内居中，已通过 GitHub Actions 部署到 GitHub Pages；人工技术终审尚未完成，站点已公开披露审校状态并提供勘误入口与参数溯源清单。
-**本次更新（V1.2）：** ① 领域体系由 12 个扩展到 14 个，新增「具身数据（`embodied-data`）」「人机交互（`hri`）」两个领域（各 8 篇），并为原 12 个领域补充 112 篇，全站达 249 篇（§3.1、§15）；② 图解扩至 249 张全覆盖，19 张 `columns` / `table` 对比图统一内边距与行距，9 张 `table` 图列内文字居中（§6.5、§15）；③ 统一 `katex` 依赖为 0.16.47，修复 0.19.4 CSS 与 `rehype-katex` 0.16 渲染结构错配导致的公式断行与重叠，79 处单行 `$$` 公式改为块级、6 篇长行内公式改为独立公式块（§4.3、§15）；④ 新领域配色 `.g13` / `.g14` 与图标 `Database` / `Users` 入表（§6.2、§6.4）；⑤ 预渲染、sitemap、冒烟测试与 GitHub Actions 部署状态更新（§9.5、§14.1、§15）。
+**产品阶段：** V1.0 功能全部实现；知识体系扩展到 14 个领域、249 个知识点，249 篇文章、249 张内联 SVG 图解与 497 道自测题全量发布，首页、`/categories`、`/all`、249 篇文章与 14 个领域页均已完成构建期预渲染；图解已按「图形优先、文字退到图注」全量重绘，自测题统一为「问题一行 / 答案另起一行加粗」；公式渲染统一为 KaTeX 0.16.47 并修复重叠；已通过 GitHub Actions 部署到 GitHub Pages；人工技术终审尚未完成，站点已公开披露审校状态并提供勘误入口与参数溯源清单。
+**本次更新（V1.3）：** ① 249 张图解按「图形讲因果、文字退到图注」全量重绘：图内只留 ≤9 字结构标签与真实参数，解释句与「坑」迁入 `registry.json` 图注，平均文字量由 158 字降至 65 字；230 张由 25 个模板 + 逐图语义映射生成、19 张手工精修，工具链落在 `scripts/diagram-kit/`（§6.5、§15）；② `check-diagrams.mjs` 新增文字密度软闸门，`data-layout` 扩展为 11 种版面（steps / flow / cutaway / grid / chart / curve / columns / stack / tiers / timeline / loop）并按占比闸门校验（§6.5）；③ 自测题统一为「问题占一行、`**参考答案：…**` 另起一行加粗」，全站 497 题已批量改造，前端加粗样式同步（§4.3、§5.2、§15）；④ 修正总线类图解同质化（I2C / SPI / CAN / EtherCAT / UART 及齐次变换、CNN、注意力、ROS2 等定制图）、`rotation-matrix` 语义错配、`loop` 支路缺失与汇流箭头落点等图解缺陷（§6.5）；⑤ README 重写精简，PRD 与《知识内容规范文档 V1.0》同步至 14 领域 249 知识点（§3.1、§15）。
+**历史更新（V1.2）：** ① 领域体系由 12 个扩展到 14 个，新增「具身数据（`embodied-data`）」「人机交互（`hri`）」两个领域（各 8 篇），并为原 12 个领域补充 112 篇，全站达 249 篇（§3.1、§15）；② 图解扩至 249 张全覆盖；③ 统一 `katex` 依赖为 0.16.47，79 处单行 `$$` 公式改为块级、6 篇长行内公式改为独立公式块（§4.3、§15）；④ 新领域配色 `.g13` / `.g14` 与图标 `Database` / `Users` 入表（§6.2、§6.4）；⑤ 预渲染、sitemap、冒烟测试与 GitHub Actions 部署状态更新（§9.5、§14.1、§15）。
 
 ---
 
@@ -324,6 +325,7 @@ Hero 为圆角大卡片（内边距 `40px 44px`），内部左右两栏 `6fr / 5
 6. 表格在移动端支持横向滚动。
 7. 代码片段使用代码块展示。
 8. 相关知识点仅对已发布文章生成可点击链接；指向未发布条目时按 4.8 显示为「待发布」不可点击状态，指向不存在 ID 时忽略该项。
+9. 自测题在「进阶」折叠区内以有序列表呈现：每道题的问题占一行，`**参考答案：…**` 另起一行整行加粗并用主题色突出，题干预答案之间留 6px 间距。
 
 ### 收藏功能
 
@@ -502,7 +504,7 @@ V1.0 要求建立 121 个知识点目录，初期至少完成 12 篇完整文章
 4. 核心原理（允许公式与推导）
 5. 机器人中的应用
 6. 容易混淆的概念
-7. 自测题（推荐）
+7. 自测题（推荐）：每题问题占一行，空一行后缩进写 `**参考答案：…**`（整行加粗），题目与答案分两行显示；全站 249 篇共 497 题。
 
 ### 收尾
 
@@ -559,7 +561,11 @@ V1.0 要求建立 121 个知识点目录，初期至少完成 12 篇完整文章
 
 ### 自测题
 
-检验理解程度（推荐）。
+检验理解程度（推荐）。问题占一行，空一行后缩进写整行加粗的参考答案：
+
+1. 问题文本
+
+   **参考答案：答案文本（1～3 句）。**
 
 ## 延伸阅读
 
@@ -694,7 +700,9 @@ V1.0 要求建立 121 个知识点目录，初期至少完成 12 篇完整文章
 | 来源 | 优先自制示意图或授权图片；AI 生成图片**不得**作为真实实验结果或真实硬件结构的证据；禁止外链图床 |
 | 响应式 | 容器限制最大宽度并自适应缩放；表格在移动端支持横向滚动 |
 
-原理图解试点（2026-12-28）：机制类文章优先使用**内联自制 SVG**，单一事实来源为 `src/data/diagrams/<id>.svg` + `registry.json` 图注注册表；前端经 Vite `?raw` 导入、预渲染脚本从磁盘读同一份文件，统一插入「通俗解释」小节之后（`figure.article-diagram`，含 `figcaption` 与 `aria-label`），移动端容器横向滚动，虚线流向在 `prefers-reduced-motion` 允许时动画。
+原理图解（2026-12-30 全量重绘定稿）：249 篇已发布文章篇篇配 1 张内联自制 SVG 图解，单一事实来源为 `src/data/diagrams/<id>.svg` + `registry.json`（`kind` / `alt` / `caption`）；前端按文章 id 动态加载、预渲染脚本从磁盘读同一份文件，统一插在「通俗解释」小节之后（`figure.article-diagram`，含 `figcaption` 与 `aria-label`），移动端容器横向滚动。
+
+设计原则是「图形讲因果、文字退到图注」：**遮住全部文字，仍应看出大半机制**。图内只保留 ≤9 字的结构标签与关键数值（如「500 N/m」「10 ms」「3.32 bit」），解释句与「坑」写进 `registry.json` 的 `caption`；图内平均文字量由 158 字降到 65 字。
 
 图解体系（2026-12-29 定稿）分四类，登记在 `registry.json` 的 `kind` 字段：
 
@@ -705,11 +713,11 @@ V1.0 要求建立 121 个知识点目录，初期至少完成 12 篇完整文章
 | `cutaway` | 硬件结构与实物形态（电机、编码器、减速器、传感器） | **替代实拍照片**：以剖面 / 爆炸示意表达内部结构，避免版权与「AI 伪真实结构图」风险，同时可标注尺寸与配合关系 |
 | `interactive` | 参数敏感概念（PID 增益、MPC 时域、域随机化区间） | 规划中的按需 `lazy()` 加载轻量组件；当前全部图解为内联 SVG（`static` 241 / `motion` 4 / `cutaway` 4） |
 
-版面硬约束（由 `scripts/check-diagrams.mjs` 在 `prebuild` 阶段强制校验）：画布统一 `560×250`、字号 ≥ 10.5、主结构线 ≥ 1.6 且可见线 ≥ 1、图标内文字不得互相重叠、线条与虚线路径不得穿过文字、元素不得超出画布、禁止 `<g transform>` 与 `<image>` 以保证版面可自动校验；同列矩形纵向间距须一致（容差 0.6）。
+生产与维护（工具链 `scripts/diagram-kit/`，不参与构建）：249 张中 230 张由 25 个模板（`templates.mjs`：pipeline / loop / compare / waveform / bars / curve / scene / map / tree / distribution / matrix / layers / network / mechanism / spring / funnel / timeline / state / quadrant / gridcards / signalflow / hierarchy / quantize / trajectory / blocks3d）+ 逐图语义映射（`mapping.mjs`）生成，19 张为 `samples/` 手工精修样本。`node scripts/diagram-kit/generate.mjs` 一键全量重生成并跑严格布局审计，`audit.mjs` 查遮挡 / 压线 / 越界 / 间距，`audit-v2.mjs` 复审箭头连通与等距，`probe-fallback.mjs` 校验模板兜底文案命中数为 0。改图须落到 `samples/` 并在 `mapping.mjs` 标为 `__SAMPLE__`——直接手改 `src/data/diagrams/*.svg` 会被重新生成覆盖。
 
-当前覆盖：**249 张 / 249 篇，全量覆盖**（14 个领域按领域配色绘制，分 11 种版面：flow / loop / timeline / grid / steps / cutaway / columns / table / stack / tiers / 坐标曲线；`kind` 为 `static` 241 张、`motion` 4 张（`pid`、`slam`、`lidar`、`cnn`）、`cutaway` 4 张（`motor-drive`、`rgb-camera`、`force-torque-sensor`、`tactile-sensor` 剖视图）；坐标曲线 / 数据图表（chart）版面 15 张，含按公式计算的数据驱动专属图，如 `foc` 三相电流、`imu` 积分漂移、`sensor-fusion` 融合权重、`stepper-motor` 步进阶梯、`ultrasonic-sensor` 超声回波、`hall-sensor` 霍尔方波、`torque` 转矩-转速、`least-squares` 最小二乘拟合、`probability` 正态分布、`optimization` 梯度下降、`data-scaling-law` 缩放定律、`transformer` 注意力热图、`diffusion-policy` 扩散去噪、`assist-as-needed` 等）；204 张生成图带 `data-layout` 标注，`npm run diagram:check` 输出分布并设占比闸门（单版面 >35% 警告、>50% 报错；当前最大版面 flow 29%、零警告）；前端按文章 id 动态加载对应 SVG，预渲染脚本从同一份文件内联。
+版面硬约束与校验（由 `scripts/check-diagrams.mjs` 在 `prebuild` 阶段执行）：画布统一 `560×250`、外边距 16，标题 y=23、主体 y=52–212、脚注 y=232；字号 ≥10.5、主结构线 ≥1.6；同组模块等宽等距（间距 12–14）、卡内文字水平居中、重点用强调色 + 浅色高亮底；文字互距 ≥2px、不压线不压非背景图形、不出画布；禁止 `<g transform>` 与 `<image>` 以保证可自动校验。`data-layout` 共 11 种，当前分布为 steps 51、flow 34、cutaway 27、chart 24、grid 23、curve 23、loop 21、stack 16、timeline 12、tiers 10、columns 8，单一版面 >35% 警告、>50% 报错（当前最大 steps 20%，零警告）。另有文字密度软闸门：单图解释性长句 >2 条或图内总字数 >195 字给出警告。
 
-对比类版面统一（2026-12-30）：全部 19 张 `columns`（VS 双卡片，10 张）与 `table`（VS 对照表与行表，9 张）图重排内边距与行距——`columns` 卡片宽 240、中缝 52、VS 圆半径 14 不贴边、列表行距 23；`table` 加圆角外框、VS 徽章半径 11、行距 23；9 张 `table` 图列内文字全部改为水平居中，消除列右侧大块空白。
+定制与修复记录（2026-12-30）：① 通信总线 5 张按各自机制定制——I2C（SDA/SCL + 4.7 kΩ 上拉 + 地址应答）、SPI（四线 + 独立片选阶梯）、CAN（CAN_H/CAN_L 差分双绞 + 两端 120Ω + 报文 ID 仲裁）、EtherCAT（主站→从站菊花链一帧取插）、UART（TX/RX 交叉 + 起始/8 数据/停止位）；另定制 `homogeneous-transform`（3×3 R + 3×1 t → 4×4 T）、`cnn`（3×3 滑窗）、`sequence-attention`、`ros2` 等；② 修正 `rotation-matrix` 语义错配、`loop` 第 3 支路缺失与汇流箭头未对准对象卡中心、`signalflow`/`hierarchy` 假支路（「支路 N」「子项 N」）、`layers` 与 `loop` 的泛化兜底文案；③ 严格布局审计 249/249 通过、占位文案 0、非预期截断 0。
 
 ## 6.6 布局、断点与交互状态
 
@@ -1336,7 +1344,7 @@ PID：
 
 下表定义 V1.0 计划中的自动校验职责，并非所有脚本均已实现。当前已实现 `scripts/build-content.mjs`：读取 Markdown 与目录配置、校验内容并生成忽略的搜索目录索引，同时把已发布文章正文同步到 `src/data/articles/`、生成 `public/sitemap.xml`；`scripts/prerender.mjs` 在构建末尾把已发布文章预渲染为静态 HTML；`scripts/create-404.mjs` 生成 404 回退页；站点地址集中在 `scripts/site-config.mjs`。`build-content.mjs` 不生成 `reports/validation.json`。
 
-**当前实现进度：** `scripts/build-content.mjs` 已落地 Markdown/YAML Frontmatter 校验、KaTeX 公式解析、站内 `/knowledge/<id>` 链接与 `public/` 图片路径校验，以及搜索目录生成；`scripts/check-diagrams.mjs` 校验 249 张内联 SVG 的几何与 `data-layout` 合法性并在 `prebuild` 执行，覆盖全部条目、领域配置与 `knowledgeIds` 的一致性（条目总数与各领域条数均由 `categories.json` 的 `knowledgeIds` 动态推导，当前为 14 个领域合计 249 条：数学基础 19、机械与机器人 21、电子与嵌入式 19、电机与驱动 18、传感器 20、机器视觉与感知 20、定位与导航 18、运动规划与控制 21、人工智能 20、大模型与具身模型 20、机器人开发 19、仿真与训练 18、具身数据 8、人机交互 8）、已发布文章的必需章节及非空参考资料（发布门槛为至少 12 篇）、关联 ID、推荐 ID、元数据枚举和参考资料 URL；错误校验失败会以非零退出码阻断开发/构建前置步骤。正文重点加粗 3~5 处、正文 ≤450 汉字、全文 880~1600 汉字、套话词表目前以 warn 形式提示（不阻断构建），可用 `npm run content:check -- --verbose` 查看全部明细。另新增 `npm run links:check`（参考资料在线可达性）与 `npm run traceability:check`（生成 `docs/待溯源参数清单.md`）。下表中的其他校验项仍属于 V1.0 后续建设职责，尚未全部实现。
+**当前实现进度：** `scripts/build-content.mjs` 已落地 Markdown/YAML Frontmatter 校验、KaTeX 公式解析、站内 `/knowledge/<id>` 链接与 `public/` 图片路径校验，以及搜索目录生成；`scripts/check-diagrams.mjs` 校验 249 张内联 SVG 的几何、字号描边、重叠越界与 `data-layout` 合法性，并设版面占比闸门（单版面 >35% 警告 / >50% 报错）与文字密度软闸门（解释性长句 >2 条或总字数 >195 字警告），在 `prebuild` 执行；图解批量重绘工具链在 `scripts/diagram-kit/`（不入构建），覆盖全部条目、领域配置与 `knowledgeIds` 的一致性（条目总数与各领域条数均由 `categories.json` 的 `knowledgeIds` 动态推导，当前为 14 个领域合计 249 条：数学基础 19、机械与机器人 21、电子与嵌入式 19、电机与驱动 18、传感器 20、机器视觉与感知 20、定位与导航 18、运动规划与控制 21、人工智能 20、大模型与具身模型 20、机器人开发 19、仿真与训练 18、具身数据 8、人机交互 8）、已发布文章的必需章节及非空参考资料（发布门槛为至少 12 篇）、关联 ID、推荐 ID、元数据枚举和参考资料 URL；错误校验失败会以非零退出码阻断开发/构建前置步骤。正文重点加粗 3~5 处、正文 ≤450 汉字、全文 880~1600 汉字、套话词表目前以 warn 形式提示（不阻断构建），可用 `npm run content:check -- --verbose` 查看全部明细。另新增 `npm run links:check`（参考资料在线可达性）与 `npm run traceability:check`（生成 `docs/待溯源参数清单.md`）。下表中的其他校验项仍属于 V1.0 后续建设职责，尚未全部实现。
 
 - **错误退出：** 当前内容校验遇到错误时返回非零并阻断 `npm run build`；独立 PR 校验工作流 `.github/workflows/ci.yml` 已接入（对 PR 运行 `content:check` / `diagram:check` / `typecheck` / `lint` / `build`）；校验报告输出尚未实现。
 - **执行时机：** `npm run content:check` 可单独检查；`predev`、`pretypecheck`、`prebuild` 会在相应命令前执行内容校验；GitHub Actions 部署工作流通过 `npm run build` 触发校验。
@@ -1371,7 +1379,7 @@ PID：
 - `.github/workflows/deploy.yml`：推送到 `main` 或手动 `workflow_dispatch` 时运行；全局权限为 `contents: read`，部署 job 额外授予 `pages: write` 和 `id-token: write`；并发组为 `pages`，新运行可取消旧运行。
 - 步骤顺序：`actions/checkout@v4` → `actions/setup-node@v4`（Node 24 + npm cache）→ `npm ci` → `npm run lint` → `npm run build`（`prebuild` 依次执行内容校验与 `scripts/check-diagrams.mjs` 图解校验，构建末尾运行 `scripts/prerender.mjs` 预渲染 249 篇文章、首页、`/categories`、`/all` 与 14 个领域页，再由 `scripts/create-404.mjs` 生成回退页）→ `actions/upload-pages-artifact@v3`（`path: dist`）→ `actions/deploy-pages@v4`。
 - 独立 PR 校验工作流 `.github/workflows/ci.yml`：推送 Pull Request 到 `main` 时运行 `npm ci`、`content:check`、`diagram:check`、`typecheck`、`lint`、`build`，安装 Playwright chromium 后运行冒烟测试；构建内的内容校验不等同于人工内容审核。
-- 仓库 Settings → Pages 的 Source 已设为 GitHub Actions，站点为 `https://1024robotsh.github.io/EmbodiedWiki/`；2026-12-30 提交 `b8ed57e` 触发的部署运行（Actions run #39）已成功，推送 `main` 后自动构建并发布，以 Actions 运行结果与线上 URL 验收。
+- 仓库 Settings → Pages 的 Source 已设为 GitHub Actions，站点为 `https://1024robotsh.github.io/EmbodiedWiki/`；推送 `main` 后自动构建并发布，以 Actions 运行结果与线上 URL 验收。
 
 ### 深层路由与缓存
 
@@ -1418,14 +1426,14 @@ PID：
 | 范围 | 当前实现 |
 |---|---|
 | Web 应用 | React 19 + TypeScript + Vite 8 单页应用；首页、分类、全部知识、详情、搜索、收藏、待发布占位与 404 路由已实现；`ErrorBoundary` 兜底渲染异常。 |
-| 内容 | 14 个领域 249 个知识点使用 Markdown/YAML Frontmatter 维护，现已全部发布并均附参考资料；正文双层结构（一句话认识 / 通俗解释 / 生活中的例子 + 折叠的「进阶」）并已全量口语化改写（249 篇、14 个领域全覆盖）；正文重点加粗 249/249 达标，`## 进阶` 之前正文 ≤450 汉字、全文 880～1600 汉字，`content:check` 零 warning、零 error。2026-12-30 新增「具身数据」「人机交互」两个领域（各 8 篇）并为原 12 个领域补充 112 篇；新增 112 篇已通过构建期自动校验，逐篇审核记录与人工技术终审待补。站点页脚与文章末尾已公开披露审校状态并提供勘误入口，首批参数溯源核对已留档。 |
-| 原理图解 | `src/data/diagrams/` 内联 SVG + `registry.json` 图注注册表已上线 249 张、覆盖全部 249 篇已发布文章：`kind` 为 `static` 241 张、`motion` 4 张（`pid`、`slam`、`lidar`、`cnn`）、`cutaway` 4 张（`motor-drive`、`rgb-camera`、`force-torque-sensor`、`tactile-sensor` 剖视图）；按 11 种版面（flow / loop / timeline / grid / steps / cutaway / columns / table / stack / tiers / 坐标曲线）绘制，204 张带 `data-layout` 标注，`diagram:check` 输出分布并过占比闸门（>35% 警告、>50% 报错；当前最大版面 flow 29%、零警告）。2026-12-30 统一重排 19 张 `columns` / `table` 对比图的内边距与行距，并将 9 张 `table` 图列内文字改为居中；前端按文章 id 动态加载、预渲染读取同一文件源，插图自动出现在「通俗解释」之后。 |
+| 内容 | 14 个领域 249 个知识点使用 Markdown/YAML Frontmatter 维护，现已全部发布并均附参考资料；正文双层结构（一句话认识 / 通俗解释 / 生活中的例子 + 折叠的「进阶」）并已全量口语化改写（249 篇、14 个领域全覆盖）；正文重点加粗 249/249 达标，`## 进阶` 之前正文 ≤450 汉字、全文 880～1600 汉字，`content:check` 零 warning、零 error。2026-12-30 新增「具身数据」「人机交互」两个领域（各 8 篇）并为原 12 个领域补充 112 篇；新增 112 篇已通过构建期自动校验，逐篇审核记录与人工技术终审待补。站点页脚与文章末尾已公开披露审校状态并提供勘误入口，首批参数溯源核对已留档。全站 497 道自测题统一为「问题占一行、`**参考答案：…**` 另起一行」格式并由前端以主题色加粗显示。 |
+| 原理图解 | `src/data/diagrams/` 内联 SVG + `registry.json`（`kind` / `alt` / `caption`）已上线 249 张、覆盖全部 249 篇：`kind` 为 `static` 241 张、`motion` 4 张（`pid`、`slam`、`lidar`、`cnn`）、`cutaway` 4 张（`motor-drive`、`rgb-camera`、`force-torque-sensor`、`tactile-sensor`）。2026-12-30 按「图形讲因果、文字退到图注」全量重绘：230 张由 `scripts/diagram-kit/` 的 25 个模板 + 逐图语义映射生成、19 张手工精修；图内只留 ≤9 字结构标签与真实参数，解释句与「坑」迁入图注，平均图内文字量 158→65 字；`data-layout` 11 种（steps 51、flow 34、cutaway 27、chart 24、grid 23、curve 23、loop 21、stack 16、timeline 12、tiers 10、columns 8），单一版面 >35% 警告、>50% 报错，另有文字密度软闸门（解释性长句 >2 条或总字数 >195 字警告）。已修正总线类同质化（I2C / SPI / CAN / EtherCAT / UART 按各自机制定制）、`rotation-matrix` 语义错配、`loop` 缺支路与汇流箭头落点、`signalflow` / `hierarchy` 假支路及 `layers` / `loop` 兜底文案；严格布局审计 249/249 通过、`diagram:check` 零警告。前端按文章 id 动态加载、预渲染读取同一文件源，插图自动出现在「通俗解释」之后。 |
 | 内容构建 | `scripts/build-content.mjs` 校验条目数、领域分配、元数据、日期、关联/推荐 ID、参考资料 URL、KaTeX 公式解析、站内链接与图片路径、必需章节及已发布文章参考资料非空；加粗、字数、套话为 warn；构建生成搜索目录与 `public/sitemap.xml`（266 条：249 篇文章 + 14 个领域页 + 首页 / `/categories` / `/all`），文章正文按需加载。`npm run links:check` 检查参考资料在线可达性；`npm run traceability:check` 生成 `docs/待溯源参数清单.md`，首批 121 篇对应的 12 章 / 171 条正文参数已核对完毕并累计修正 17 项确定性问题（见 `docs/参数溯源核对记录 V1.0.md`，新增 112 篇待补充核对）。 |
-| UI 与文章渲染 | 复用设计 Token（已扩展 `.g13` 具身数据、`.g14` 人机交互两组领域渐变）；详情支持 Markdown、GFM、KaTeX 公式、延伸阅读与参考资料；已验证窄屏文章不产生页面横向溢出。公式渲染依赖统一为 `katex 0.16.47`（与 `rehype-katex 7.0.1` 匹配），修复此前顶层 `katex 0.19.4` 与渲染器类名错配导致的公式断行与重叠；独占一行的单行 `$$...$$`（79 处）统一拆为三行块级写法渲染为居中公式框，6 篇（`pid`、`matrix`、`optimization`、`particle-filter`、`calculus`、`data-scaling-law`）长行内公式改为独立公式块；113 篇含公式文章全量自动检测无跨行、无溢出、无重叠。排版层统一断行与对齐策略（标题 `text-wrap: balance`、正文 `pretty`、领域卡简介两端对齐且末行不拉伸）；面包屑统一为共享组件并增加顶部间距（`margin: 22px 0 18px`、`font-size: 13.5px`）。 |
+| UI 与文章渲染 | 复用设计 Token（已扩展 `.g13` 具身数据、`.g14` 人机交互两组领域渐变）；详情支持 Markdown、GFM、KaTeX 公式、延伸阅读与参考资料；已验证窄屏文章不产生页面横向溢出。公式渲染依赖统一为 `katex 0.16.47`（与 `rehype-katex 7.0.1` 匹配），修复此前顶层 `katex 0.19.4` 与渲染器类名错配导致的公式断行与重叠；独占一行的单行 `$$...$$`（79 处）统一拆为三行块级写法渲染为居中公式框，6 篇（`pid`、`matrix`、`optimization`、`particle-filter`、`calculus`、`data-scaling-law`）长行内公式改为独立公式块；113 篇含公式文章全量自动检测无跨行、无溢出、无重叠。排版层统一断行与对齐策略（标题 `text-wrap: balance`、正文 `pretty`、领域卡简介两端对齐且末行不拉伸）；面包屑统一为共享组件并增加顶部间距（`margin: 22px 0 18px`、`font-size: 13.5px`）。自测题答案段落增加 6px 上间距，答案整行以主题色 `--brand-deep` 加粗（`.article-card li > p + p strong`）。 |
 | 本地验证 | `npm run content:check`（249 篇通过、0 warning）、`npm run diagram:check`（249 张通过、0 warning）、`npm run typecheck`、`npm run lint`、`npm run build`、`npm run smoke`（Playwright 5 条）全部通过；深层路由通过 GitHub Pages 的 404 回退脚本恢复。 |
 | SEO | `scripts/prerender.mjs` 将 249 篇文章、首页、`/categories`、`/all` 与 14 个领域页预渲染为静态页（title / description / canonical / OG / JSON-LD，首页输出 `WebSite`，列表页输出 `WebPage`）；客户端路由切换统一同步 title / description / OG / canonical（`useRouteMeta`）；`sitemap.xml` 仅收录已预渲染路由（共 266 条，不含 `/planned`、`/search`、`/favorites`、`/404`），文章 `lastmod` 跟随 `updatedAt`；`public/robots.txt` 已提交；站点地址集中在 `scripts/site-config.mjs`。仍缺 `og:image`、JSON-LD 的 author/datePublished，Lighthouse 与 SEO 自动校验尚未实现。 |
 | 性能 | Fuse.js 改为动态 `import()`，仅在输入搜索词或打开搜索页时加载；文章正文与图解按文章 id 动态加载，图解加载期间显示 560×250 同比例占位。当前构建首屏主包约 147 KB（gzip）/ 首屏 CSS 约 8 KB（gzip），文章页 chunk 约 584 KB（gzip 约 186 KB，含 KaTeX、Markdown 渲染器与 249 条图注注册表），仍超 Vite 500 KB 提示阈值；`App.tsx` 单文件仍较大尚未拆分。 |
-| 发布 | `.github/workflows/deploy.yml` 推送 `main` 后依次 `npm ci` → `npm run lint` → `npm run build`（含内容与图解校验、预渲染与 404 生成）→ 上传 Pages 工件 → 部署 GitHub Pages；2026-12-30 最新提交 `b8ed57e` 的部署运行（Actions run #39）已成功，站点为 `https://1024robotsh.github.io/EmbodiedWiki/`。`.github/workflows/ci.yml` 对 PR 运行内容校验、图解校验、类型检查、lint、构建与 Playwright 冒烟；Lighthouse 门禁尚未建立。 |
+| 发布 | `.github/workflows/deploy.yml` 推送 `main` 后依次 `npm ci` → `npm run lint` → `npm run build`（含内容与图解校验、预渲染与 404 生成）→ 上传 Pages 工件 → 部署 GitHub Pages；推送 `main` 后自动构建发布，状态以仓库 Actions 页面为准，站点为 `https://1024robotsh.github.io/EmbodiedWiki/`。`.github/workflows/ci.yml` 对 PR 运行内容校验、图解校验、类型检查、lint、构建与 Playwright 冒烟；Lighthouse 门禁尚未建立。 |
 | 测试 | `tests/smoke.spec.ts`（Playwright，5 条）：首页→文章（图解可见）→返回并校验标题与图解恢复；导航搜索下拉进入文章；`/search?q=` 直达出结果；未知路由 404 与标题更新；领域页头部难度统计、分布条与「从这里开始」链接。`npm run smoke` 先构建再对 `vite preview` 运行；本地用已安装 Chrome，CI 安装 chromium。 |
 | 待完成 | Lighthouse 与性能预算自动化、`og:image` 与 JSON-LD 补全、第三方许可证清单复核、`App.tsx` 拆分、新增 112 篇的逐篇审核记录与待确认口径复核，以及全部 249 篇内容的人工技术终审（可用 `docs/待溯源参数清单.md` 降维推进）。 |
 
