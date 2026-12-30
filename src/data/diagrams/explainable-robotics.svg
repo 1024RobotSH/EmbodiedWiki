@@ -1,15 +1,34 @@
 <svg viewBox="0 0 560 250" role="img" aria-label="机器人反馈通道表：屏幕提示、灯带颜色、语音播报与动作停顿各自适合传达什么" xmlns="http://www.w3.org/2000/svg" data-layout="table">
-  <defs>
+<defs>
     <marker id="arr-2u9l7o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
       <path d="M0 0 L10 5 L0 10 z" fill="#b0426f" />
     </marker>
+      <clipPath id="explainable-robotics-clip"><rect x="14" y="54" width="532" height="158" rx="12" /></clipPath>
   </defs>
   <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">反馈通道：机器人怎么把话说清楚</text>
   <text x="16" y="45" font-size="10.5" fill="#7c879d">屏幕、灯光、语音与动作，各自承担不同信息</text>
-  <rect x="16" y="58" width="528" height="30" rx="8" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><text x="28" y="78" font-size="11.5" font-weight="700" fill="#7a2a4d">通道</text><text x="160" y="78" font-size="11.5" font-weight="700" fill="#7a2a4d">适合传达什么</text><line x1="146" y1="58" x2="146" y2="224" stroke="#f3d2e1" stroke-width="1.5" />
-  <rect x="16" y="88" width="528" height="34" fill="#ffffff" stroke="#f3d2e1" stroke-width="1.5" /><text x="28" y="110" font-size="11" font-weight="700" fill="#7a2a4d">屏幕提示</text><text x="160" y="110" font-size="11" fill="#2a3550">当前任务、等待原因、可选操作</text>
-  <rect x="16" y="122" width="528" height="34" fill="#fff8fb" stroke="#f3d2e1" stroke-width="1.5" /><text x="28" y="144" font-size="11" font-weight="700" fill="#7a2a4d">灯带颜色</text><text x="160" y="144" font-size="11" fill="#2a3550">状态一眼可见：运行、注意、故障</text>
-  <rect x="16" y="156" width="528" height="34" fill="#ffffff" stroke="#f3d2e1" stroke-width="1.5" /><text x="28" y="178" font-size="11" font-weight="700" fill="#7a2a4d">语音播报</text><text x="160" y="178" font-size="11" fill="#2a3550">需要打断的提醒与简短解释</text>
-  <rect x="16" y="190" width="528" height="34" fill="#fff8fb" stroke="#f3d2e1" stroke-width="1.5" /><text x="28" y="212" font-size="11" font-weight="700" fill="#7a2a4d">动作停顿</text><text x="160" y="212" font-size="11" fill="#2a3550">动手前示意，给人拦截机会</text>
-  <text x="16" y="243" font-size="10.5" fill="#7c879d">事后编一个合理原因比不解释更糟，解释必须忠于真实依据</text>
+  <g clip-path="url(#explainable-robotics-clip)">
+    <rect x="14" y="84" width="532" height="32" fill="#ffffff" stroke="none" />
+    <rect x="14" y="116" width="532" height="32" fill="#fff8fb" stroke="none" />
+    <rect x="14" y="148" width="532" height="32" fill="#ffffff" stroke="none" />
+    <rect x="14" y="180" width="532" height="32" fill="#fff8fb" stroke="none" />
+    <rect x="14" y="54" width="532" height="30" fill="#fdf1f6" stroke="none" />
+  </g>
+  <line x1="14" y1="84" x2="546" y2="84" stroke="#f3d2e1" stroke-width="1.5" />
+  <line x1="14" y1="116" x2="546" y2="116" stroke="#f3d2e1" stroke-width="1.5" />
+  <line x1="14" y1="148" x2="546" y2="148" stroke="#f3d2e1" stroke-width="1.5" />
+  <line x1="14" y1="180" x2="546" y2="180" stroke="#f3d2e1" stroke-width="1.5" />
+  <path d="M26 54 H534 A12 12 0 0 1 546 66 V200 A12 12 0 0 1 534 212 H26 A12 12 0 0 1 14 200 V66 A12 12 0 0 1 26 54 Z" fill="none" stroke="#f3d2e1" stroke-width="1.5" />
+  <line x1="150" y1="60" x2="150" y2="206" stroke="#f3d2e1" stroke-width="1.5" />
+  <text x="30" y="73.5" font-size="11.5" font-weight="700" fill="#7a2a4d">通道</text>
+  <text x="164" y="73.5" font-size="11.5" font-weight="700" fill="#7a2a4d">适合传达什么</text>
+  <text x="30" y="105" font-size="11" font-weight="700" fill="#7a2a4d">屏幕提示</text>
+  <text x="164" y="105" font-size="11" fill="#2a3550">当前任务、等待原因、可选操作</text>
+  <text x="30" y="137" font-size="11" font-weight="700" fill="#7a2a4d">灯带颜色</text>
+  <text x="164" y="137" font-size="11" fill="#2a3550">状态一眼可见：运行、注意、故障</text>
+  <text x="30" y="169" font-size="11" font-weight="700" fill="#7a2a4d">语音播报</text>
+  <text x="164" y="169" font-size="11" fill="#2a3550">需要打断的提醒与简短解释</text>
+  <text x="30" y="201" font-size="11" font-weight="700" fill="#7a2a4d">动作停顿</text>
+  <text x="164" y="201" font-size="11" fill="#2a3550">动手前示意，给人拦截机会</text>
+  <text x="16" y="239" font-size="10.5" fill="#7c879d">事后编一个合理原因比不解释更糟，解释必须忠于真实依据</text>
 </svg>

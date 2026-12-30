@@ -1,12 +1,27 @@
 <svg viewBox="0 0 560 250" role="img" aria-label="信息论对比：信息熵衡量平均意外程度，交叉熵等于熵加 KL 散度" xmlns="http://www.w3.org/2000/svg" data-layout="table">
-  <defs>
+<defs>
     <marker id="information-theory-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
       <path d="M0 0 L10 5 L0 10 z" fill="#4f46b8" />
     </marker>
   </defs>
-
   <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">信息论：意外越多，信息越大</text>
   <text x="16" y="45" font-size="10.5" fill="#7c879d">概率越小信息越大；熵是平均意外程度，也是压缩下限</text>
-<text x="30" y="78" font-size="12.5" font-weight="700" fill="#36307d">信息熵</text><text x="300" y="78" font-size="12.5" font-weight="700" fill="#36307d">交叉熵</text><circle cx="280" cy="72" r="10" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" /><text x="280" y="75.8" font-size="10.5" font-weight="700" fill="#4c5770" text-anchor="middle">VS</text><line x1="16" y1="88" x2="544" y2="88" stroke="#d8d6ef" stroke-width="1.5" /><line x1="280" y1="88" x2="280" y2="186" stroke="#d8d6ef" stroke-width="1.5" /><text x="30" y="106" font-size="10.5" fill="#4c5770">概率越小，信息量越大</text><text x="300" y="106" font-size="10.5" fill="#4c5770">衡量两个分布差多远</text><text x="30" y="130" font-size="10.5" fill="#4c5770">熵是平均意外程度</text><text x="300" y="130" font-size="10.5" fill="#4c5770">交叉熵 = 熵 + KL 散度</text><text x="30" y="154" font-size="10.5" fill="#4c5770">底数决定单位：比特或奈特</text><text x="300" y="154" font-size="10.5" fill="#4c5770">分类损失的常用写法</text><text x="30" y="178" font-size="10.5" fill="#4c5770">无损压缩压不到熵以下</text><text x="300" y="178" font-size="10.5" fill="#4c5770">奈特换比特要乘 ln2</text><rect x="16" y="194" width="528" height="26" rx="9" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" /><text x="280" y="211" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">log 取自然对数时单位是奈特，换比特要乘 ln2 换算</text>
-  <text x="16" y="238" font-size="10.5" fill="#7c879d">10 类均匀瞎猜：log₂10 ≈ 3.32 比特，换自然对数是 2.30 奈特</text>
+  <rect x="14" y="52" width="532" height="140" rx="12" fill="#ffffff" stroke="#d8d6ef" stroke-width="1.5" />
+  <text x="28" y="78" font-size="12.5" font-weight="700" fill="#36307d">信息熵</text>
+  <text x="296" y="78" font-size="12.5" font-weight="700" fill="#36307d">交叉熵</text>
+  <circle cx="280" cy="70" r="11" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
+  <text x="280" y="73.4" font-size="10.5" font-weight="700" fill="#4c5770" text-anchor="middle">VS</text>
+  <line x1="30" y1="90" x2="530" y2="90" stroke="#d8d6ef" stroke-width="1.5" />
+  <line x1="280" y1="97" x2="280" y2="181" stroke="#d8d6ef" stroke-width="1.5" />
+  <text x="28" y="112" font-size="10.5" fill="#4c5770">概率越小，信息量越大</text>
+  <text x="296" y="112" font-size="10.5" fill="#4c5770">衡量两个分布差多远</text>
+  <text x="28" y="135" font-size="10.5" fill="#4c5770">熵是平均意外程度</text>
+  <text x="296" y="135" font-size="10.5" fill="#4c5770">交叉熵 = 熵 + KL 散度</text>
+  <text x="28" y="158" font-size="10.5" fill="#4c5770">底数决定单位：比特或奈特</text>
+  <text x="296" y="158" font-size="10.5" fill="#4c5770">分类损失的常用写法</text>
+  <text x="28" y="181" font-size="10.5" fill="#4c5770">无损压缩压不到熵以下</text>
+  <text x="296" y="181" font-size="10.5" fill="#4c5770">奈特换比特要乘 ln2</text>
+  <rect x="16" y="196" width="528" height="26" rx="9" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
+  <text x="280" y="212.6" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">log 取自然对数时单位是奈特，换比特要乘 ln2 换算</text>
+  <text x="16" y="239" font-size="10.5" fill="#7c879d">10 类均匀瞎猜：log₂10 ≈ 3.32 比特，换自然对数是 2.30 奈特</text>
 </svg>

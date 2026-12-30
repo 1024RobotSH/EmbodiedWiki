@@ -1,12 +1,36 @@
 <svg viewBox="0 0 560 250" role="img" aria-label="直驱与减速器关节对比：直驱可反驱、力信号干净但电机重，减速关节转矩大但搅浑力信号" xmlns="http://www.w3.org/2000/svg" data-layout="columns">
-  <defs>
+<defs>
     <marker id="direct-drive-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
       <path d="M0 0 L10 5 L0 10 z" fill="#b8551f" />
     </marker>
   </defs>
-
   <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">直驱：电机轴直接带负载</text>
   <text x="16" y="45" font-size="10.5" fill="#7c879d">省掉减速器，也就省掉背隙与摩擦，代价是电机自己得多出力</text>
-<rect x="16" y="58" width="252" height="126" rx="12" fill="#f9f1ed" stroke="#efdace" stroke-width="1.5" /><text x="142" y="84" font-size="13" font-weight="700" fill="#7d3a15" text-anchor="middle">直驱</text><line x1="30" y1="94" x2="254" y2="94" stroke="#efdace" stroke-width="1.5" /><circle cx="34" cy="108.2" r="2.5" fill="#b8551f" /><text x="44" y="112" font-size="10.5" fill="#4c5770">电机转矩即输出转矩</text><circle cx="34" cy="128.2" r="2.5" fill="#b8551f" /><text x="44" y="132" font-size="10.5" fill="#4c5770">力矩与电流几乎一一对应</text><circle cx="34" cy="148.2" r="2.5" fill="#b8551f" /><text x="44" y="152" font-size="10.5" fill="#4c5770">可反向驱动，力控直接</text><circle cx="34" cy="168.2" r="2.5" fill="#b8551f" /><text x="44" y="172" font-size="10.5" fill="#4c5770">电机又大又重又贵</text><rect x="292" y="58" width="252" height="126" rx="12" fill="#f9f1ed" stroke="#efdace" stroke-width="1.5" /><text x="418" y="84" font-size="13" font-weight="700" fill="#7d3a15" text-anchor="middle">减速器关节</text><line x1="306" y1="94" x2="530" y2="94" stroke="#efdace" stroke-width="1.5" /><circle cx="310" cy="108.2" r="2.5" fill="#b8551f" /><text x="320" y="112" font-size="10.5" fill="#4c5770">小电机配几十倍减速</text><circle cx="310" cy="128.2" r="2.5" fill="#b8551f" /><text x="320" y="132" font-size="10.5" fill="#4c5770">输出转矩大、体积小</text><circle cx="310" cy="148.2" r="2.5" fill="#b8551f" /><text x="320" y="152" font-size="10.5" fill="#4c5770">背隙摩擦搅浑力信号</text><circle cx="310" cy="168.2" r="2.5" fill="#b8551f" /><text x="320" y="172" font-size="10.5" fill="#4c5770">反向驱动困难</text><circle cx="280" cy="121" r="11" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" /><text x="280" y="124.6" font-size="10.5" font-weight="700" fill="#4c5770" text-anchor="middle">VS</text><rect x="16" y="194" width="528" height="26" rx="9" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" /><text x="280" y="211" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">多数「直驱关节」其实是减速比 5~10 的准直驱</text>
-  <text x="16" y="238" font-size="10.5" fill="#7c879d">腿式机器人落地要吸冲击，通道越短，力信号越干净</text>
+  <rect x="14" y="52" width="240" height="136" rx="12" fill="#f9f1ed" stroke="#efdace" stroke-width="1.5" />
+  <text x="134" y="78" font-size="13" font-weight="700" fill="#7d3a15" text-anchor="middle">直驱</text>
+  <line x1="28" y1="89" x2="240" y2="89" stroke="#efdace" stroke-width="1.5" />
+  <circle cx="32" cy="103.4" r="2.8" fill="#b8551f" />
+  <text x="43" y="107" font-size="10.5" fill="#4c5770">电机转矩即输出转矩</text>
+  <circle cx="32" cy="126.4" r="2.8" fill="#b8551f" />
+  <text x="43" y="130" font-size="10.5" fill="#4c5770">力矩与电流几乎一一对应</text>
+  <circle cx="32" cy="149.4" r="2.8" fill="#b8551f" />
+  <text x="43" y="153" font-size="10.5" fill="#4c5770">可反向驱动，力控直接</text>
+  <circle cx="32" cy="172.4" r="2.8" fill="#b8551f" />
+  <text x="43" y="176" font-size="10.5" fill="#4c5770">电机又大又重又贵</text>
+  <rect x="306" y="52" width="240" height="136" rx="12" fill="#f9f1ed" stroke="#efdace" stroke-width="1.5" />
+  <text x="426" y="78" font-size="13" font-weight="700" fill="#7d3a15" text-anchor="middle">减速器关节</text>
+  <line x1="320" y1="89" x2="532" y2="89" stroke="#efdace" stroke-width="1.5" />
+  <circle cx="324" cy="103.4" r="2.8" fill="#b8551f" />
+  <text x="335" y="107" font-size="10.5" fill="#4c5770">小电机配几十倍减速</text>
+  <circle cx="324" cy="126.4" r="2.8" fill="#b8551f" />
+  <text x="335" y="130" font-size="10.5" fill="#4c5770">输出转矩大、体积小</text>
+  <circle cx="324" cy="149.4" r="2.8" fill="#b8551f" />
+  <text x="335" y="153" font-size="10.5" fill="#4c5770">背隙摩擦搅浑力信号</text>
+  <circle cx="324" cy="172.4" r="2.8" fill="#b8551f" />
+  <text x="335" y="176" font-size="10.5" fill="#4c5770">反向驱动困难</text>
+  <circle cx="280" cy="120" r="14" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
+  <text x="280" y="123.8" font-size="11" font-weight="700" fill="#4c5770" text-anchor="middle">VS</text>
+  <rect x="16" y="196" width="528" height="26" rx="9" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
+  <text x="280" y="212.6" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">多数「直驱关节」其实是减速比 5~10 的准直驱</text>
+  <text x="16" y="239" font-size="10.5" fill="#7c879d">腿式机器人落地要吸冲击，通道越短，力信号越干净</text>
 </svg>

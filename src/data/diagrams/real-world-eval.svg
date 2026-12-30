@@ -1,14 +1,36 @@
 <svg viewBox="0 0 560 250" role="img" aria-label="仿真评测与真机评测对比：仿真快而可复现，真机可信但昂贵" xmlns="http://www.w3.org/2000/svg" data-layout="columns">
-  <defs>
+<defs>
     <marker id="arr-7tgx0l" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
       <path d="M0 0 L10 5 L0 10 z" fill="#2f5fd0" />
     </marker>
   </defs>
   <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">仿真评测与真机评测：互补不是替代</text>
   <text x="16" y="45" font-size="10.5" fill="#7c879d">仿真负责快速筛选，真机负责最终签字</text>
-  <rect x="16" y="58" width="252" height="126" rx="12" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><text x="142" y="84" font-size="13" font-weight="700" fill="#1e3a8a" text-anchor="middle">仿真评测</text><line x1="30" y1="94" x2="254" y2="94" stroke="#d3dfff" stroke-width="1.5" /><circle cx="34" cy="108.2" r="2.5" fill="#2f5fd0" /><text x="44" y="112" font-size="10.5" fill="#4c5770">跑得快，可大规模重复</text><circle cx="34" cy="128.2" r="2.5" fill="#2f5fd0" /><text x="44" y="132" font-size="10.5" fill="#4c5770">版本与随机种子可复现</text><circle cx="34" cy="148.2" r="2.5" fill="#2f5fd0" /><text x="44" y="152" font-size="10.5" fill="#4c5770">存在现实差距，分数偏高</text><circle cx="34" cy="168.2" r="2.5" fill="#2f5fd0" /><text x="44" y="172" font-size="10.5" fill="#4c5770">适合前期筛选与消融</text>
-  <rect x="292" y="58" width="252" height="126" rx="12" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><text x="418" y="84" font-size="13" font-weight="700" fill="#1e3a8a" text-anchor="middle">真机评测</text><line x1="306" y1="94" x2="530" y2="94" stroke="#d3dfff" stroke-width="1.5" /><circle cx="310" cy="108.2" r="2.5" fill="#2f5fd0" /><text x="320" y="112" font-size="10.5" fill="#4c5770">结果最可信，成本最高</text><circle cx="310" cy="128.2" r="2.5" fill="#2f5fd0" /><text x="320" y="132" font-size="10.5" fill="#4c5770">每任务至少 20 次独立试验</text><circle cx="310" cy="148.2" r="2.5" fill="#2f5fd0" /><text x="320" y="152" font-size="10.5" fill="#4c5770">连续跑要防标定漂移</text><circle cx="310" cy="168.2" r="2.5" fill="#2f5fd0" /><text x="320" y="172" font-size="10.5" fill="#4c5770">记录失败类型与干预次数</text>
-  <circle cx="280" cy="121" r="11" fill="#fffdf9" stroke="#d3dfff" stroke-width="1.5" /><text x="280" y="124.6" font-size="10.5" font-weight="700" fill="#1e3a8a" text-anchor="middle">VS</text>
-  <rect x="16" y="194" width="528" height="26" rx="9" fill="#f7f9ff" stroke="#d3dfff" stroke-width="1.5" /><text x="280" y="211" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">先仿真筛选，再真机验证：每任务 20 到 50 次，公开全部结果</text>
-  <text x="16" y="238" font-size="10.5" fill="#7c879d">只拿最好的一次当结论，是评测里最常见的自欺欺人</text>
+  <rect x="14" y="52" width="240" height="136" rx="12" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" />
+  <text x="134" y="78" font-size="13" font-weight="700" fill="#1e3a8a" text-anchor="middle">仿真评测</text>
+  <line x1="28" y1="89" x2="240" y2="89" stroke="#d3dfff" stroke-width="1.5" />
+  <circle cx="32" cy="103.4" r="2.8" fill="#2f5fd0" />
+  <text x="43" y="107" font-size="10.5" fill="#4c5770">跑得快，可大规模重复</text>
+  <circle cx="32" cy="126.4" r="2.8" fill="#2f5fd0" />
+  <text x="43" y="130" font-size="10.5" fill="#4c5770">版本与随机种子可复现</text>
+  <circle cx="32" cy="149.4" r="2.8" fill="#2f5fd0" />
+  <text x="43" y="153" font-size="10.5" fill="#4c5770">存在现实差距，分数偏高</text>
+  <circle cx="32" cy="172.4" r="2.8" fill="#2f5fd0" />
+  <text x="43" y="176" font-size="10.5" fill="#4c5770">适合前期筛选与消融</text>
+  <rect x="306" y="52" width="240" height="136" rx="12" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" />
+  <text x="426" y="78" font-size="13" font-weight="700" fill="#1e3a8a" text-anchor="middle">真机评测</text>
+  <line x1="320" y1="89" x2="532" y2="89" stroke="#d3dfff" stroke-width="1.5" />
+  <circle cx="324" cy="103.4" r="2.8" fill="#2f5fd0" />
+  <text x="335" y="107" font-size="10.5" fill="#4c5770">结果最可信，成本最高</text>
+  <circle cx="324" cy="126.4" r="2.8" fill="#2f5fd0" />
+  <text x="335" y="130" font-size="10.5" fill="#4c5770">每任务至少 20 次独立试验</text>
+  <circle cx="324" cy="149.4" r="2.8" fill="#2f5fd0" />
+  <text x="335" y="153" font-size="10.5" fill="#4c5770">连续跑要防标定漂移</text>
+  <circle cx="324" cy="172.4" r="2.8" fill="#2f5fd0" />
+  <text x="335" y="176" font-size="10.5" fill="#4c5770">记录失败类型与干预次数</text>
+  <circle cx="280" cy="120" r="14" fill="#fffdf9" stroke="#d3dfff" stroke-width="1.5" />
+  <text x="280" y="123.8" font-size="11" font-weight="700" fill="#1e3a8a" text-anchor="middle">VS</text>
+  <rect x="16" y="196" width="528" height="26" rx="9" fill="#f7f9ff" stroke="#d3dfff" stroke-width="1.5" />
+  <text x="280" y="212.6" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">先仿真筛选，再真机验证：每任务 20 到 50 次，公开全部结果</text>
+  <text x="16" y="239" font-size="10.5" fill="#7c879d">只拿最好的一次当结论，是评测里最常见的自欺欺人</text>
 </svg>

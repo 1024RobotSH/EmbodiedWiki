@@ -1,14 +1,36 @@
 <svg viewBox="0 0 560 250" role="img" aria-label="共享自主分工对比：人负责目标与偏好，机器人负责精度与安全" xmlns="http://www.w3.org/2000/svg" data-layout="columns">
-  <defs>
+<defs>
     <marker id="arr-gniynt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
       <path d="M0 0 L10 5 L0 10 z" fill="#b0426f" />
     </marker>
   </defs>
   <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">共享自主：人管目标，机器管精度</text>
   <text x="16" y="45" font-size="10.5" fill="#7c879d">权力按场景动态分配，而不是非此即彼</text>
-  <rect x="16" y="58" width="252" height="126" rx="12" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><text x="142" y="84" font-size="13" font-weight="700" fill="#7a2a4d" text-anchor="middle">人负责</text><line x1="30" y1="94" x2="254" y2="94" stroke="#f3d2e1" stroke-width="1.5" /><circle cx="34" cy="108.2" r="2.5" fill="#b0426f" /><text x="44" y="112" font-size="10.5" fill="#4c5770">决定去哪、拿什么</text><circle cx="34" cy="128.2" r="2.5" fill="#b0426f" /><text x="44" y="132" font-size="10.5" fill="#4c5770">提供目标与偏好</text><circle cx="34" cy="148.2" r="2.5" fill="#b0426f" /><text x="44" y="152" font-size="10.5" fill="#4c5770">随时可以打断接管</text><circle cx="34" cy="168.2" r="2.5" fill="#b0426f" /><text x="44" y="172" font-size="10.5" fill="#4c5770">保留掌控感与参与感</text>
-  <rect x="292" y="58" width="252" height="126" rx="12" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><text x="418" y="84" font-size="13" font-weight="700" fill="#7a2a4d" text-anchor="middle">机器人负责</text><line x1="306" y1="94" x2="530" y2="94" stroke="#f3d2e1" stroke-width="1.5" /><circle cx="310" cy="108.2" r="2.5" fill="#b0426f" /><text x="320" y="112" font-size="10.5" fill="#4c5770">修正抖动与粗略输入</text><circle cx="310" cy="128.2" r="2.5" fill="#b0426f" /><text x="320" y="132" font-size="10.5" fill="#4c5770">避障、限速与精细对准</text><circle cx="310" cy="148.2" r="2.5" fill="#b0426f" /><text x="320" y="152" font-size="10.5" fill="#4c5770">风险高时临时接管</text><circle cx="310" cy="168.2" r="2.5" fill="#b0426f" /><text x="320" y="172" font-size="10.5" fill="#4c5770">事后把控制权交还</text>
-  <circle cx="280" cy="121" r="11" fill="#fffdf9" stroke="#f3d2e1" stroke-width="1.5" /><text x="280" y="124.6" font-size="10.5" font-weight="700" fill="#7a2a4d" text-anchor="middle">VS</text>
-  <rect x="16" y="194" width="528" height="26" rx="9" fill="#fff8fb" stroke="#f3d2e1" stroke-width="1.5" /><text x="280" y="211" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">控制权切换太频繁，用户会觉得机器在抢方向盘</text>
-  <text x="16" y="238" font-size="10.5" fill="#7c879d">只优化成功率不看控制感，辅助过强反而让人放弃参与</text>
+  <rect x="14" y="52" width="240" height="136" rx="12" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" />
+  <text x="134" y="78" font-size="13" font-weight="700" fill="#7a2a4d" text-anchor="middle">人负责</text>
+  <line x1="28" y1="89" x2="240" y2="89" stroke="#f3d2e1" stroke-width="1.5" />
+  <circle cx="32" cy="103.4" r="2.8" fill="#b0426f" />
+  <text x="43" y="107" font-size="10.5" fill="#4c5770">决定去哪、拿什么</text>
+  <circle cx="32" cy="126.4" r="2.8" fill="#b0426f" />
+  <text x="43" y="130" font-size="10.5" fill="#4c5770">提供目标与偏好</text>
+  <circle cx="32" cy="149.4" r="2.8" fill="#b0426f" />
+  <text x="43" y="153" font-size="10.5" fill="#4c5770">随时可以打断接管</text>
+  <circle cx="32" cy="172.4" r="2.8" fill="#b0426f" />
+  <text x="43" y="176" font-size="10.5" fill="#4c5770">保留掌控感与参与感</text>
+  <rect x="306" y="52" width="240" height="136" rx="12" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" />
+  <text x="426" y="78" font-size="13" font-weight="700" fill="#7a2a4d" text-anchor="middle">机器人负责</text>
+  <line x1="320" y1="89" x2="532" y2="89" stroke="#f3d2e1" stroke-width="1.5" />
+  <circle cx="324" cy="103.4" r="2.8" fill="#b0426f" />
+  <text x="335" y="107" font-size="10.5" fill="#4c5770">修正抖动与粗略输入</text>
+  <circle cx="324" cy="126.4" r="2.8" fill="#b0426f" />
+  <text x="335" y="130" font-size="10.5" fill="#4c5770">避障、限速与精细对准</text>
+  <circle cx="324" cy="149.4" r="2.8" fill="#b0426f" />
+  <text x="335" y="153" font-size="10.5" fill="#4c5770">风险高时临时接管</text>
+  <circle cx="324" cy="172.4" r="2.8" fill="#b0426f" />
+  <text x="335" y="176" font-size="10.5" fill="#4c5770">事后把控制权交还</text>
+  <circle cx="280" cy="120" r="14" fill="#fffdf9" stroke="#f3d2e1" stroke-width="1.5" />
+  <text x="280" y="123.8" font-size="11" font-weight="700" fill="#7a2a4d" text-anchor="middle">VS</text>
+  <rect x="16" y="196" width="528" height="26" rx="9" fill="#fff8fb" stroke="#f3d2e1" stroke-width="1.5" />
+  <text x="280" y="212.6" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">控制权切换太频繁，用户会觉得机器在抢方向盘</text>
+  <text x="16" y="239" font-size="10.5" fill="#7c879d">只优化成功率不看控制感，辅助过强反而让人放弃参与</text>
 </svg>
