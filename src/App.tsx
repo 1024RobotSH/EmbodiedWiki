@@ -489,7 +489,9 @@ function HomePage() {
   const recommendedItems = recommended
     .map((id) => items.find((item) => item.id === id))
     .filter((item): item is KnowledgeItem => Boolean(item?.published))
-  const publishedCount = items.filter((item) => item.published).length
+  const beginnerCount = items.filter(
+    (item) => item.published && item.difficulty === 'beginner',
+  ).length
   const navigate = useNavigate()
   const [query, setQuery] = useState('')
 
@@ -514,7 +516,7 @@ function HomePage() {
             type="search"
             value={query}
             onChange={(event) => setQuery(event.target.value)}
-            placeholder="搜索知识点，例如：PID、VLA、SLAM"
+            placeholder="搜索知识点、术语或缩写…"
             aria-label="搜索知识"
           />
           <button className="btn btn-primary" type="submit">
@@ -523,7 +525,7 @@ function HomePage() {
         </form>
         <div className="hero-quick">
           <strong>热门搜索：</strong>
-          {['PID', 'VLA', 'SLAM', 'ROS 2', '相机距离'].map((term) => (
+          {['PID', 'VLA', 'SLAM', 'ROS 2', 'MuJoCo'].map((term) => (
             <button
               key={term}
               type="button"
@@ -550,7 +552,7 @@ function HomePage() {
         <div className="hero-stats">
           <Stat value={categories.length} label="知识领域" />
           <Stat value={items.length} label="核心知识点" />
-          <Stat value={publishedCount} label="已发布文章" />
+          <Stat value={beginnerCount} label="入门文章" />
         </div>
         </div>
         <HeroVisual items={items} categories={categories} />

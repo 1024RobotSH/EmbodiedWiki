@@ -53,32 +53,32 @@ export default function HeroVisual({ items, categories }: HeroVisualProps) {
         </defs>
 
         <g fontSize="12" fontWeight="500" fill="#161d2e">
-          <text x="18" y="16" fontSize="11" fill="#4558e8" fontWeight="500">
+          <text x="18" y="16" fontSize="12" fill="#4558e8" fontWeight="600">
             感知 · Perception
           </text>
           <rect x="18" y="26" width="118" height="40" rx="12" fill="url(#hero-node)" stroke="#c9d4f5" />
           <circle cx="40" cy="46" r="8" fill="none" stroke="#4558e8" strokeWidth="2" />
           <circle cx="40" cy="46" r="3" fill="#4558e8" />
           <text x="56" y="43">相机</text>
-          <text x="56" y="57" fontSize="10" fill="#7c879d" fontWeight="400">
+          <text x="56" y="57" fontSize="11" fill="#5f6c85" fontWeight="400">
             Camera
           </text>
           <rect x="18" y="80" width="118" height="40" rx="12" fill="url(#hero-node)" stroke="#c9d4f5" />
           <path d="M34 108 l6-14 6 14" fill="none" stroke="#4558e8" strokeWidth="2" strokeLinejoin="round" />
           <text x="56" y="97">LiDAR</text>
-          <text x="56" y="111" fontSize="10" fill="#7c879d" fontWeight="400">
+          <text x="56" y="111" fontSize="11" fill="#5f6c85" fontWeight="400">
             激光雷达
           </text>
           <rect x="18" y="134" width="118" height="40" rx="12" fill="url(#hero-node)" stroke="#c9d4f5" />
           <rect x="32" y="146" width="16" height="16" rx="4" fill="none" stroke="#4558e8" strokeWidth="2" />
           <text x="56" y="151">IMU</text>
-          <text x="56" y="165" fontSize="10" fill="#7c879d" fontWeight="400">
+          <text x="56" y="165" fontSize="11" fill="#5f6c85" fontWeight="400">
             惯性测量
           </text>
         </g>
 
         <g>
-          <text x="270" y="16" fontSize="11" fill="#4558e8" fontWeight="500" textAnchor="middle">
+          <text x="270" y="16" fontSize="12" fill="#4558e8" fontWeight="600" textAnchor="middle">
             决策 · Planning
           </text>
           <rect x="180" y="40" width="180" height="120" rx="16" fill="url(#hero-node)" stroke="#c9d4f5" />
@@ -94,13 +94,13 @@ export default function HeroVisual({ items, categories }: HeroVisualProps) {
           <text x="270" y="120" fontSize="13" fontWeight="700" fill="#161d2e" textAnchor="middle">
             大模型 · 规划
           </text>
-          <text x="270" y="138" fontSize="10" fill="#7c879d" textAnchor="middle">
+          <text x="270" y="138" fontSize="11" fill="#5f6c85" textAnchor="middle">
             VLA / MPC / 路径搜索
           </text>
         </g>
 
         <g>
-          <text x="470" y="16" fontSize="11" fill="#4558e8" fontWeight="500" textAnchor="middle">
+          <text x="470" y="16" fontSize="12" fill="#4558e8" fontWeight="600" textAnchor="middle">
             执行 · Action
           </text>
           <rect x="404" y="40" width="132" height="120" rx="16" fill="url(#hero-node)" stroke="#c9d4f5" />
@@ -136,7 +136,7 @@ export default function HeroVisual({ items, categories }: HeroVisualProps) {
           strokeDasharray="3 5"
           markerEnd="url(#hero-arrow)"
         />
-        <text x="278" y="222" fontSize="10" fontWeight="600" fill="#8b7cc4" textAnchor="middle">
+        <text x="278" y="222" fontSize="11" fontWeight="700" fill="#6b5cb5" textAnchor="middle">
           状态反馈 · 闭环
         </text>
       </svg>

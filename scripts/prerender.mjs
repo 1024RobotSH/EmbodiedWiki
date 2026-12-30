@@ -227,7 +227,7 @@ function homeStaticHtml() {
 <div class="hero-stats">
 <div class="stat"><strong>${categories.length}</strong><span>知识领域</span></div>
 <div class="stat"><strong>${catalog.length}</strong><span>核心知识点</span></div>
-<div class="stat"><strong>${published.length}</strong><span>已发布文章</span></div>
+<div class="stat"><strong>${catalog.filter((item) => item.published && item.difficulty === 'beginner').length}</strong><span>入门文章</span></div>
 </div>
 </div>
 </div>
