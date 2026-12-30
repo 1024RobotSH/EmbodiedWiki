@@ -50,7 +50,9 @@ sources:
 
 LoRA 不动原权重 $W$，只学一个低秩增量：
 
-$$ W' = W + \frac{\alpha}{r} B A $$
+$$
+W' = W + \frac{\alpha}{r} B A
+$$
 
 - **B、A**：形状分别是 $d\times r$ 和 $r\times k$ 的小矩阵，$r$ 远小于原矩阵的尺寸
 - **可训练参数**：只有 A 与 B，通常不到原模型的百分之一

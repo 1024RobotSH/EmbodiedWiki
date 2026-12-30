@@ -54,11 +54,15 @@ sources:
 
 线性高斯系统，用状态方程与观测方程描述：
 
-$$\mathbf{x}_k = \mathbf{A}\mathbf{x}_{k-1} + \mathbf{B}\mathbf{u}_{k-1} + \mathbf{w}, \qquad \mathbf{z}_k = \mathbf{H}\mathbf{x}_k + \mathbf{v}$$
+$$
+\mathbf{x}_k = \mathbf{A}\mathbf{x}_{k-1} + \mathbf{B}\mathbf{u}_{k-1} + \mathbf{w}, \qquad \mathbf{z}_k = \mathbf{H}\mathbf{x}_k + \mathbf{v}
+$$
 
 其中 $\mathbf{x}$ 为状态，$\mathbf{u}$ 为控制输入，$\mathbf{z}$ 为测量，$\mathbf{w}$ 与 $\mathbf{v}$ 分别为过程噪声与测量噪声，通常假设为零均值高斯分布。校正时使用的卡尔曼增益为：
 
-$$\mathbf{K} = \mathbf{P}\mathbf{H}^{\top}\left(\mathbf{H}\mathbf{P}\mathbf{H}^{\top} + \mathbf{R}\right)^{-1}$$
+$$
+\mathbf{K} = \mathbf{P}\mathbf{H}^{\top}\left(\mathbf{H}\mathbf{P}\mathbf{H}^{\top} + \mathbf{R}\right)^{-1}
+$$
 
 其中 $\mathbf{P}$ 为预测协方差，$\mathbf{H}$ 把状态映射到测量空间，$\mathbf{R}$ 为测量噪声协方差。增益大表示更相信测量，小表示更相信模型。
 

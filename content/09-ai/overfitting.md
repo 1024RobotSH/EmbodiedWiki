@@ -50,7 +50,9 @@ sources:
 
 泛化（Generalization）误差大致能拆成三块：
 
-$$ E_{test} = \text{bias}^2 + \text{variance} + \text{noise} $$
+$$
+E_{test} = \text{bias}^2 + \text{variance} + \text{noise}
+$$
 
 - **偏差**：模型表达能力不足带来的系统性误差
 - **方差**：对训练样本扰动有多敏感，过拟合时由它主导

@@ -53,11 +53,15 @@ sources:
 
 六维力/力矩传感器通常用应变片搭成多组电桥，贴在弹性体的梁上。梁一受力，各桥路的输出就变。方向不同的载荷，引起的应变组合也不同，所以你读到的从来不是力本身，而是一组应变读数，最后靠解耦矩阵还原：
 
-$$\hat{\mathbf{w}} = C\,\varepsilon + \mathbf{b}(T)$$
+$$
+\hat{\mathbf{w}} = C\,\varepsilon + \mathbf{b}(T)
+$$
 
 其中 $\varepsilon$ 为各桥路的应变读数向量，$\mathbf{w}$ 为六维力旋量，$C$ 为标定得到的解耦矩阵，$\mathbf{b}(T)$ 为随温度变化的零点偏置。力旋量写作
 
-$$\mathbf{w} = \begin{bmatrix} f_x & f_y & f_z & \tau_x & \tau_y & \tau_z \end{bmatrix}^{\mathsf{T}}$$
+$$
+\mathbf{w} = \begin{bmatrix} f_x & f_y & f_z & \tau_x & \tau_y & \tau_z \end{bmatrix}^{\mathsf{T}}
+$$
 
 其中 $f$ 为力分量，$\tau$ 为力矩分量，描述末端与环境交换的广义力。六个数，够描述一次接触了。
 

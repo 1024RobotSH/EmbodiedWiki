@@ -55,11 +55,15 @@ Transformer 换了动作：每个词一次性朝全句所有词看一遍，算�
 - **多头**：并行跑多组注意力，各有各的投影，分别盯指代、语法、局部搭配这类不同关系，最后拼回原来的长度。
 - **前馈与残差**：每层还带前馈网络、残差连接和归一化，几十层也训得下去。
 
-$$\mathrm{Attention}(Q,K,V)=\mathrm{softmax}\!\left(\frac{QK^{\top}}{\sqrt{d_k}}\right)V$$
+$$
+\mathrm{Attention}(Q,K,V)=\mathrm{softmax}\!\left(\frac{QK^{\top}}{\sqrt{d_k}}\right)V
+$$
 
 这里 $Q$、$K$、$V$ 分别是查询、键、值矩阵，$d_k$ 是键向量的长度。除以 $\sqrt{d_k}$ 是给点积做缩放。这一步不能省。数值一大，softmax 就被推进饱和区，梯度几乎归零，训练直接卡死。多头版本把三组矩阵各自投影到多个低维子空间分别计算，再拼接回输出：
 
-$$\mathrm{MultiHead}(Q,K,V)=\mathrm{Concat}(\mathrm{head}_1,\dots,\mathrm{head}_h)W^{O}$$
+$$
+\mathrm{MultiHead}(Q,K,V)=\mathrm{Concat}(\mathrm{head}_1,\dots,\mathrm{head}_h)W^{O}
+$$
 
 全局建模能力没丢。不同头还能分工，训练也更稳。
 

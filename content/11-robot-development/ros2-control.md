@@ -53,7 +53,9 @@ ros2_control 插一层。**硬件接口（Hardware Interface）**把关节的读
 
 控制器和硬件之间只通过接口说话。一个周期的读写就三步。
 
-$$ \tau_k = K_p\left(q^{d}_k - q_k\right) + \tau^{ff}_k $$
+$$
+\tau_k = K_p\left(q^{d}_k - q_k\right) + \tau^{ff}_k
+$$
 
 - **q^d、q**：来自控制器的目标位置与来自硬件的实测位置
 - **τ_ff**：前馈力矩，提升跟踪精度

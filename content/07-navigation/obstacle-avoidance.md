@@ -57,7 +57,9 @@ sources:
 
 举个具体例子，动态窗口法（Dynamic Window Approach，DWA）。控制周期 50 毫秒，每拍在速度空间里采 100 条左右的候选轨迹，每条往前推演一小段，再按加权评分挑最优。挑哪条，全看分数。
 
-$$ J = \alpha \cdot \text{朝向目标} + \beta \cdot \text{离障碍距离} + \gamma \cdot \text{速度} $$
+$$
+J = \alpha \cdot \text{朝向目标} + \beta \cdot \text{离障碍距离} + \gamma \cdot \text{速度}
+$$
 
 - **候选速度**：受电机能力与加速度限制的线速度、角速度组合
 - **前向仿真**：假设速度保持一小段时间，推算候选轨迹

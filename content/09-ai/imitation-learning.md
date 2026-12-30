@@ -54,7 +54,9 @@ sources:
 
 行为克隆把示教当作监督学习。要做的只是最小化下面这个目标：
 
-$$ \pi^{*} = \arg\min_{\pi} \mathbb{E}_{(o,a)\sim D}\Big[\,\big\|\pi(o) - a\big\|^2\,\Big] $$
+$$
+\pi^{*} = \arg\min_{\pi} \mathbb{E}_{(o,a)\sim D}\Big[\,\big\|\pi(o) - a\big\|^2\,\Big]
+$$
 
 - **D**：示教数据集，由观测 o 与专家动作 a 成对组成
 - **π**：待学习的策略，输入观测、输出动作

@@ -50,7 +50,9 @@ sources:
 
 域随机化把训练目标写成对随机环境的期望：
 
-$$ \min_{\theta} \; \mathbb{E}_{e \sim p(E)} \left[ \mathcal{L}\left(f_\theta; D_e\right) \right] $$
+$$
+\min_{\theta} \; \mathbb{E}_{e \sim p(E)} \left[ \mathcal{L}\left(f_\theta; D_e\right) \right]
+$$
 
 - **E**：随机化的环境分布，涵盖光照、材质、纹理、相机内外参、物理参数
 - **D_e**：在环境 e 下生成的合成数据集

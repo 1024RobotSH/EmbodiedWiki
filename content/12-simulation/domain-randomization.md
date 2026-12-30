@@ -46,7 +46,9 @@ sources:
 
 别把环境当成一组固定参数。换个看法，它是一个带参数的分布。训练时先采样一组参数，再在这组参数的世界里采轨迹、更新策略，目标是让期望回报最大。
 
-$$\max_{\pi}\ \mathbb{E}_{\xi\sim p(\xi)}\ \mathbb{E}_{\tau\sim\pi(\cdot\mid\xi)}\left[R(\tau)\right]$$
+$$
+\max_{\pi}\ \mathbb{E}_{\xi\sim p(\xi)}\ \mathbb{E}_{\tau\sim\pi(\cdot\mid\xi)}\left[R(\tau)\right]
+$$
 
 其中 $\xi$ 是随机化参数（如质量、摩擦、光照、延迟），$p(\xi)$ 是采样分布，$\tau$ 是轨迹，$R$ 为回报。同一套策略要在成千上万组参数下反复评估，仿真不够快就撑不住训练成本。
 

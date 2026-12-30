@@ -48,7 +48,9 @@ sources:
 
 把提示记作 $P$、输入记作 $x$，模型给出结果的概率是：
 
-$$ p(y \mid x, P) = \prod_{t} p\left(y_t \mid y_{1:t-1}, x, P\right) $$
+$$
+p(y \mid x, P) = \prod_{t} p\left(y_t \mid y_{1:t-1}, x, P\right)
+$$
 
 - **P**：提示文本，作为条件参与每个 token 的预测
 - **少样本**：在 P 里塞几个示例，用示例隐式定义输入输出映射

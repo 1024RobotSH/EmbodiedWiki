@@ -58,7 +58,9 @@ sources:
 
 伺服律的核心是把图像误差映射成速度指令：
 
-$$\mathbf{v}_c = -\lambda \, \mathbf{L}_s^{+} \left(\mathbf{s} - \mathbf{s}^{*}\right)$$
+$$
+\mathbf{v}_c = -\lambda \, \mathbf{L}_s^{+} \left(\mathbf{s} - \mathbf{s}^{*}\right)
+$$
 
 其中 $\mathbf{s}$ 为当前图像特征（点、线段、区域的矩等），$\mathbf{s}^{*}$ 为期望特征，$\mathbf{L}_s$ 为图像雅可比矩阵也称交互矩阵，描述特征对相机运动的敏感度，上标 $+$ 表示伪逆，$\lambda$ 为正的增益。
 

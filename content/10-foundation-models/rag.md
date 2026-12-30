@@ -53,11 +53,15 @@ sources:
 
 检索的核心是按向量相似度排序，常用余弦相似度：
 
-$$ \text{sim}(q, d) = \frac{\mathbf{q}\cdot\mathbf{d}}{\lVert \mathbf{q}\rVert\,\lVert \mathbf{d}\rVert} $$
+$$
+\text{sim}(q, d) = \frac{\mathbf{q}\cdot\mathbf{d}}{\lVert \mathbf{q}\rVert\,\lVert \mathbf{d}\rVert}
+$$
 
 其中 $\mathbf{q}$、$\mathbf{d}$ 分别是问题与文档片段的向量表示。生成可以看成对检索结果的加权利用：
 
-$$ p(y \mid x) = \sum_{d \in \text{TopK}} p(d \mid x)\, p(y \mid x, d) $$
+$$
+p(y \mid x) = \sum_{d \in \text{TopK}} p(d \mid x)\, p(y \mid x, d)
+$$
 
 答案由若干候选片段各自的可能性叠加而成。既然答案依赖召回的片段，出处就必须一并返回，方便人核对。召回结果互相矛盾时，模型该在回答里说明分歧，别随手挑一条当结论。
 

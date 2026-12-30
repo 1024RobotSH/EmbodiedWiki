@@ -57,7 +57,9 @@ sources:
 
 配准是重点。以迭代最近点（Iterative Closest Point，ICP）为代表，先给源点云每个点在目标点云里找最近点当对应，再解一个让对应距离平方和最小的刚体变换，迭代到残差收敛：
 
-$$R,\,t=\arg\min_{R\in SO(3),\,t}\ \sum_{i}\bigl\| R\,p_i + t - q_i \bigr\|^2$$
+$$
+R,\,t=\arg\min_{R\in SO(3),\,t}\ \sum_{i}\bigl\| R\,p_i + t - q_i \bigr\|^2
+$$
 
 符号不多。$p_i$ 与 $q_i$ 为两帧中的对应点，$R$ 为旋转矩阵，$t$ 为平移向量，目标是让配准残差最小。
 

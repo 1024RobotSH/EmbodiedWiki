@@ -58,7 +58,9 @@ sources:
 
 栅格的概率更新常用对数几率形式累加：
 
-$$ l_t = l_{t-1} + \log\frac{p(z_t \mid m = 1)}{p(z_t \mid m = 0)} $$
+$$
+l_t = l_{t-1} + \log\frac{p(z_t \mid m = 1)}{p(z_t \mid m = 0)}
+$$
 
 - **m**：格子状态，1 表示被占据，0 表示空闲
 - **z_t**：第 t 帧的测量结果

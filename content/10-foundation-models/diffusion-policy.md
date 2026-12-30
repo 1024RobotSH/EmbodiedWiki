@@ -54,7 +54,9 @@ sources:
 
 推理时从随机噪声出发，按学到的方向一步步去噪，得到一条可执行的动作序列；执行其中前几步，然后重新规划。观测一般不只看当前这一帧，而是把最近几帧图像堆成序列，让动作依着一段历史走。遮挡、短暂丢失目标的时候，差别就出来了。
 
-$$\mathcal{L}=\mathbb{E}\left[\left\lVert\epsilon-\epsilon_\theta(a_t,\,o,\,t)\right\rVert^{2}\right]$$
+$$
+\mathcal{L}=\mathbb{E}\left[\left\lVert\epsilon-\epsilon_\theta(a_t,\,o,\,t)\right\rVert^{2}\right]
+$$
 
 其中 $\epsilon$ 是真实加进去的噪声，$\epsilon_\theta$ 是网络在步数 $t$ 与观测 $o$ 条件下给出的预测值，训练目标就是让两者尽量贴近。学会预测噪声之后，把它从带噪动作里逐步减掉，等价于沿着数据分布的高密度区域，走回一条示范附近的轨迹。这也解释了它为什么能表示多峰分布：不同的噪声起点收敛到不同的合理做法，而不是被平均成一条。
 

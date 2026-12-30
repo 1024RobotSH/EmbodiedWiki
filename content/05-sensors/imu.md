@@ -55,13 +55,17 @@ sources:
 
 IMU 每个轴吐出来的都是带误差的角速度和比力。工程上写成这样：
 
-$$\tilde{\omega} = \omega + b_g + n_g, \qquad \tilde{a} = R^{\mathsf{T}}(a - g) + b_a + n_a$$
+$$
+\tilde{\omega} = \omega + b_g + n_g, \qquad \tilde{a} = R^{\mathsf{T}}(a - g) + b_a + n_a
+$$
 
 符号不多。$\tilde{\omega}$、$\tilde{a}$ 是测量值，$\omega$、$a$ 是真值，$b$ 是**零偏**，$n$ 是白噪声，$R$ 是姿态旋转矩阵，$g$ 是重力向量。加速度计测的是比力，静止时读数等于重力反方向。光看这一条，俯仰和横滚就出来了。
 
 姿态靠角速度积分：
 
-$$\theta_k = \theta_{k-1} + \tilde{\omega}\,\Delta t$$
+$$
+\theta_k = \theta_{k-1} + \tilde{\omega}\,\Delta t
+$$
 
 零偏是最难缠的那个。它让积分结果每秒多偏 $b_g$ 弧度，静止几分钟就攒出几度。它还随温度漂：冷机刚上电和工作十分钟后，读数能差出一截。出厂标定只是起点，温度补偿和在线估计都得跟上。
 

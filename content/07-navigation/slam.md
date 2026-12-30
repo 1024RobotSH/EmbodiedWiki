@@ -48,7 +48,9 @@ SLAM 让你在完全陌生的楼里一边摸清自己在哪、一边画下这栋
 
 SLAM 把定位与建图写成一个联合状态估计问题。设 $\mathbf{x}_{t}$ 为 $t$ 时刻的位姿，$\mathbf{m}$ 为地图，$\mathbf{u}_{t}$ 为控制量或里程计增量，$\mathbf{z}_{t}$ 为观测，观测模型为
 
-$$\mathbf{z}_{t} = h(\mathbf{x}_{t}, \mathbf{m}) + \mathbf{v}_{t}$$
+$$
+\mathbf{z}_{t} = h(\mathbf{x}_{t}, \mathbf{m}) + \mathbf{v}_{t}
+$$
 
 其中 $h$ 由位姿与地图预测应有的观测，$\mathbf{v}_{t}$ 为观测噪声。要求的是后验分布 $p(\mathbf{x}_{1:t}, \mathbf{m} \mid \mathbf{z}_{1:t}, \mathbf{u}_{1:t})$，也就是"给定全部观测和运动信息，轨迹和地图长什么样"。工程上通常拆成四块：
 

@@ -56,7 +56,9 @@ sources:
 
 亮度恒定假设给出光流约束方程：
 
-$$\frac{\partial I}{\partial x} u + \frac{\partial I}{\partial y} v + \frac{\partial I}{\partial t} = 0$$
+$$
+\frac{\partial I}{\partial x} u + \frac{\partial I}{\partial y} v + \frac{\partial I}{\partial t} = 0
+$$
 
 其中 $I$ 是图像亮度。$u$、$v$ 是待求的像素速度分量，三个偏导用相邻帧差分估。
 

@@ -53,7 +53,9 @@ sources:
 
 边框质量用交并比（IoU，Intersection over Union）衡量，即预测框与真值框的交集面积除以并集面积：
 
-$$\mathrm{IoU} = \frac{|B_p \cap B_g|}{|B_p \cup B_g|}$$
+$$
+\mathrm{IoU} = \frac{|B_p \cap B_g|}{|B_p \cup B_g|}
+$$
 
 其中 $B_p$ 为预测框，$B_g$ 为真值框；IoU 超过阈值（常见 0.5）才认为定位有效。训练时以锚框为基准，模型只回归相对锚框的偏移与缩放，比直接回归绝对坐标更容易收敛。同一目标常被多个锚框同时命中，于是用非极大值抑制（NMS，Non-Maximum Suppression）：按置信度排序，保留最高者，删掉与它 IoU 超过阈值的其余框，如此重复到框表清空。
 

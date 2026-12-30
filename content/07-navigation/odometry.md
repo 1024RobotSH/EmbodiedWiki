@@ -55,7 +55,9 @@ sources:
 
 以两轮差速底盘为例，一小段时间内左右轮转角增量为 $\Delta\phi_L$ 与 $\Delta\phi_R$：
 
-$$ \Delta s = \frac{r(\Delta\phi_L + \Delta\phi_R)}{2}, \qquad \Delta\theta = \frac{r(\Delta\phi_R - \Delta\phi_L)}{L} $$
+$$
+\Delta s = \frac{r(\Delta\phi_L + \Delta\phi_R)}{2}, \qquad \Delta\theta = \frac{r(\Delta\phi_R - \Delta\phi_L)}{L}
+$$
 
 - **r**：车轮半径；**L**：左右轮间距
 - **Δs**：车体前进距离；**Δθ**：航向角变化量
@@ -63,7 +65,9 @@ $$ \Delta s = \frac{r(\Delta\phi_L + \Delta\phi_R)}{2}, \qquad \Delta\theta = \f
 
 把 $\Delta s$ 沿中点航向分解再累加，新位姿就出来了：
 
-$$ x_t = x_{t-1} + \Delta s\cos\left(\theta_{t-1} + \tfrac{\Delta\theta}{2}\right), \qquad \theta_t = \theta_{t-1} + \Delta\theta $$
+$$
+x_t = x_{t-1} + \Delta s\cos\left(\theta_{t-1} + \tfrac{\Delta\theta}{2}\right), \qquad \theta_t = \theta_{t-1} + \Delta\theta
+$$
 
 一遍遍重复，就是航迹推算。整个过程没有外部参照，本质是一次开环积分：每一小段混进来的噪声，都会跟着后面所有位姿一起走，中途没人能发现它错了。
 

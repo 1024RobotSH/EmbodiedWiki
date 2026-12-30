@@ -58,11 +58,15 @@ LQR 把"好"折算成钱。状态偏离目标，罚；控制量用得太猛，�
 
 考虑线性系统与无限时域的二次代价函数（cost function）：
 
-$$J = \sum_{k=0}^{\infty}\left(\mathbf{x}_k^{\top}\mathbf{Q}\mathbf{x}_k + \mathbf{u}_k^{\top}\mathbf{R}\mathbf{u}_k\right)$$
+$$
+J = \sum_{k=0}^{\infty}\left(\mathbf{x}_k^{\top}\mathbf{Q}\mathbf{x}_k + \mathbf{u}_k^{\top}\mathbf{R}\mathbf{u}_k\right)
+$$
 
 其中 $\mathbf{Q}$ 为对称半正定的状态权重，$\mathbf{R}$ 为对称正定的控制权重。最优控制律是线性状态反馈 $\mathbf{u} = -\mathbf{K}\mathbf{x}$，增益由代数黎卡提方程的解给出：
 
-$$\mathbf{K} = \left(\mathbf{R} + \mathbf{B}^{\top}\mathbf{P}\mathbf{B}\right)^{-1}\mathbf{B}^{\top}\mathbf{P}\mathbf{A}$$
+$$
+\mathbf{K} = \left(\mathbf{R} + \mathbf{B}^{\top}\mathbf{P}\mathbf{B}\right)^{-1}\mathbf{B}^{\top}\mathbf{P}\mathbf{A}
+$$
 
 其中 $\mathbf{P}$ 为黎卡提方程的正定解。
 

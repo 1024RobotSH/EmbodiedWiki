@@ -54,7 +54,9 @@ sources:
 
 匹配可以写成一句话：在候选集里挑描述子距离最小的那个。
 
-$$j^{*} = \arg\min_{j} \left\| \mathbf{d}_i^{A} - \mathbf{d}_j^{B} \right\|$$
+$$
+j^{*} = \arg\min_{j} \left\| \mathbf{d}_i^{A} - \mathbf{d}_j^{B} \right\|
+$$
 
 其中 $\mathbf{d}$ 为描述子向量。SIFT（尺度不变特征变换，Scale-Invariant Feature Transform）输出浮点向量，比较时用欧氏距离；ORB（Oriented FAST and Rotated BRIEF）输出二进制串，比汉明距离，快得多。
 

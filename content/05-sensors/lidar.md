@@ -52,17 +52,23 @@ sources:
 
 采样点只需要三个量。距离、方位角、俯仰角。换算到直角坐标，就是它的三维位置：
 
-$$\begin{cases} x = d\cos\theta\cos\varphi \\ y = d\sin\theta\cos\varphi \\ z = d\sin\varphi \end{cases}$$
+$$
+\begin{cases} x = d\cos\theta\cos\varphi \\ y = d\sin\theta\cos\varphi \\ z = d\sin\varphi \end{cases}
+$$
 
 $d$ 是测距值，$\theta$ 是方位角，$\varphi$ 是俯仰角。距离由飞行时间给出：
 
-$$d = \frac{c\,\Delta t}{2}$$
+$$
+d = \frac{c\,\Delta t}{2}
+$$
 
 $c$ 是光速，$\Delta t$ 是发射到回波的往返时间。除二是因为光走了来回。
 
 点的疏密由角分辨率决定。设水平角分辨率为 $\Delta\theta$，相邻两点在距离 $d$ 处的间距近似为
 
-$$\Delta s \approx d\,\Delta\theta$$
+$$
+\Delta s \approx d\,\Delta\theta
+$$
 
 间距随距离线性涨。同一面墙，五米处的点比两米处稀一倍多；远处的行人身上可能只落三五个点，聚类时顺手就被当噪声擦掉。多线雷达是多组激光一起转，把点按圈组织成距离图像。定位时常用扫描匹配：当前帧跟地图或上一帧对齐，解出相对位姿，当作激光里程计的位姿增量。
 

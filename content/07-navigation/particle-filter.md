@@ -56,7 +56,9 @@ sources:
 
 粒子滤波用加权样本近似后验分布：
 
-$$p(\mathbf{x}_k \mid \mathbf{z}_{1:k}) \approx \sum_{i=1}^{N} w_k^{(i)} \, \delta\left(\mathbf{x}_k - \mathbf{x}_k^{(i)}\right)$$
+$$
+p(\mathbf{x}_k \mid \mathbf{z}_{1:k}) \approx \sum_{i=1}^{N} w_k^{(i)} \, \delta\left(\mathbf{x}_k - \mathbf{x}_k^{(i)}\right)
+$$
 
 其中 $N$ 为粒子数，$\mathbf{x}_k^{(i)}$ 为第 $i$ 个粒子，$w_k^{(i)}$ 为其归一化权重，$\delta$ 为狄拉克函数。一轮迭代包含四步：
 
@@ -68,9 +70,17 @@ $$p(\mathbf{x}_k \mid \mathbf{z}_{1:k}) \approx \sum_{i=1}^{N} w_k^{(i)} \, \del
 
 权重更新可写成递推形式：
 
-$$w_k^{(i)} \propto w_{k-1}^{(i)}\, p\left(\mathbf{z}_k \mid \mathbf{x}_k^{(i)}\right)$$
+$$
+w_k^{(i)} \propto w_{k-1}^{(i)}\, p\left(\mathbf{z}_k \mid \mathbf{x}_k^{(i)}\right)
+$$
 
-其中 $\mathbf{z}_k$ 为当前观测，似然项由观测模型给出，随后对全部权重归一化。判断粒子有没有退化，常算有效粒子数 $N_{eff} = 1/\sum_i \left(w_k^{(i)}\right)^2$，只有它低于阈值才触发重采样，免得白白损失多样性。
+其中 $\mathbf{z}_k$ 为当前观测，似然项由观测模型给出，随后对全部权重归一化。判断粒子有没有退化，常算有效粒子数：
+
+$$
+N_{eff} = 1/\sum_i \left(w_k^{(i)}\right)^2
+$$
+
+只有它低于阈值才触发重采样，免得白白损失多样性。
 
 > **注意：** 重采样会让粒子迅速坍缩到少数几个祖先上，多样性没了，表现是定位突然锁死在错误位置、再也纠不回来；缓解手段是保留少量随机粒子，或改用低方差采样。
 

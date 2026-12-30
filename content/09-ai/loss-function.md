@@ -50,14 +50,18 @@ sources:
 
 回归任务常用均方误差（Mean Squared Error，MSE）：
 
-$$ L_{MSE} = \frac{1}{N}\sum_{i=1}^{N}\left(\hat{y}_i - y_i\right)^2 $$
+$$
+L_{MSE} = \frac{1}{N}\sum_{i=1}^{N}\left(\hat{y}_i - y_i\right)^2
+$$
 
 - **ŷ**：模型预测，**y**：真实值，**N**：样本数
 - 平方一箭双雕：正负偏差不会互相抵消，离群样本的影响还被放大
 
 分类任务常用交叉熵（Cross-Entropy）：
 
-$$ L_{CE} = -\sum_{c=1}^{C} y_c \log \hat{p}_c $$
+$$
+L_{CE} = -\sum_{c=1}^{C} y_c \log \hat{p}_c
+$$
 
 其中 $y_c$ 是真实类别的独热编码，$\hat{p}_c$ 是模型给出的概率。各类求和，再对样本平均，就是整批的损失。
 

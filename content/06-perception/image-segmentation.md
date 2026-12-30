@@ -52,11 +52,15 @@ sources:
 
 训练时对每个像素计算交叉熵损失，要求预测类别与标注掩码一致：
 
-$$\mathcal{L} = -\frac{1}{N}\sum_{i=1}^{N}\sum_{k=1}^{K} y_{i,k}\log p_{i,k}$$
+$$
+\mathcal{L} = -\frac{1}{N}\sum_{i=1}^{N}\sum_{k=1}^{K} y_{i,k}\log p_{i,k}
+$$
 
 其中 $N$ 为像素数，$K$ 为类别数，$y_{i,k}$ 为标注指示量，$p_{i,k}$ 为预测概率。类别极不均衡时（大片背景、窄小目标），交叉熵会被背景主导，工程上常叠加区域重合损失：
 
-$$\mathcal{L}_{\text{dice}} = 1 - \frac{2\,|M_p \cap M_g|}{|M_p| + |M_g|}$$
+$$
+\mathcal{L}_{\text{dice}} = 1 - \frac{2\,|M_p \cap M_g|}{|M_p| + |M_g|}
+$$
 
 其中 $M_p$、$M_g$ 分别为预测掩码与真值掩码，它直接优化重合度，对小目标更敏感。
 

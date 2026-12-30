@@ -50,7 +50,9 @@ sources:
 
 训练就是找一组让平均损失最小的参数：
 
-$$ \theta^{*} = \arg\min_{\theta} \frac{1}{N}\sum_{i=1}^{N} L\big(f_\theta(x_i),\, y_i\big) $$
+$$
+\theta^{*} = \arg\min_{\theta} \frac{1}{N}\sum_{i=1}^{N} L\big(f_\theta(x_i),\, y_i\big)
+$$
 
 - **f_θ**：以 θ 为参数的模型，θ 是全部待学习的权重
 - **L**：损失函数，衡量预测与真实答案差多少

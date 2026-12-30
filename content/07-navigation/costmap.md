@@ -54,7 +54,9 @@ sources:
 
 膨胀区里的代价按到最近障碍的距离线性衰减：
 
-$$c(d) = c_{\max}\cdot\frac{r_{infl} - d}{r_{infl} - r_{in}}, \quad r_{in} \le d \le r_{infl}$$
+$$
+c(d) = c_{\max}\cdot\frac{r_{infl} - d}{r_{infl} - r_{in}}, \quad r_{in} \le d \le r_{infl}
+$$
 
 $d$ 是到最近障碍的距离，$r_{in}$ 是内切半径即机器人内切圆半径，$r_{infl}$ 是膨胀半径，$c_{\max}$ 是致命代价值；距离小于内切半径，就按必然碰撞处理。各层分工如下：
 

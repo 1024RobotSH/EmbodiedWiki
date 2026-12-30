@@ -52,7 +52,9 @@ sources:
 
 接收机量到的不是真正的几何距离，而是带钟差的伪距（Pseudorange）：
 
-$$\rho_i = \left\| \mathbf{p} - \mathbf{p}_i \right\| + c\,\delta t$$
+$$
+\rho_i = \left\| \mathbf{p} - \mathbf{p}_i \right\| + c\,\delta t
+$$
 
 符号不多。$\rho_i$ 是第 $i$ 颗卫星的伪距，$\mathbf{p}$ 是接收机位置，$\mathbf{p}_i$ 是卫星位置（由星历解算），$c$ 是光速，$\delta t$ 是接收机钟差。未知量是三个坐标加一个钟差，共四个；少于四颗卫星，方程数不够，解不出唯一位置。卫星更多时就用最小二乘或扩展卡尔曼滤波联合求解，残差大小还能提示哪几颗被多径污染了。
 

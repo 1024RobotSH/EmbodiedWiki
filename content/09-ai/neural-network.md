@@ -48,7 +48,9 @@ sources:
 
 单个神经元的计算形式为：
 
-$$ y = \sigma\Big(\sum_{i=1}^{n} w_i x_i + b\Big) $$
+$$
+y = \sigma\Big(\sum_{i=1}^{n} w_i x_i + b\Big)
+$$
 
 - **x_i**：第 i 个输入
 - **w_i**：对应权重，表示该输入的重要程度

@@ -62,7 +62,9 @@ TF 把坐标系列成一棵树。每个节点只有一个父节点，边上是�
 
 一次变换可以用齐次形式写出来：
 
-$$\mathbf{p}^{A}=\mathbf{R}_{B}^{A}\,\mathbf{p}^{B}+\mathbf{t}_{B}^{A}$$
+$$
+\mathbf{p}^{A}=\mathbf{R}_{B}^{A}\,\mathbf{p}^{B}+\mathbf{t}_{B}^{A}
+$$
 
 其中 $\mathbf{R}_{B}^{A}$ 是旋转矩阵，$\mathbf{t}_{B}^{A}$ 是平移向量，$\mathbf{p}$ 为坐标点。多级链路按顺序连乘，顺序不可交换。方向写反，整条结果错位。
 

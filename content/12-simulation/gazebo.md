@@ -54,7 +54,9 @@ sources:
 
 仿真主循环按固定步长往前推，每个传感器在自己的更新周期产出读数：
 
-$$ r_{meas} = r_{true} + \mathcal{N}\left(0, \sigma^{2}\right) $$
+$$
+r_{meas} = r_{true} + \mathcal{N}\left(0, \sigma^{2}\right)
+$$
 
 - **r_true**：由几何求交或物理计算得到的真值
 - **σ**：噪声标准差，模拟真实传感器的抖动

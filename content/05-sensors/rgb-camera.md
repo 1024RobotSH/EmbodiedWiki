@@ -50,7 +50,9 @@ RGB 相机（RGB Camera）拍的就是你眼睛看到的彩色图：红绿蓝三
 
 成像的几何基础是小孔模型。三维点与光心连成一条直线，跟成像面的交点就是它的像素位置。写成矩阵：
 
-$$\begin{bmatrix} u \\ v \\ 1 \end{bmatrix} = \frac{1}{Z} \begin{bmatrix} f_x & 0 & c_x \\ 0 & f_y & c_y \\ 0 & 0 & 1 \end{bmatrix} \begin{bmatrix} X \\ Y \\ Z \end{bmatrix}$$
+$$
+\begin{bmatrix} u \\ v \\ 1 \end{bmatrix} = \frac{1}{Z} \begin{bmatrix} f_x & 0 & c_x \\ 0 & f_y & c_y \\ 0 & 0 & 1 \end{bmatrix} \begin{bmatrix} X \\ Y \\ Z \end{bmatrix}
+$$
 
 $(X,Y,Z)$ 是相机坐标系下的三维点，$(u,v)$ 是像素坐标，$Z$ 是深度。$f_x = F / p_x$ 是把物理焦距 $F$ 按像素尺寸折算出来的像素焦距，$c_x$、$c_y$ 是主点，即光轴与成像面的交点。这几个量合起来叫内参，由标定得到。外参是另一码事：相机相对机器人本体的安装位姿。
 

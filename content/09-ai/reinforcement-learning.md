@@ -64,11 +64,15 @@ sources:
 
 目标是找到策略 π，让期望折扣回报最大：
 
-$$ J(\pi) = \mathbb{E}_{\pi}\Big[\sum_{t=0}^{\infty} \gamma^{t} r_{t}\Big] $$
+$$
+J(\pi) = \mathbb{E}_{\pi}\Big[\sum_{t=0}^{\infty} \gamma^{t} r_{t}\Big]
+$$
 
 求解分两类思路。基于价值的方法先估计状态价值 $V^{\pi}(s)$ 或动作价值 $Q^{\pi}(s,a)$，用贝尔曼方程（Bellman equation）迭代逼近，选动作时取最大 Q 值；基于策略的方法直接对策略参数求梯度，常见形式是：
 
-$$ \nabla_{\theta} J = \mathbb{E}\Big[\nabla_{\theta}\log \pi_{\theta}(a|s)\, A(s,a)\Big] $$
+$$
+\nabla_{\theta} J = \mathbb{E}\Big[\nabla_{\theta}\log \pi_{\theta}(a|s)\, A(s,a)\Big]
+$$
 
 其中 A 叫优势函数，衡量这个动作比平均水平好多少。两条线还能合起来用。合出来的就是 Actor-Critic：一个网络出动作，另一个估价值。探索与利用的平衡是绕不开的难题——只利用已知的好动作，会错过更好的选择；只探索，又可能一直吃亏，常用 ε-贪心（ε-greedy）或给策略加熵奖励来维持探索。工程上还得处理连续动作的近似、奖励尺度归一化，以及经验回放、目标网络这类稳住训练的技巧。
 
