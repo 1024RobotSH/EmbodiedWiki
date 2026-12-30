@@ -20,15 +20,15 @@
   <line x1="14" y1="180" x2="546" y2="180" stroke="#f3d2e1" stroke-width="1.5" />
   <path d="M26 54 H534 A12 12 0 0 1 546 66 V200 A12 12 0 0 1 534 212 H26 A12 12 0 0 1 14 200 V66 A12 12 0 0 1 26 54 Z" fill="none" stroke="#f3d2e1" stroke-width="1.5" />
   <line x1="150" y1="60" x2="150" y2="206" stroke="#f3d2e1" stroke-width="1.5" />
-  <text x="30" y="73.5" font-size="11.5" font-weight="700" fill="#7a2a4d">通道</text>
-  <text x="164" y="73.5" font-size="11.5" font-weight="700" fill="#7a2a4d">适合传达什么</text>
-  <text x="30" y="105" font-size="11" font-weight="700" fill="#7a2a4d">屏幕提示</text>
-  <text x="164" y="105" font-size="11" fill="#2a3550">当前任务、等待原因、可选操作</text>
-  <text x="30" y="137" font-size="11" font-weight="700" fill="#7a2a4d">灯带颜色</text>
-  <text x="164" y="137" font-size="11" fill="#2a3550">状态一眼可见：运行、注意、故障</text>
-  <text x="30" y="169" font-size="11" font-weight="700" fill="#7a2a4d">语音播报</text>
-  <text x="164" y="169" font-size="11" fill="#2a3550">需要打断的提醒与简短解释</text>
-  <text x="30" y="201" font-size="11" font-weight="700" fill="#7a2a4d">动作停顿</text>
-  <text x="164" y="201" font-size="11" fill="#2a3550">动手前示意，给人拦截机会</text>
+  <text x="82" text-anchor="middle" y="73.5" font-size="11.5" font-weight="700" fill="#7a2a4d">通道</text>
+  <text x="348" text-anchor="middle" y="73.5" font-size="11.5" font-weight="700" fill="#7a2a4d">适合传达什么</text>
+  <text x="82" text-anchor="middle" y="105" font-size="11" font-weight="700" fill="#7a2a4d">屏幕提示</text>
+  <text x="348" text-anchor="middle" y="105" font-size="11" fill="#2a3550">当前任务、等待原因、可选操作</text>
+  <text x="82" text-anchor="middle" y="137" font-size="11" font-weight="700" fill="#7a2a4d">灯带颜色</text>
+  <text x="348" text-anchor="middle" y="137" font-size="11" fill="#2a3550">状态一眼可见：运行、注意、故障</text>
+  <text x="82" text-anchor="middle" y="169" font-size="11" font-weight="700" fill="#7a2a4d">语音播报</text>
+  <text x="348" text-anchor="middle" y="169" font-size="11" fill="#2a3550">需要打断的提醒与简短解释</text>
+  <text x="82" text-anchor="middle" y="201" font-size="11" font-weight="700" fill="#7a2a4d">动作停顿</text>
+  <text x="348" text-anchor="middle" y="201" font-size="11" fill="#2a3550">动手前示意，给人拦截机会</text>
   <text x="16" y="239" font-size="10.5" fill="#7c879d">事后编一个合理原因比不解释更糟，解释必须忠于真实依据</text>
 </svg>

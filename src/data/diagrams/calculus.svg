@@ -7,20 +7,20 @@
   <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">微积分：导数和积分</text>
   <text x="16" y="45" font-size="10.5" fill="#7c879d">一个看此刻变多快，一个看一路攒了多少</text>
   <rect x="14" y="52" width="532" height="140" rx="12" fill="#ffffff" stroke="#d8d6ef" stroke-width="1.5" />
-  <text x="28" y="78" font-size="12.5" font-weight="700" fill="#36307d">导数</text>
-  <text x="296" y="78" font-size="12.5" font-weight="700" fill="#36307d">积分</text>
+  <text x="147" text-anchor="middle" y="78" font-size="12.5" font-weight="700" fill="#36307d">导数</text>
+  <text x="413" text-anchor="middle" y="78" font-size="12.5" font-weight="700" fill="#36307d">积分</text>
   <circle cx="280" cy="70" r="11" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
   <text x="280" y="73.4" font-size="10.5" font-weight="700" fill="#4c5770" text-anchor="middle">VS</text>
   <line x1="30" y1="90" x2="530" y2="90" stroke="#d8d6ef" stroke-width="1.5" />
   <line x1="280" y1="97" x2="280" y2="181" stroke="#d8d6ef" stroke-width="1.5" />
-  <text x="28" y="112" font-size="10.5" fill="#4c5770">看瞬时变化率</text>
-  <text x="296" y="112" font-size="10.5" fill="#4c5770">看累积总量</text>
-  <text x="28" y="135" font-size="10.5" fill="#4c5770">速度是位置的导数</text>
-  <text x="296" y="135" font-size="10.5" fill="#4c5770">位置是速度的积分</text>
-  <text x="28" y="158" font-size="10.5" fill="#4c5770">相邻两帧相减最直接</text>
-  <text x="296" y="158" font-size="10.5" fill="#4c5770">曲线下面积就是路程</text>
-  <text x="28" y="181" font-size="10.5" fill="#4c5770">噪声会被差分放大</text>
-  <text x="296" y="181" font-size="10.5" fill="#4c5770">误差会随时间累积</text>
+  <text x="147" text-anchor="middle" y="112" font-size="10.5" fill="#4c5770">看瞬时变化率</text>
+  <text x="413" text-anchor="middle" y="112" font-size="10.5" fill="#4c5770">看累积总量</text>
+  <text x="147" text-anchor="middle" y="135" font-size="10.5" fill="#4c5770">速度是位置的导数</text>
+  <text x="413" text-anchor="middle" y="135" font-size="10.5" fill="#4c5770">位置是速度的积分</text>
+  <text x="147" text-anchor="middle" y="158" font-size="10.5" fill="#4c5770">相邻两帧相减最直接</text>
+  <text x="413" text-anchor="middle" y="158" font-size="10.5" fill="#4c5770">曲线下面积就是路程</text>
+  <text x="147" text-anchor="middle" y="181" font-size="10.5" fill="#4c5770">噪声会被差分放大</text>
+  <text x="413" text-anchor="middle" y="181" font-size="10.5" fill="#4c5770">误差会随时间累积</text>
   <rect x="16" y="196" width="528" height="26" rx="9" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
   <text x="280" y="212.6" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">两者互为逆运算，联立起来就是微分方程</text>
   <text x="16" y="239" font-size="10.5" fill="#7c879d">微分项前常挂一级低通滤波，防的就是差分放大噪声</text>

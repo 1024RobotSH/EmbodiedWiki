@@ -20,15 +20,15 @@
   <line x1="14" y1="180" x2="546" y2="180" stroke="#d3dfff" stroke-width="1.5" />
   <path d="M26 54 H534 A12 12 0 0 1 546 66 V200 A12 12 0 0 1 534 212 H26 A12 12 0 0 1 14 200 V66 A12 12 0 0 1 26 54 Z" fill="none" stroke="#d3dfff" stroke-width="1.5" />
   <line x1="150" y1="60" x2="150" y2="206" stroke="#d3dfff" stroke-width="1.5" />
-  <text x="30" y="73.5" font-size="11.5" font-weight="700" fill="#1e3a8a">数据集</text>
-  <text x="164" y="73.5" font-size="11.5" font-weight="700" fill="#1e3a8a">规模与特点</text>
-  <text x="30" y="105" font-size="11" font-weight="700" fill="#1e3a8a">Open X-Embodiment</text>
-  <text x="164" y="105" font-size="11" fill="#2a3550">60 多个数据集、百万级轨迹，跨本体混合训练</text>
-  <text x="30" y="137" font-size="11" font-weight="700" fill="#1e3a8a">DROID</text>
-  <text x="164" y="137" font-size="11" fill="#2a3550">大规模真实场景采集，多地点、多操作者、标准化</text>
-  <text x="30" y="169" font-size="11" font-weight="700" fill="#1e3a8a">BridgeData</text>
-  <text x="164" y="169" font-size="11" fill="#2a3550">跨域桌面操作数据，推动泛化研究</text>
-  <text x="30" y="201" font-size="11" font-weight="700" fill="#1e3a8a">LIBERO</text>
-  <text x="164" y="201" font-size="11" fill="#2a3550">偏评测的仿真基准，常用来比较策略</text>
+  <text x="82" text-anchor="middle" y="73.5" font-size="11.5" font-weight="700" fill="#1e3a8a">数据集</text>
+  <text x="348" text-anchor="middle" y="73.5" font-size="11.5" font-weight="700" fill="#1e3a8a">规模与特点</text>
+  <text x="82" text-anchor="middle" y="105" font-size="11" font-weight="700" fill="#1e3a8a">Open X-Embodiment</text>
+  <text x="348" text-anchor="middle" y="105" font-size="11" fill="#2a3550">60 多个数据集、百万级轨迹，跨本体混合训练</text>
+  <text x="82" text-anchor="middle" y="137" font-size="11" font-weight="700" fill="#1e3a8a">DROID</text>
+  <text x="348" text-anchor="middle" y="137" font-size="11" fill="#2a3550">大规模真实场景采集，多地点、多操作者、标准化</text>
+  <text x="82" text-anchor="middle" y="169" font-size="11" font-weight="700" fill="#1e3a8a">BridgeData</text>
+  <text x="348" text-anchor="middle" y="169" font-size="11" fill="#2a3550">跨域桌面操作数据，推动泛化研究</text>
+  <text x="82" text-anchor="middle" y="201" font-size="11" font-weight="700" fill="#1e3a8a">LIBERO</text>
+  <text x="348" text-anchor="middle" y="201" font-size="11" fill="#2a3550">偏评测的仿真基准，常用来比较策略</text>
   <text x="16" y="239" font-size="10.5" fill="#7c879d">混合训练前先筛子集，动作空间不一致会产生负迁移</text>
 </svg>

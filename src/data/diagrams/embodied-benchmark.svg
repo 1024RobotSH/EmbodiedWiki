@@ -20,15 +20,15 @@
   <line x1="14" y1="180" x2="546" y2="180" stroke="#d3dfff" stroke-width="1.5" />
   <path d="M26 54 H534 A12 12 0 0 1 546 66 V200 A12 12 0 0 1 534 212 H26 A12 12 0 0 1 14 200 V66 A12 12 0 0 1 26 54 Z" fill="none" stroke="#d3dfff" stroke-width="1.5" />
   <line x1="150" y1="60" x2="150" y2="206" stroke="#d3dfff" stroke-width="1.5" />
-  <text x="30" y="73.5" font-size="11.5" font-weight="700" fill="#1e3a8a">基准</text>
-  <text x="164" y="73.5" font-size="11.5" font-weight="700" fill="#1e3a8a">侧重与指标</text>
-  <text x="30" y="105" font-size="11" font-weight="700" fill="#1e3a8a">LIBERO</text>
-  <text x="164" y="105" font-size="11" fill="#2a3550">知识迁移：空间、物体、目标、长程四类任务</text>
-  <text x="30" y="137" font-size="11" font-weight="700" fill="#1e3a8a">CALVIN</text>
-  <text x="164" y="137" font-size="11" fill="#2a3550">语言指令跟随：连续完成多个子任务的平均数</text>
-  <text x="30" y="169" font-size="11" font-weight="700" fill="#1e3a8a">SIMPLER</text>
-  <text x="164" y="169" font-size="11" fill="#2a3550">仿真对齐真机：检验仿真分数能否预测真机表现</text>
-  <text x="30" y="201" font-size="11" font-weight="700" fill="#1e3a8a">真机评测</text>
-  <text x="164" y="201" font-size="11" fill="#2a3550">最终验证：至少 20 次试验，记录失败类型</text>
+  <text x="82" text-anchor="middle" y="73.5" font-size="11.5" font-weight="700" fill="#1e3a8a">基准</text>
+  <text x="348" text-anchor="middle" y="73.5" font-size="11.5" font-weight="700" fill="#1e3a8a">侧重与指标</text>
+  <text x="82" text-anchor="middle" y="105" font-size="11" font-weight="700" fill="#1e3a8a">LIBERO</text>
+  <text x="348" text-anchor="middle" y="105" font-size="11" fill="#2a3550">知识迁移：空间、物体、目标、长程四类任务</text>
+  <text x="82" text-anchor="middle" y="137" font-size="11" font-weight="700" fill="#1e3a8a">CALVIN</text>
+  <text x="348" text-anchor="middle" y="137" font-size="11" fill="#2a3550">语言指令跟随：连续完成多个子任务的平均数</text>
+  <text x="82" text-anchor="middle" y="169" font-size="11" font-weight="700" fill="#1e3a8a">SIMPLER</text>
+  <text x="348" text-anchor="middle" y="169" font-size="11" fill="#2a3550">仿真对齐真机：检验仿真分数能否预测真机表现</text>
+  <text x="82" text-anchor="middle" y="201" font-size="11" font-weight="700" fill="#1e3a8a">真机评测</text>
+  <text x="348" text-anchor="middle" y="201" font-size="11" fill="#2a3550">最终验证：至少 20 次试验，记录失败类型</text>
   <text x="16" y="239" font-size="10.5" fill="#7c879d">只报一个总分看不出强弱，分项结果和失败分析更重要</text>
 </svg>

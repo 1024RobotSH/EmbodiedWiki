@@ -7,20 +7,20 @@
   <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">微调：用专有数据改模型</text>
   <text x="16" y="45" font-size="10.5" fill="#7c879d">预训练给通用能力，微调让它在某个任务或领域里更对路</text>
   <rect x="14" y="52" width="532" height="140" rx="12" fill="#ffffff" stroke="#e2d5ef" stroke-width="1.5" />
-  <text x="28" y="78" font-size="12.5" font-weight="700" fill="#532b7d">全量微调</text>
-  <text x="296" y="78" font-size="12.5" font-weight="700" fill="#532b7d">LoRA 低秩适配</text>
+  <text x="147" text-anchor="middle" y="78" font-size="12.5" font-weight="700" fill="#532b7d">全量微调</text>
+  <text x="413" text-anchor="middle" y="78" font-size="12.5" font-weight="700" fill="#532b7d">LoRA 低秩适配</text>
   <circle cx="280" cy="70" r="11" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
   <text x="280" y="73.4" font-size="10.5" font-weight="700" fill="#4c5770" text-anchor="middle">VS</text>
   <line x1="30" y1="90" x2="530" y2="90" stroke="#e2d5ef" stroke-width="1.5" />
   <line x1="280" y1="97" x2="280" y2="181" stroke="#e2d5ef" stroke-width="1.5" />
-  <text x="28" y="112" font-size="10.5" fill="#4c5770">更新全部参数</text>
-  <text x="296" y="112" font-size="10.5" fill="#4c5770">冻结主干只训旁路</text>
-  <text x="28" y="135" font-size="10.5" fill="#4c5770">显存和算力开销大</text>
-  <text x="296" y="135" font-size="10.5" fill="#4c5770">可训参数不到 1%</text>
-  <text x="28" y="158" font-size="10.5" fill="#4c5770">每个任务存一份权重</text>
-  <text x="296" y="158" font-size="10.5" fill="#4c5770">单卡就能跑起来</text>
-  <text x="28" y="181" font-size="10.5" fill="#4c5770">效果上限通常最高</text>
-  <text x="296" y="181" font-size="10.5" fill="#4c5770">多任务各挂一份适配器</text>
+  <text x="147" text-anchor="middle" y="112" font-size="10.5" fill="#4c5770">更新全部参数</text>
+  <text x="413" text-anchor="middle" y="112" font-size="10.5" fill="#4c5770">冻结主干只训旁路</text>
+  <text x="147" text-anchor="middle" y="135" font-size="10.5" fill="#4c5770">显存和算力开销大</text>
+  <text x="413" text-anchor="middle" y="135" font-size="10.5" fill="#4c5770">可训参数不到 1%</text>
+  <text x="147" text-anchor="middle" y="158" font-size="10.5" fill="#4c5770">每个任务存一份权重</text>
+  <text x="413" text-anchor="middle" y="158" font-size="10.5" fill="#4c5770">单卡就能跑起来</text>
+  <text x="147" text-anchor="middle" y="181" font-size="10.5" fill="#4c5770">效果上限通常最高</text>
+  <text x="413" text-anchor="middle" y="181" font-size="10.5" fill="#4c5770">多任务各挂一份适配器</text>
   <rect x="16" y="196" width="528" height="26" rx="9" fill="#fffdf9" stroke="#e6d3a3" stroke-width="1.5" />
   <text x="280" y="212.6" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">数据少、算力紧优先 LoRA，要极致效果再考虑全量</text>
   <text x="16" y="239" font-size="10.5" fill="#7c879d">微调改的是行为与格式，塞不进大量新知识，新知识该走 RAG</text>
