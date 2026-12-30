@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="时钟、看门狗与故障安全示意图：时钟看门狗与故障安全四步：时钟选型、看门狗监控、安全状态设计、定期自检" xmlns="http://www.w3.org/2000/svg" data-layout="stack">
+  <defs>
+    <marker id="arr5392" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#3f8a3f" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">时钟、看门狗与故障安全：假设软件一定会出错</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">看门狗兜复位，硬件回路兜安全状态</text>
+  <rect x="16" y="62" width="528" height="32" rx="9" fill="#f0f8ef" stroke="#d3e9d1" stroke-width="1.5" /><rect x="16" y="62" width="6" height="32" rx="3" fill="#3f8a3f" /><text x="34" y="83" font-size="12" font-weight="700" fill="#245a24">选时钟</text><text x="176" y="83" font-size="10.5" fill="#4c5770">外部晶振或内部 RC，精度温漂要评估</text>
+  <rect x="16" y="102" width="528" height="32" rx="9" fill="#f0f8ef" stroke="#d3e9d1" stroke-width="1.5" /><rect x="16" y="102" width="6" height="32" rx="3" fill="#3f8a3f" /><text x="34" y="123" font-size="12" font-weight="700" fill="#245a24">设看门狗</text><text x="176" y="123" font-size="10.5" fill="#4c5770">独立计数防跑飞，超时触发复位</text>
+  <rect x="16" y="142" width="528" height="32" rx="9" fill="#f0f8ef" stroke="#d3e9d1" stroke-width="1.5" /><rect x="16" y="142" width="6" height="32" rx="3" fill="#3f8a3f" /><text x="34" y="163" font-size="12" font-weight="700" fill="#245a24">设计安全态</text><text x="176" y="163" font-size="10.5" fill="#4c5770">PWM 关断抱闸锁住，复位不继续动作</text>
+  <rect x="16" y="182" width="528" height="32" rx="9" fill="#f0f8ef" stroke="#d3e9d1" stroke-width="1.5" /><rect x="16" y="182" width="6" height="32" rx="3" fill="#3f8a3f" /><text x="34" y="203" font-size="12" font-weight="700" fill="#245a24">定期自检</text><text x="176" y="203" font-size="10.5" fill="#4c5770">记录复位原因，演练急停与掉电</text>
+  <text x="16" y="236" font-size="10.5" fill="#7c879d">喂狗放在中断里，主循环死了系统照样失控</text>
+  <text x="16" y="246" font-size="10.5" fill="#7c879d">复位后直接继续干活，没查上次故障原因迟早重演</text>
+</svg>

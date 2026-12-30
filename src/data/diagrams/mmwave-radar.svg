@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="毫米波雷达示意图：毫米波雷达四步：调频发射、距离速度估计、天线测角、多传感器融合" xmlns="http://www.w3.org/2000/svg" data-layout="flow">
+  <defs>
+    <marker id="arrbc02" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2f7f6f" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">毫米波雷达：穿透雨雾的测距测速手</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">点云稀疏但全天候，常与视觉激光互补</text>
+  <rect x="16" y="70" width="117" height="76" rx="12" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><text x="74.5" y="98" font-size="12.5" font-weight="700" fill="#20564b" text-anchor="middle">发调频波</text><text x="74.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">扫频信号发射</text><text x="74.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">回波与发射混频</text><line x1="135" y1="108" x2="150" y2="108" stroke="#2f7f6f" stroke-width="1.6" marker-end="url(#arrbc02)" />
+  <rect x="153" y="70" width="117" height="76" rx="12" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><text x="211.5" y="98" font-size="12.5" font-weight="700" fill="#20564b" text-anchor="middle">算距离速度</text><text x="211.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">中频频率与多普勒</text><text x="211.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">得到距离和径向速度</text><line x1="272" y1="108" x2="287" y2="108" stroke="#2f7f6f" stroke-width="1.6" marker-end="url(#arrbc02)" />
+  <rect x="290" y="70" width="117" height="76" rx="12" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><text x="348.5" y="98" font-size="12.5" font-weight="700" fill="#20564b" text-anchor="middle">估方向</text><text x="348.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">多天线相位差</text><text x="348.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">形成稀疏点云目标</text><line x1="409" y1="108" x2="424" y2="108" stroke="#2f7f6f" stroke-width="1.6" marker-end="url(#arrbc02)" />
+  <rect x="427" y="70" width="117" height="76" rx="12" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><text x="485.5" y="98" font-size="12.5" font-weight="700" fill="#20564b" text-anchor="middle">做融合</text><text x="485.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">配相机与激光</text><text x="485.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">补角分辨率短板</text>
+  <rect x="16" y="168" width="528" height="44" rx="10" fill="#f7fbfa" stroke="#d1e7e0" stroke-width="1.5" /><text x="280" y="187" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">毫米波怕分辨不清并排目标，精细避障还得靠融合</text><text x="280" y="204" font-size="10.5" fill="#4c5770" text-anchor="middle">金属墙面与地面杂波不处理，点云里全是假目标</text>
+  <text x="16" y="240" font-size="10.5" fill="#7c879d">关键步骤：发调频波 → 算距离速度 → 估方向 → 做融合</text>
+</svg>

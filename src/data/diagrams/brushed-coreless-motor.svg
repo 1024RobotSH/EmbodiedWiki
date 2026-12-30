@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="有刷直流与空心杯电机示意图：有刷直流与空心杯电机四步：需求评估、驱动配套、寿命核算、减速器匹配" xmlns="http://www.w3.org/2000/svg" data-layout="flow">
+  <defs>
+    <marker id="arrb864" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#6b4bd6" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">有刷直流与空心杯电机：小电机也有分工</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">有刷便宜好控，空心杯轻快安静</text>
+  <rect x="16" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="74.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">看需求</text><text x="74.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">寿命噪音与惯量</text><text x="74.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">选有刷或空心杯</text><line x1="135" y1="108" x2="150" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arrb864)" />
+  <rect x="153" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="211.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">配驱动</text><text x="211.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">PWM 调速加续流</text><text x="211.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">频率避开听觉</text><line x1="272" y1="108" x2="287" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arrb864)" />
+  <rect x="290" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="348.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">算寿命</text><text x="348.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">电刷磨损与温升</text><text x="348.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">连续工况降额</text><line x1="409" y1="108" x2="424" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arrb864)" />
+  <rect x="427" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="485.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">装减速</text><text x="485.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">配微型减速器</text><text x="485.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">提转矩控背隙</text>
+  <rect x="16" y="168" width="528" height="44" rx="10" fill="#faf8ff" stroke="#ddd2fb" stroke-width="1.5" /><text x="280" y="187" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">有刷电机不是不能长期用，而是要按电刷寿命降额</text><text x="280" y="204" font-size="10.5" fill="#4c5770" text-anchor="middle">感性绕组不加续流二极管，驱动管关断瞬间就被击穿</text>
+  <text x="16" y="240" font-size="10.5" fill="#7c879d">关键步骤：看需求 → 配驱动 → 算寿命 → 装减速</text>
+</svg>

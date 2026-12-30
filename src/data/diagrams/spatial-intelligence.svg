@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="空间智能与 3D 基础模型示意图：空间智能与 3D 基础模型四步：三维感知、空间表征、关系推理、几何验证" xmlns="http://www.w3.org/2000/svg" data-layout="stack">
+  <defs>
+    <marker id="arrf306" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#6b4bd6" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">空间智能与 3D 基础模型：不只认得，还要懂三维空间</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">语义归视觉语言模型，几何关系必须靠三维与验证</text>
+  <rect x="16" y="62" width="528" height="32" rx="9" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><rect x="16" y="62" width="6" height="32" rx="3" fill="#6b4bd6" /><text x="34" y="83" font-size="12" font-weight="700" fill="#3f2a8a">三维感知</text><text x="176" y="83" font-size="10.5" fill="#4c5770">点云深度多视角，重建场景几何</text>
+  <rect x="16" y="102" width="528" height="32" rx="9" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><rect x="16" y="102" width="6" height="32" rx="3" fill="#6b4bd6" /><text x="34" y="123" font-size="12" font-weight="700" fill="#3f2a8a">空间表征</text><text x="176" y="123" font-size="10.5" fill="#4c5770">通用 3D 预训练，物体位置与关系</text>
+  <rect x="16" y="142" width="528" height="32" rx="9" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><rect x="16" y="142" width="6" height="32" rx="3" fill="#6b4bd6" /><text x="34" y="163" font-size="12" font-weight="700" fill="#3f2a8a">推理判断</text><text x="176" y="163" font-size="10.5" fill="#4c5770">尺寸容纳可达性，结合语言指令</text>
+  <rect x="16" y="182" width="528" height="32" rx="9" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><rect x="16" y="182" width="6" height="32" rx="3" fill="#6b4bd6" /><text x="34" y="203" font-size="12" font-weight="700" fill="#3f2a8a">几何验证</text><text x="176" y="203" font-size="10.5" fill="#4c5770">碰撞与尺度校核，再交执行</text>
+  <text x="16" y="236" font-size="10.5" fill="#7c879d">语言模型说放得下不算数，三维尺寸与碰撞要实算</text>
+  <text x="16" y="246" font-size="10.5" fill="#7c879d">单位尺度没统一，模型估算空间差出几倍</text>
+</svg>

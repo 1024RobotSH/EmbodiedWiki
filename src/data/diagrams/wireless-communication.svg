@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="无线通信示意图：机器人无线通信选型四步：业务需求、协议选择、链路冗余与现场验证" xmlns="http://www.w3.org/2000/svg" data-layout="flow">
+  <defs>
+    <marker id="arra17d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#3f8a3f" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">无线通信：先看业务再选无线</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">高带宽、低延迟与低功耗不可兼得</text>
+  <rect x="16" y="70" width="117" height="76" rx="12" fill="#f0f8ef" stroke="#d3e9d1" stroke-width="1.5" /><text x="74.5" y="98" font-size="12.5" font-weight="700" fill="#245a24" text-anchor="middle">列业务</text><text x="74.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">视频控制或传感</text><text x="74.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">分别算带宽与延迟</text><line x1="135" y1="108" x2="150" y2="108" stroke="#3f8a3f" stroke-width="1.6" marker-end="url(#arra17d)" />
+  <rect x="153" y="70" width="117" height="76" rx="12" fill="#f0f8ef" stroke="#d3e9d1" stroke-width="1.5" /><text x="211.5" y="98" font-size="12.5" font-weight="700" fill="#245a24" text-anchor="middle">选协议</text><text x="211.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">WiFi 蓝牙或蜂窝</text><text x="211.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">匹配距离与功耗</text><line x1="272" y1="108" x2="287" y2="108" stroke="#3f8a3f" stroke-width="1.6" marker-end="url(#arra17d)" />
+  <rect x="290" y="70" width="117" height="76" rx="12" fill="#f0f8ef" stroke="#d3e9d1" stroke-width="1.5" /><text x="348.5" y="98" font-size="12.5" font-weight="700" fill="#245a24" text-anchor="middle">做冗余</text><text x="348.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">链路监测与缓存</text><text x="348.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">断链触发安全策略</text><line x1="409" y1="108" x2="424" y2="108" stroke="#3f8a3f" stroke-width="1.6" marker-end="url(#arra17d)" />
+  <rect x="427" y="70" width="117" height="76" rx="12" fill="#f0f8ef" stroke="#d3e9d1" stroke-width="1.5" /><text x="485.5" y="98" font-size="12.5" font-weight="700" fill="#245a24" text-anchor="middle">验现场</text><text x="485.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">测漫游与遮挡</text><text x="485.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">压测峰值吞吐</text>
+  <rect x="16" y="168" width="528" height="44" rx="10" fill="#f8fcf7" stroke="#d3e9d1" stroke-width="1.5" /><text x="280" y="187" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">急停与安全回路必须本地硬连线，不能押在无线链路上</text><text x="280" y="204" font-size="10.5" fill="#4c5770" text-anchor="middle">天线贴着金属机壳或地面，标称距离直接腰斩</text>
+  <text x="16" y="240" font-size="10.5" fill="#7c879d">关键步骤：列业务 → 选协议 → 做冗余 → 验现场</text>
+</svg>

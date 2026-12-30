@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="UART 串口示意图：UART 串口四步：约定参数、交叉接线、成帧收发、校验排错" xmlns="http://www.w3.org/2000/svg" data-layout="flow">
+  <defs>
+    <marker id="arra81d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#3f8a3f" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">UART 串口：两根线也要讲规矩</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">没有时钟线，就靠约定波特率与帧格式对齐</text>
+  <rect x="16" y="70" width="117" height="76" rx="12" fill="#f0f8ef" stroke="#d3e9d1" stroke-width="1.5" /><text x="74.5" y="98" font-size="12.5" font-weight="700" fill="#245a24" text-anchor="middle">约定参数</text><text x="74.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">波特率数据位校验</text><text x="74.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">双方必须完全一致</text><line x1="135" y1="108" x2="150" y2="108" stroke="#3f8a3f" stroke-width="1.6" marker-end="url(#arra81d)" />
+  <rect x="153" y="70" width="117" height="76" rx="12" fill="#f0f8ef" stroke="#d3e9d1" stroke-width="1.5" /><text x="211.5" y="98" font-size="12.5" font-weight="700" fill="#245a24" text-anchor="middle">交叉接线</text><text x="211.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">TX 接 RX 并共地</text><text x="211.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">注意电平标准</text><line x1="272" y1="108" x2="287" y2="108" stroke="#3f8a3f" stroke-width="1.6" marker-end="url(#arra81d)" />
+  <rect x="290" y="70" width="117" height="76" rx="12" fill="#f0f8ef" stroke="#d3e9d1" stroke-width="1.5" /><text x="348.5" y="98" font-size="12.5" font-weight="700" fill="#245a24" text-anchor="middle">成帧收发</text><text x="348.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">起始位加数据停止</text><text x="348.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">中断缓冲处理</text><line x1="409" y1="108" x2="424" y2="108" stroke="#3f8a3f" stroke-width="1.6" marker-end="url(#arra81d)" />
+  <rect x="427" y="70" width="117" height="76" rx="12" fill="#f0f8ef" stroke="#d3e9d1" stroke-width="1.5" /><text x="485.5" y="98" font-size="12.5" font-weight="700" fill="#245a24" text-anchor="middle">校验排错</text><text x="485.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">看乱码与丢帧</text><text x="485.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">查速率与共地</text>
+  <rect x="16" y="168" width="528" height="44" rx="10" fill="#f8fcf7" stroke="#d3e9d1" stroke-width="1.5" /><text x="280" y="187" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">波特率、电平、共地三件事，错一件就满屏乱码</text><text x="280" y="204" font-size="10.5" fill="#4c5770" text-anchor="middle">高波特率不配中断缓冲，主循环一忙就丢字节</text>
+  <text x="16" y="240" font-size="10.5" fill="#7c879d">关键步骤：约定参数 → 交叉接线 → 成帧收发 → 校验排错</text>
+</svg>

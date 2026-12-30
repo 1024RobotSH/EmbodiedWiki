@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="容器化与持续集成示意图：容器化与持续集成：提交触发、构建检查、镜像打包与部署验证" xmlns="http://www.w3.org/2000/svg" data-layout="flow">
+  <defs>
+    <marker id="arr4e95" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#c26a2f" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">容器化与持续集成：环境装进盒子，质量交给流水线</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">镜像保证一致，流水线保证每次提交都可交付</text>
+  <rect x="16" y="70" width="117" height="76" rx="12" fill="#fff5ec" stroke="#f6dcc4" stroke-width="1.5" /><text x="74.5" y="98" font-size="12.5" font-weight="700" fill="#7a3d14" text-anchor="middle">提交触发</text><text x="74.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">代码推送即启动</text><text x="74.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">拉取与缓存恢复</text><line x1="135" y1="108" x2="150" y2="108" stroke="#c26a2f" stroke-width="1.6" marker-end="url(#arr4e95)" />
+  <rect x="153" y="70" width="117" height="76" rx="12" fill="#fff5ec" stroke="#f6dcc4" stroke-width="1.5" /><text x="211.5" y="98" font-size="12.5" font-weight="700" fill="#7a3d14" text-anchor="middle">构建检查</text><text x="211.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">编译静态检查</text><text x="211.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">单元测试前置</text><line x1="272" y1="108" x2="287" y2="108" stroke="#c26a2f" stroke-width="1.6" marker-end="url(#arr4e95)" />
+  <rect x="290" y="70" width="117" height="76" rx="12" fill="#fff5ec" stroke="#f6dcc4" stroke-width="1.5" /><text x="348.5" y="98" font-size="12.5" font-weight="700" fill="#7a3d14" text-anchor="middle">镜像打包</text><text x="348.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">多阶段构建</text><text x="348.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">版本标签推送</text><line x1="409" y1="108" x2="424" y2="108" stroke="#c26a2f" stroke-width="1.6" marker-end="url(#arr4e95)" />
+  <rect x="427" y="70" width="117" height="76" rx="12" fill="#fff5ec" stroke="#f6dcc4" stroke-width="1.5" /><text x="485.5" y="98" font-size="12.5" font-weight="700" fill="#7a3d14" text-anchor="middle">部署验证</text><text x="485.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">拉取升级</text><text x="485.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">仿真与实机冒烟</text>
+  <rect x="16" y="168" width="528" height="44" rx="10" fill="#fffaf5" stroke="#f6dcc4" stroke-width="1.5" /><text x="280" y="187" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">镜像冻结环境，流水线兜住质量</text><text x="280" y="204" font-size="10.5" fill="#4c5770" text-anchor="middle">密钥绝不入镜像，测试要快慢分层</text>
+  <text x="16" y="240" font-size="10.5" fill="#7c879d">关键步骤：提交触发 → 构建检查 → 镜像打包 → 部署验证</text>
+</svg>

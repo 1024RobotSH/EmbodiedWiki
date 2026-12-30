@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="单目深度估计示意图：单目深度估计四步：输入图像、网络预测、尺度对齐、下游应用" xmlns="http://www.w3.org/2000/svg" data-layout="stack">
+  <defs>
+    <marker id="arr3b0d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2f5fd0" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">单目深度估计：一张图猜远近</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">相对深度好估，米制尺度要靠额外约束</text>
+  <rect x="16" y="62" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="62" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="83" font-size="12" font-weight="700" fill="#1e3a8a">输入图像</text><text x="176" y="83" font-size="10.5" fill="#4c5770">单张 RGB 照片，含透视与遮挡线索</text>
+  <rect x="16" y="102" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="102" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="123" font-size="12" font-weight="700" fill="#1e3a8a">网络预测</text><text x="176" y="123" font-size="10.5" fill="#4c5770">回归视差或深度，逐像素输出</text>
+  <rect x="16" y="142" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="142" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="163" font-size="12" font-weight="700" fill="#1e3a8a">尺度对齐</text><text x="176" y="163" font-size="10.5" fill="#4c5770">用基线或真值校正，解决尺度模糊</text>
+  <rect x="16" y="182" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="182" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="203" font-size="12" font-weight="700" fill="#1e3a8a">下游使用</text><text x="176" y="203" font-size="10.5" fill="#4c5770">避障或抓取粗定位，关键任务配深度相机</text>
+  <text x="16" y="236" font-size="10.5" fill="#7c879d">相对深度不能直接当米用，尺度必须先对齐</text>
+  <text x="16" y="246" font-size="10.5" fill="#7c879d">训练与部署相机内参不一致，深度整体缩放错</text>
+</svg>

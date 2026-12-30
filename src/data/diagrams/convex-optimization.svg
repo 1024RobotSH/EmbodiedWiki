@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="凸优化与二次规划示意图：二次规划在 MPC 中的四个步骤：构建二次代价、列出线性约束、求解、滚动执行" xmlns="http://www.w3.org/2000/svg" data-layout="flow">
+  <defs>
+    <marker id="arrc8ea" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2f5fd0" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">凸优化与二次规划：把控制问题装进 QP</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">目标写成二次代价，约束写成线性条件</text>
+  <rect x="16" y="70" width="117" height="76" rx="12" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><text x="74.5" y="98" font-size="12.5" font-weight="700" fill="#1e3a8a" text-anchor="middle">写出代价</text><text x="74.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">误差平方加权重</text><text x="74.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">写成二次型矩阵</text><line x1="135" y1="108" x2="150" y2="108" stroke="#2f5fd0" stroke-width="1.6" marker-end="url(#arrc8ea)" />
+  <rect x="153" y="70" width="117" height="76" rx="12" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><text x="211.5" y="98" font-size="12.5" font-weight="700" fill="#1e3a8a" text-anchor="middle">列出约束</text><text x="211.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">动力学与限位</text><text x="211.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">线性等式不等式</text><line x1="272" y1="108" x2="287" y2="108" stroke="#2f5fd0" stroke-width="1.6" marker-end="url(#arrc8ea)" />
+  <rect x="290" y="70" width="117" height="76" rx="12" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><text x="348.5" y="98" font-size="12.5" font-weight="700" fill="#1e3a8a" text-anchor="middle">求解 QP</text><text x="348.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">内点法或分裂法</text><text x="348.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">得到当前最优控制</text><line x1="409" y1="108" x2="424" y2="108" stroke="#2f5fd0" stroke-width="1.6" marker-end="url(#arrc8ea)" />
+  <rect x="427" y="70" width="117" height="76" rx="12" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><text x="485.5" y="98" font-size="12.5" font-weight="700" fill="#1e3a8a" text-anchor="middle">执行滚动</text><text x="485.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">只走第一步</text><text x="485.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">下周期重新求解</text>
+  <rect x="16" y="168" width="528" height="44" rx="10" fill="#f7f9ff" stroke="#d3dfff" stroke-width="1.5" /><text x="280" y="187" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">矩阵半正定是凸的前提，写错符号求解器就会发散</text><text x="280" y="204" font-size="10.5" fill="#4c5770" text-anchor="middle">实时场景要限制约束规模并热启动，避免单步求解超时</text>
+  <text x="16" y="240" font-size="10.5" fill="#7c879d">关键步骤：写出代价 → 列出约束 → 求解 QP → 执行滚动</text>
+</svg>

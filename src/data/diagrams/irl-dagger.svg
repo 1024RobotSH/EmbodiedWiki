@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="逆强化学习与 DAgger示意图：逆强化学习与 DAgger 四步：行为克隆、自主收集偏离状态、专家纠偏聚合、可选逆强化学习" xmlns="http://www.w3.org/2000/svg" data-layout="stack">
+  <defs>
+    <marker id="arrf4d1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#b0426f" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">逆强化学习与 DAgger：错了有人纠，懂了为什么</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">DAgger 补偏离状态，逆强化学习学奖励函数</text>
+  <rect x="16" y="62" width="528" height="32" rx="9" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><rect x="16" y="62" width="6" height="32" rx="3" fill="#b0426f" /><text x="34" y="83" font-size="12" font-weight="700" fill="#7a2a4d">先模仿</text><text x="176" y="83" font-size="10.5" fill="#4c5770">行为克隆打底，快速得到初始策略</text>
+  <rect x="16" y="102" width="528" height="32" rx="9" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><rect x="16" y="102" width="6" height="32" rx="3" fill="#b0426f" /><text x="34" y="123" font-size="12" font-weight="700" fill="#7a2a4d">自己跑</text><text x="176" y="123" font-size="10.5" fill="#4c5770">收集偏离状态，暴露不会处理的场景</text>
+  <rect x="16" y="142" width="528" height="32" rx="9" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><rect x="16" y="142" width="6" height="32" rx="3" fill="#b0426f" /><text x="34" y="163" font-size="12" font-weight="700" fill="#7a2a4d">请专家纠偏</text><text x="176" y="163" font-size="10.5" fill="#4c5770">标注正确动作，DAgger 聚合回训</text>
+  <rect x="16" y="182" width="528" height="32" rx="9" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><rect x="16" y="182" width="6" height="32" rx="3" fill="#b0426f" /><text x="34" y="203" font-size="12" font-weight="700" fill="#7a2a4d">反推奖励</text><text x="176" y="203" font-size="10.5" fill="#4c5770">逆强化学习可选，学意图再优化</text>
+  <text x="16" y="236" font-size="10.5" fill="#7c879d">只练专家走过的状态，一犯错就雪崩</text>
+  <text x="16" y="246" font-size="10.5" fill="#7c879d">专家纠偏标注太贵，DAgger 必须控制查询次数</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="滑模与鲁棒控制示意图：滑模与鲁棒控制四步：不确定性建模、方法选择、抖振抑制、扰动实验验证" xmlns="http://www.w3.org/2000/svg" data-layout="flow">
+  <defs>
+    <marker id="arrecc4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#6b4bd6" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">滑模与鲁棒控制：模型不准也要稳得住</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">滑模强切换抗扰但抖振，鲁棒系统但可能保守</text>
+  <rect x="16" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="74.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">建不确定性</text><text x="74.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">参数误差与扰动</text><text x="74.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">划出可能范围</text><line x1="135" y1="108" x2="150" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arrecc4)" />
+  <rect x="153" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="211.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">选方法</text><text x="211.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">滑模或鲁棒设计</text><text x="211.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">看带宽与保守度</text><line x1="272" y1="108" x2="287" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arrecc4)" />
+  <rect x="290" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="348.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">抑抖振</text><text x="348.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">边界层或高阶滑模</text><text x="348.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">滤高频保护执行器</text><line x1="409" y1="108" x2="424" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arrecc4)" />
+  <rect x="427" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="485.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">测性能</text><text x="485.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">看跟踪与温升</text><text x="485.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">扰动实验验证</text>
+  <rect x="16" y="168" width="528" height="44" rx="10" fill="#faf8ff" stroke="#ddd2fb" stroke-width="1.5" /><text x="280" y="187" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">切换频率超过执行器带宽，抖振只会更糟</text><text x="280" y="204" font-size="10.5" fill="#4c5770" text-anchor="middle">增益调小抑抖振，抗扰能力也跟着丢光了</text>
+  <text x="16" y="240" font-size="10.5" fill="#7c879d">关键步骤：建不确定性 → 选方法 → 抑抖振 → 测性能</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="控制屏障函数 CBF示意图：控制屏障函数 CBF 四步：定义安全集合、构造屏障函数、二次规划安全滤波、验证与兜底" xmlns="http://www.w3.org/2000/svg" data-layout="stack">
+  <defs>
+    <marker id="arr4f52" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#6b4bd6" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">控制屏障函数 CBF：给控制加一道安全不等式</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">原控制器提想法，CBF 滤波器负责不越红线</text>
+  <rect x="16" y="62" width="528" height="32" rx="9" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><rect x="16" y="62" width="6" height="32" rx="3" fill="#6b4bd6" /><text x="34" y="83" font-size="12" font-weight="700" fill="#3f2a8a">定义安全集</text><text x="176" y="83" font-size="10.5" fill="#4c5770">写出约束边界，如距离与限位</text>
+  <rect x="16" y="102" width="528" height="32" rx="9" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><rect x="16" y="102" width="6" height="32" rx="3" fill="#6b4bd6" /><text x="34" y="123" font-size="12" font-weight="700" fill="#3f2a8a">构造屏障</text><text x="176" y="123" font-size="10.5" fill="#4c5770">函数值判断安全，导数约束不越界</text>
+  <rect x="16" y="142" width="528" height="32" rx="9" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><rect x="16" y="142" width="6" height="32" rx="3" fill="#6b4bd6" /><text x="34" y="163" font-size="12" font-weight="700" fill="#3f2a8a">安全滤波</text><text x="176" y="163" font-size="10.5" fill="#4c5770">最小修正原指令，QP 求可行控制</text>
+  <rect x="16" y="182" width="528" height="32" rx="9" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><rect x="16" y="182" width="6" height="32" rx="3" fill="#6b4bd6" /><text x="34" y="203" font-size="12" font-weight="700" fill="#3f2a8a">验证兜底</text><text x="176" y="203" font-size="10.5" fill="#4c5770">测求解耗时与模型，超时急停松驰</text>
+  <text x="16" y="236" font-size="10.5" fill="#7c879d">模型误差一大，理论安全保证在真机上就漏底</text>
+  <text x="16" y="246" font-size="10.5" fill="#7c879d">多约束冲突 QP 无解，没松驰与急停直接失控</text>
+</svg>

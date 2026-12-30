@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="多机协同导航示意图：多机协同导航四步：任务分配、共享地图、路径协调、冲突消解与降级" xmlns="http://www.w3.org/2000/svg" data-layout="stack">
+  <defs>
+    <marker id="arr59d4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2f7f6f" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">多机协同导航：一群机器人也要讲交通规则</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">任务、路径、路口时间窗，还要有冲突兜底</text>
+  <rect x="16" y="62" width="528" height="32" rx="9" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><rect x="16" y="62" width="6" height="32" rx="3" fill="#2f7f6f" /><text x="34" y="83" font-size="12" font-weight="700" fill="#20564b">分任务</text><text x="176" y="83" font-size="10.5" fill="#4c5770">按位置与负载指派，避免重复与空驶</text>
+  <rect x="16" y="102" width="528" height="32" rx="9" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><rect x="16" y="102" width="6" height="32" rx="3" fill="#2f7f6f" /><text x="34" y="123" font-size="12" font-weight="700" fill="#20564b">共享地图</text><text x="176" y="123" font-size="10.5" fill="#4c5770">统一坐标与障碍，地图不一致会冲突</text>
+  <rect x="16" y="142" width="528" height="32" rx="9" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><rect x="16" y="142" width="6" height="32" rx="3" fill="#2f7f6f" /><text x="34" y="163" font-size="12" font-weight="700" fill="#20564b">协调路径</text><text x="176" y="163" font-size="10.5" fill="#4c5770">优先级或时间窗，路口错峰通行</text>
+  <rect x="16" y="182" width="528" height="32" rx="9" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><rect x="16" y="182" width="6" height="32" rx="3" fill="#2f7f6f" /><text x="34" y="203" font-size="12" font-weight="700" fill="#20564b">冲突兜底</text><text x="176" y="203" font-size="10.5" fill="#4c5770">局部避障与死锁检测，断链降级运行</text>
+  <text x="16" y="236" font-size="10.5" fill="#7c879d">各自避障不协商，窄道相遇能互相卡到没电</text>
+  <text x="16" y="246" font-size="10.5" fill="#7c879d">地图坐标不统一，调度再聪明也协调不出无碰路径</text>
+</svg>

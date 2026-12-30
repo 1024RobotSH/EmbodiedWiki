@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="系统辨识示意图：系统辨识四步：模型结构选择、实验激励、参数估计、独立数据验证" xmlns="http://www.w3.org/2000/svg" data-layout="flow">
+  <defs>
+    <marker id="arr16dd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#6b4bd6" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">系统辨识：给黑箱做实验反推模型</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">激励要丰富，验证要用没见过的新数据</text>
+  <rect x="16" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="74.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">选结构</text><text x="74.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">阶次与模型形式</text><text x="74.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">先验机理给范围</text><line x1="135" y1="108" x2="150" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arr16dd)" />
+  <rect x="153" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="211.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">做实验</text><text x="211.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">扫频阶跃或随机</text><text x="211.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">激励覆盖各模态</text><line x1="272" y1="108" x2="287" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arr16dd)" />
+  <rect x="290" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="348.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">估参数</text><text x="348.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">最小二乘或似然</text><text x="348.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">处理噪声与漂移</text><line x1="409" y1="108" x2="424" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arr16dd)" />
+  <rect x="427" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="485.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">验模型</text><text x="485.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">独立数据看预测</text><text x="485.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">残差白度检查</text>
+  <rect x="16" y="168" width="528" height="44" rx="10" fill="#faf8ff" stroke="#ddd2fb" stroke-width="1.5" /><text x="280" y="187" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">激励太单调，某些模态没激发，参数估出来也是假准</text><text x="280" y="204" font-size="10.5" fill="#4c5770" text-anchor="middle">只看拟合曲线不验证，阶次一高就过拟合</text>
+  <text x="16" y="240" font-size="10.5" fill="#7c879d">关键步骤：选结构 → 做实验 → 估参数 → 验模型</text>
+</svg>

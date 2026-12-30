@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="强化学习算法示意图：强化学习算法四步：环境与奖励定义、交互采样、策略更新、迁移验证" xmlns="http://www.w3.org/2000/svg" data-layout="steps">
+  <defs>
+    <marker id="arra5d6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#b0426f" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">强化学习算法：试错里学会拿高分</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">奖励设计、探索与稳定性，决定能不能真用</text>
+  <rect x="16" y="62" width="122" height="138" rx="12" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><circle cx="77" cy="86" r="14" fill="#fff8fb" stroke="#b0426f" stroke-width="1.5" /><text x="77" y="90.5" font-size="12" font-weight="700" fill="#7a2a4d" text-anchor="middle">1</text><text x="77" y="118" font-size="12.5" font-weight="700" fill="#7a2a4d" text-anchor="middle">定义环境</text><text x="77" y="142" font-size="10.5" fill="#4c5770" text-anchor="middle">状态动作与奖励</text><text x="77" y="162" font-size="10.5" fill="#4c5770" text-anchor="middle">可并行仿真</text>
+  <rect x="150" y="62" width="122" height="138" rx="12" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><circle cx="211" cy="86" r="14" fill="#fff8fb" stroke="#b0426f" stroke-width="1.5" /><text x="211" y="90.5" font-size="12" font-weight="700" fill="#7a2a4d" text-anchor="middle">2</text><text x="211" y="118" font-size="12.5" font-weight="700" fill="#7a2a4d" text-anchor="middle">交互采样</text><text x="211" y="142" font-size="10.5" fill="#4c5770" text-anchor="middle">收集轨迹数据</text><text x="211" y="162" font-size="10.5" fill="#4c5770" text-anchor="middle">探索与经验回放</text>
+  <rect x="284" y="62" width="122" height="138" rx="12" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><circle cx="345" cy="86" r="14" fill="#fff8fb" stroke="#b0426f" stroke-width="1.5" /><text x="345" y="90.5" font-size="12" font-weight="700" fill="#7a2a4d" text-anchor="middle">3</text><text x="345" y="118" font-size="12.5" font-weight="700" fill="#7a2a4d" text-anchor="middle">更新策略</text><text x="345" y="142" font-size="10.5" fill="#4c5770" text-anchor="middle">PPO 或 SAC</text><text x="345" y="162" font-size="10.5" fill="#4c5770" text-anchor="middle">评论家估价值</text>
+  <rect x="418" y="62" width="122" height="138" rx="12" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><circle cx="479" cy="86" r="14" fill="#fff8fb" stroke="#b0426f" stroke-width="1.5" /><text x="479" y="90.5" font-size="12" font-weight="700" fill="#7a2a4d" text-anchor="middle">4</text><text x="479" y="118" font-size="12.5" font-weight="700" fill="#7a2a4d" text-anchor="middle">迁移验证</text><text x="479" y="142" font-size="10.5" fill="#4c5770" text-anchor="middle">域随机化与真机</text><text x="479" y="162" font-size="10.5" fill="#4c5770" text-anchor="middle">安全兜底测试</text>
+  <rect x="16" y="208" width="528" height="24" rx="8" fill="#fff8fb" stroke="#f3d2e1" stroke-width="1.5" /><text x="280" y="224" font-size="11" font-weight="600" fill="#161d2e" text-anchor="middle">奖励写歪了，机器人专挑高分捷径不干正事</text>
+  <text x="16" y="244" font-size="10.5" fill="#7c879d">仿真里满分策略直接上真机，现实差距一碰就碎</text>
+</svg>

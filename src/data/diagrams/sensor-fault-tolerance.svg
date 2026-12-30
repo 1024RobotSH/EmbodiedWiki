@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="传感器故障检测与容错示意图：传感器故障检测与容错四步：残差生成、故障判定、隔离与降级、故障注入验证" xmlns="http://www.w3.org/2000/svg" data-layout="steps">
+  <defs>
+    <marker id="arrf849" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2f7f6f" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">传感器故障检测与容错：坏数据别拖垮整机</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">残差检测、冗余投票、隔离降级，还要故障注入演练</text>
+  <rect x="16" y="62" width="122" height="138" rx="12" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><circle cx="77" cy="86" r="14" fill="#f7fbfa" stroke="#2f7f6f" stroke-width="1.5" /><text x="77" y="90.5" font-size="12" font-weight="700" fill="#20564b" text-anchor="middle">1</text><text x="77" y="118" font-size="12.5" font-weight="700" fill="#20564b" text-anchor="middle">产残差</text><text x="77" y="142" font-size="10.5" fill="#4c5770" text-anchor="middle">模型预测比观测</text><text x="77" y="162" font-size="10.5" fill="#4c5770" text-anchor="middle">看偏差是否异常</text>
+  <rect x="150" y="62" width="122" height="138" rx="12" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><circle cx="211" cy="86" r="14" fill="#f7fbfa" stroke="#2f7f6f" stroke-width="1.5" /><text x="211" y="90.5" font-size="12" font-weight="700" fill="#20564b" text-anchor="middle">2</text><text x="211" y="118" font-size="12.5" font-weight="700" fill="#20564b" text-anchor="middle">判故障</text><text x="211" y="142" font-size="10.5" fill="#4c5770" text-anchor="middle">阈值统计或学习</text><text x="211" y="162" font-size="10.5" fill="#4c5770" text-anchor="middle">定位哪个传感器</text>
+  <rect x="284" y="62" width="122" height="138" rx="12" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><circle cx="345" cy="86" r="14" fill="#f7fbfa" stroke="#2f7f6f" stroke-width="1.5" /><text x="345" y="90.5" font-size="12" font-weight="700" fill="#20564b" text-anchor="middle">3</text><text x="345" y="118" font-size="12.5" font-weight="700" fill="#20564b" text-anchor="middle">做隔离</text><text x="345" y="142" font-size="10.5" fill="#4c5770" text-anchor="middle">降权切换或剔除</text><text x="345" y="162" font-size="10.5" fill="#4c5770" text-anchor="middle">进入降级模式</text>
+  <rect x="418" y="62" width="122" height="138" rx="12" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><circle cx="479" cy="86" r="14" fill="#f7fbfa" stroke="#2f7f6f" stroke-width="1.5" /><text x="479" y="90.5" font-size="12" font-weight="700" fill="#20564b" text-anchor="middle">4</text><text x="479" y="118" font-size="12.5" font-weight="700" fill="#20564b" text-anchor="middle">故障注入</text><text x="479" y="142" font-size="10.5" fill="#4c5770" text-anchor="middle">人为断线遮挡漂移</text><text x="479" y="162" font-size="10.5" fill="#4c5770" text-anchor="middle">验证容错动作</text>
+  <rect x="16" y="208" width="528" height="24" rx="8" fill="#f7fbfa" stroke="#d1e7e0" stroke-width="1.5" /><text x="280" y="224" font-size="11" font-weight="600" fill="#161d2e" text-anchor="middle">同款多装几个不等于容错，共因失效会一起坏</text>
+  <text x="16" y="244" font-size="10.5" fill="#7c879d">只报警不隔离，坏数据照样流进控制器</text>
+</svg>

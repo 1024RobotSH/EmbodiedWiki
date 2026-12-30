@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="刚体接触与摩擦建模示意图：刚体接触与摩擦建模：碰撞检测、法向约束、切向摩擦与数值求解" xmlns="http://www.w3.org/2000/svg" data-layout="flow">
+  <defs>
+    <marker id="arr8005" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2f7f6f" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">刚体接触与摩擦建模：撑得住又不许穿过去</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">碰撞检测、法向不可穿透与切向摩擦锥共同决定接触行为</text>
+  <rect x="16" y="70" width="117" height="76" rx="12" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><text x="74.5" y="98" font-size="12.5" font-weight="700" fill="#20564b" text-anchor="middle">碰撞检测</text><text x="74.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">找接触点法线</text><text x="74.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">算穿透深度</text><line x1="135" y1="108" x2="150" y2="108" stroke="#2f7f6f" stroke-width="1.6" marker-end="url(#arr8005)" />
+  <rect x="153" y="70" width="117" height="76" rx="12" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><text x="211.5" y="98" font-size="12.5" font-weight="700" fill="#20564b" text-anchor="middle">法向约束</text><text x="211.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">阻止互相穿透</text><text x="211.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">产生支撑力</text><line x1="272" y1="108" x2="287" y2="108" stroke="#2f7f6f" stroke-width="1.6" marker-end="url(#arr8005)" />
+  <rect x="290" y="70" width="117" height="76" rx="12" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><text x="348.5" y="98" font-size="12.5" font-weight="700" fill="#20564b" text-anchor="middle">切向摩擦</text><text x="348.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">限制切向力</text><text x="348.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">超限则滑动</text><line x1="409" y1="108" x2="424" y2="108" stroke="#2f7f6f" stroke-width="1.6" marker-end="url(#arr8005)" />
+  <rect x="427" y="70" width="117" height="76" rx="12" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><text x="485.5" y="98" font-size="12.5" font-weight="700" fill="#20564b" text-anchor="middle">数值求解</text><text x="485.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">步长刚度匹配</text><text x="485.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">防抖动穿透</text>
+  <rect x="16" y="168" width="528" height="44" rx="10" fill="#f7fbfa" stroke="#d1e7e0" stroke-width="1.5" /><text x="280" y="187" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">法向不许穿，切向按摩擦锥给力</text><text x="280" y="204" font-size="10.5" fill="#4c5770" text-anchor="middle">摩擦系数不是越大越好，会掩盖失败</text>
+  <text x="16" y="240" font-size="10.5" fill="#7c879d">关键步骤：碰撞检测 → 法向约束 → 切向摩擦 → 数值求解</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="硬件在环仿真示意图：硬件在环仿真：虚拟对象、真实控制器、故障注入与结果回溯" xmlns="http://www.w3.org/2000/svg" data-layout="stack">
+  <defs>
+    <marker id="arr9ba0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2f7f6f" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">硬件在环仿真：真控制器，假机器人</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">真实接口与故障注入，才能在实验室里验证安全逻辑</text>
+  <rect x="16" y="62" width="528" height="32" rx="9" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><rect x="16" y="62" width="6" height="32" rx="3" fill="#2f7f6f" /><text x="34" y="83" font-size="12" font-weight="700" fill="#20564b">虚拟对象</text><text x="176" y="83" font-size="10.5" fill="#4c5770">电机与机械臂，实时步长求解</text>
+  <rect x="16" y="102" width="528" height="32" rx="9" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><rect x="16" y="102" width="6" height="32" rx="3" fill="#2f7f6f" /><text x="34" y="123" font-size="12" font-weight="700" fill="#20564b">真实控制器</text><text x="176" y="123" font-size="10.5" fill="#4c5770">跑原厂固件，经电气接口相连</text>
+  <rect x="16" y="142" width="528" height="32" rx="9" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><rect x="16" y="142" width="6" height="32" rx="3" fill="#2f7f6f" /><text x="34" y="163" font-size="12" font-weight="700" fill="#20564b">故障注入</text><text x="176" y="163" font-size="10.5" fill="#4c5770">丢包断线堵转，检验保护逻辑</text>
+  <rect x="16" y="182" width="528" height="32" rx="9" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><rect x="16" y="182" width="6" height="32" rx="3" fill="#2f7f6f" /><text x="34" y="203" font-size="12" font-weight="700" fill="#20564b">结果回溯</text><text x="176" y="203" font-size="10.5" fill="#4c5770">记录波形成文，迭代安全策略</text>
+  <text x="16" y="236" font-size="10.5" fill="#7c879d">真控制器接假对象，代价小风险低</text>
+  <text x="16" y="246" font-size="10.5" fill="#7c879d">不注入故障，测的只是正常路径</text>
+</svg>

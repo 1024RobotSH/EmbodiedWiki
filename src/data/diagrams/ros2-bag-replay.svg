@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="ROS 2 数据记录与回放示意图：ROS 2 数据记录与回放：选择话题、订阅录制、按时间重放、离线复现" xmlns="http://www.w3.org/2000/svg" data-layout="stack">
+  <defs>
+    <marker id="arrb792" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#c26a2f" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">ROS 2 数据记录与回放：录下来的是时间轴，不只是消息</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">录制看 QoS 与带宽，回放看时钟与时间戳对齐</text>
+  <rect x="16" y="62" width="528" height="32" rx="9" fill="#fff5ec" stroke="#f6dcc4" stroke-width="1.5" /><rect x="16" y="62" width="6" height="32" rx="3" fill="#c26a2f" /><text x="34" y="83" font-size="12" font-weight="700" fill="#7a3d14">选择话题</text><text x="176" y="83" font-size="10.5" fill="#4c5770">按需筛选，避开高频大消息</text>
+  <rect x="16" y="102" width="528" height="32" rx="9" fill="#fff5ec" stroke="#f6dcc4" stroke-width="1.5" /><rect x="16" y="102" width="6" height="32" rx="3" fill="#c26a2f" /><text x="34" y="123" font-size="12" font-weight="700" fill="#7a3d14">订阅录制</text><text x="176" y="123" font-size="10.5" fill="#4c5770">匹配 QoS，写入数据库或 MCAP</text>
+  <rect x="16" y="142" width="528" height="32" rx="9" fill="#fff5ec" stroke="#f6dcc4" stroke-width="1.5" /><rect x="16" y="142" width="6" height="32" rx="3" fill="#c26a2f" /><text x="34" y="163" font-size="12" font-weight="700" fill="#7a3d14">按时间重放</text><text x="176" y="163" font-size="10.5" fill="#4c5770">统一发布时钟，支持倍速与区间</text>
+  <rect x="16" y="182" width="528" height="32" rx="9" fill="#fff5ec" stroke="#f6dcc4" stroke-width="1.5" /><rect x="16" y="182" width="6" height="32" rx="3" fill="#c26a2f" /><text x="34" y="203" font-size="12" font-weight="700" fill="#7a3d14">离线复现</text><text x="176" y="203" font-size="10.5" fill="#4c5770">对比新旧版本，形成回归用例</text>
+  <text x="16" y="236" font-size="10.5" fill="#7c879d">现场录一次，离线复现无数次</text>
+  <text x="16" y="246" font-size="10.5" fill="#7c879d">回放务必开启仿真时间，否则时间戳对不上</text>
+</svg>

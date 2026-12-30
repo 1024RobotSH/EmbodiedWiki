@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="电机参数辨识与自整定示意图：电机参数辨识与自整定四步：信号注入、旋转辨识、惯量估计、控制器增益计算" xmlns="http://www.w3.org/2000/svg" data-layout="flow">
+  <defs>
+    <marker id="arr5538" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#6b4bd6" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">电机参数辨识与自整定：先摸清电机脾气</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">电气参数静止测，机械参数转起来测</text>
+  <rect x="16" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="74.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">注信号</text><text x="74.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">静止注入直流高频</text><text x="74.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">测电阻与电感</text><line x1="135" y1="108" x2="150" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arr5538)" />
+  <rect x="153" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="211.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">转起来</text><text x="211.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">空载或已知负载</text><text x="211.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">测反电动势与摩擦</text><line x1="272" y1="108" x2="287" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arr5538)" />
+  <rect x="290" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="348.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">估惯量</text><text x="348.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">看转矩与加速度</text><text x="348.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">算转动惯量</text><line x1="409" y1="108" x2="424" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arr5538)" />
+  <rect x="427" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="485.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">设增益</text><text x="485.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">换算电流环参数</text><text x="485.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">交叉验证再上线</text>
+  <rect x="16" y="168" width="528" height="44" rx="10" fill="#faf8ff" stroke="#ddd2fb" stroke-width="1.5" /><text x="280" y="187" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">闭环开着做辨识，注入信号会被控制器抵消</text><text x="280" y="204" font-size="10.5" fill="#4c5770" text-anchor="middle">带重载转着测惯量，把负载也算进电机里了</text>
+  <text x="16" y="240" font-size="10.5" fill="#7c879d">关键步骤：注信号 → 转起来 → 估惯量 → 设增益</text>
+</svg>

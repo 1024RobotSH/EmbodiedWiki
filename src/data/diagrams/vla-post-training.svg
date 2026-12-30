@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="VLA 后训练与强化微调示意图：VLA 后训练与强化微调四步：基座选择、监督微调、偏好强化优化、混合回放与验收" xmlns="http://www.w3.org/2000/svg" data-layout="flow">
+  <defs>
+    <marker id="arrba33" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#6b4bd6" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">VLA 后训练与强化微调：通用大脑落地要再练一遍</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">先监督微调打底，再用偏好或强化微调提成功率</text>
+  <rect x="16" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="74.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">选基座</text><text x="74.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">开源或自研 VLA</text><text x="74.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">确认本体接口</text><line x1="135" y1="108" x2="150" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arrba33)" />
+  <rect x="153" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="211.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">监督微调</text><text x="211.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">领域示范适配</text><text x="211.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">新夹爪与新场景</text><line x1="272" y1="108" x2="287" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arrba33)" />
+  <rect x="290" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="348.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">偏好强化</text><text x="348.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">成功失败反馈微调</text><text x="348.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">提升成功率鲁棒</text><line x1="409" y1="108" x2="424" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arrba33)" />
+  <rect x="427" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="485.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">混合回放</text><text x="485.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">防遗忘并评估</text><text x="485.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">真机分任务验收</text>
+  <rect x="16" y="168" width="528" height="44" rx="10" fill="#faf8ff" stroke="#ddd2fb" stroke-width="1.5" /><text x="280" y="187" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">只拿新任务数据猛调，旧能力忘光遇变就崩</text><text x="280" y="204" font-size="10.5" fill="#4c5770" text-anchor="middle">离线指标好看不算数，真机延迟与安全回滚先测</text>
+  <text x="16" y="240" font-size="10.5" fill="#7c879d">关键步骤：选基座 → 监督微调 → 偏好强化 → 混合回放</text>
+</svg>

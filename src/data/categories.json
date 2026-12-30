@@ -20,7 +20,14 @@
       "least-squares",
       "eigenvalue-decomposition",
       "graph-theory",
-      "information-theory"
+      "information-theory",
+      "lie-groups",
+      "signal-processing",
+      "convex-optimization",
+      "bayesian-inference",
+      "numerical-linear-algebra",
+      "graphical-models",
+      "ode-numerical"
     ]
   },
   {
@@ -44,7 +51,16 @@
       "grasp-planning",
       "dexterous-hand",
       "in-hand-manipulation",
-      "teleoperation"
+      "teleoperation",
+      "jacobian",
+      "mobile-base",
+      "workspace-dexterity",
+      "exoskeleton-mechanism",
+      "series-elastic-actuator",
+      "dh-parameters",
+      "statics",
+      "gripper-tooling",
+      "robot-performance"
     ]
   },
   {
@@ -65,7 +81,17 @@
       "interrupt",
       "i2c",
       "spi",
-      "rtos"
+      "rtos",
+      "uart",
+      "power-battery",
+      "clock-watchdog",
+      "signal-conditioning",
+      "wireless-communication",
+      "embedded-linux",
+      "ethercat",
+      "fpga",
+      "emc-reliability",
+      "ota-bootloader"
     ]
   },
   {
@@ -86,7 +112,16 @@
       "stepper-motor",
       "torque",
       "hall-sensor",
-      "direct-drive"
+      "direct-drive",
+      "inertia-matching",
+      "servo-loops",
+      "motor-thermal",
+      "power-stage",
+      "brushed-coreless-motor",
+      "motor-identification",
+      "linear-motor",
+      "novel-actuators",
+      "sto"
     ]
   },
   {
@@ -108,7 +143,17 @@
       "ultrasonic-sensor",
       "tactile-sensor",
       "sensor-calibration",
-      "sensor-fusion"
+      "sensor-fusion",
+      "hand-eye-calibration",
+      "time-synchronization",
+      "joint-torque",
+      "sensor-selection",
+      "mmwave-radar",
+      "event-camera",
+      "microphone-array",
+      "electronic-skin",
+      "magnetometer",
+      "sensor-fault-tolerance"
     ]
   },
   {
@@ -130,7 +175,17 @@
       "stereo-vision",
       "optical-flow",
       "reconstruction-3d",
-      "occupancy-grid"
+      "occupancy-grid",
+      "camera-model",
+      "pose-6d",
+      "multi-object-tracking",
+      "point-cloud-registration",
+      "monocular-depth",
+      "3d-object-detection",
+      "contrastive-learning",
+      "camera-lidar-fusion",
+      "nerf-3dgs",
+      "anomaly-detection"
     ]
   },
   {
@@ -151,7 +206,16 @@
       "kalman-filter",
       "particle-filter",
       "costmap",
-      "autonomous-exploration"
+      "autonomous-exploration",
+      "vio",
+      "loop-closure-factor-graph",
+      "relocalization",
+      "sampling-based-planning",
+      "semantic-map-scene-graph",
+      "vln",
+      "dynamic-navigation",
+      "multi-robot-navigation",
+      "trajectory-optimization"
     ]
   },
   {
@@ -174,7 +238,17 @@
       "lqr",
       "whole-body-control",
       "biped-locomotion",
-      "force-assembly"
+      "force-assembly",
+      "state-space-control",
+      "system-identification",
+      "computed-torque",
+      "learning-control",
+      "robust-control",
+      "control-barrier-function",
+      "mobile-robot-tracking",
+      "rehab-control",
+      "digital-control",
+      "control-allocation"
     ]
   },
   {
@@ -196,7 +270,17 @@
       "loss-function",
       "overfitting",
       "imitation-data-pipeline",
-      "model-distillation"
+      "model-distillation",
+      "sequence-attention",
+      "generative-models",
+      "self-supervised-learning",
+      "rl-algorithms",
+      "irl-dagger",
+      "training-engineering",
+      "quantization-pruning",
+      "graph-neural-network",
+      "multimodal-learning",
+      "ood-generalization"
     ]
   },
   {
@@ -219,7 +303,16 @@
       "finetuning",
       "world-model",
       "data-scaling-law",
-      "video-pretraining"
+      "video-pretraining",
+      "embodied-foundation-model",
+      "action-tokenization",
+      "flow-matching",
+      "vla-post-training",
+      "clip-alignment",
+      "long-horizon-planning",
+      "dual-system",
+      "tamp",
+      "spatial-intelligence"
     ]
   },
   {
@@ -240,7 +333,17 @@
       "nav2",
       "ros2-control",
       "dds",
-      "edge-deployment"
+      "edge-deployment",
+      "behavior-tree",
+      "ros2-bag-replay",
+      "launch-lifecycle",
+      "rclcpp-rclpy",
+      "realtime-tuning",
+      "xacro-sdf",
+      "robot-observability",
+      "ci-cd-container",
+      "remote-maintenance",
+      "sil-hil-testing"
     ]
   },
   {
@@ -261,7 +364,16 @@
       "gazebo",
       "physics-engine",
       "synthetic-data",
-      "differentiable-simulation"
+      "differentiable-simulation",
+      "usd-asset-pipeline",
+      "gpu-parallel-sim",
+      "sim-calibration",
+      "rigid-contact-friction",
+      "sensor-simulation",
+      "soft-body-simulation",
+      "human-biomechanics",
+      "hardware-in-the-loop",
+      "sim-accuracy-validation"
     ]
   },
   {

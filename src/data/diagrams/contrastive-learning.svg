@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="自监督与对比学习示意图：自监督与对比学习四步：无标注数据、构造正负样本、对比训练、下游迁移微调" xmlns="http://www.w3.org/2000/svg" data-layout="stack">
+  <defs>
+    <marker id="arrc22b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2f5fd0" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">自监督与对比学习：自己给自己出题</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">同一张图的两种变形越近，不同样本越远</text>
+  <rect x="16" y="62" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="62" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="83" font-size="12" font-weight="700" fill="#1e3a8a">取无标注数据</text><text x="176" y="83" font-size="10.5" fill="#4c5770">海量图像或视频，不依赖人工标签</text>
+  <rect x="16" y="102" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="102" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="123" font-size="12" font-weight="700" fill="#1e3a8a">造正负对</text><text x="176" y="123" font-size="10.5" fill="#4c5770">同一图两种增广，不同图互为负样本</text>
+  <rect x="16" y="142" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="142" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="163" font-size="12" font-weight="700" fill="#1e3a8a">对比训练</text><text x="176" y="163" font-size="10.5" fill="#4c5770">拉近正对推远负对，学得通用特征</text>
+  <rect x="16" y="182" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="182" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="203" font-size="12" font-weight="700" fill="#1e3a8a">迁移微调</text><text x="176" y="203" font-size="10.5" fill="#4c5770">线性探测或少量标注，用于检测抓取</text>
+  <text x="16" y="236" font-size="10.5" fill="#7c879d">增广设计不对，模型学到的可能是颜色或裁剪位置捷径</text>
+  <text x="16" y="246" font-size="10.5" fill="#7c879d">batch 太小负样本不够，特征容易一起坍塌</text>
+</svg>

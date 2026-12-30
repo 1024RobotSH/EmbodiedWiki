@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="信号处理基础示意图：信号从连续波形到采样量化、滤波拆频、特征提取的四步流程" xmlns="http://www.w3.org/2000/svg" data-layout="stack">
+  <defs>
+    <marker id="arr5f64" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2f5fd0" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">信号处理基础：从波形到可用数字</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">采样、滤波、频域分析，每一步都会影响后面</text>
+  <rect x="16" y="62" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="62" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="83" font-size="12" font-weight="700" fill="#1e3a8a">连续信号</text><text x="176" y="83" font-size="10.5" fill="#4c5770">传感器输出电压，随时间连续变化</text>
+  <rect x="16" y="102" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="102" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="123" font-size="12" font-weight="700" fill="#1e3a8a">采样量化</text><text x="176" y="123" font-size="10.5" fill="#4c5770">按固定频率取值，转成离散数字</text>
+  <rect x="16" y="142" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="142" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="163" font-size="12" font-weight="700" fill="#1e3a8a">滤波拆频</text><text x="176" y="163" font-size="10.5" fill="#4c5770">低通去噪带通选频，傅里叶看成分</text>
+  <rect x="16" y="182" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="182" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="203" font-size="12" font-weight="700" fill="#1e3a8a">还原特征</text><text x="176" y="203" font-size="10.5" fill="#4c5770">看主频或积分，供控制与识别用</text>
+  <text x="16" y="236" font-size="10.5" fill="#7c879d">采样率至少是最高频率两倍，前端抗混叠滤波不能省</text>
+  <text x="16" y="246" font-size="10.5" fill="#7c879d">滤波器有相位延迟，放进控制回路前先算清稳定裕度</text>
+</svg>

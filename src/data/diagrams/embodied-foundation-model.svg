@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="具身基础模型总览示意图：具身基础模型总览四步：多源数据预训练、统一表征、迁移适配、部署兜底" xmlns="http://www.w3.org/2000/svg" data-layout="flow">
+  <defs>
+    <marker id="arr8cf0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#6b4bd6" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">具身基础模型总览：给机器人一个见过世面的大脑</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">预训练换泛化，实时与安全仍要靠工程兜底</text>
+  <rect x="16" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="74.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">多源数据</text><text x="74.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">图文视频与真机轨迹</text><text x="74.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">大规模混合预训练</text><line x1="135" y1="108" x2="150" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arr8cf0)" />
+  <rect x="153" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="211.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">统一表示</text><text x="211.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">视觉语言动作对齐</text><text x="211.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">一个模型多任务</text><line x1="272" y1="108" x2="287" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arr8cf0)" />
+  <rect x="290" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="348.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">迁移适配</text><text x="348.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">少量微调或提示</text><text x="348.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">新物体新场景</text><line x1="409" y1="108" x2="424" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arr8cf0)" />
+  <rect x="427" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="485.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">部署兜底</text><text x="485.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">频率延迟与安全</text><text x="485.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">分层规划加监控</text>
+  <rect x="16" y="168" width="528" height="44" rx="10" fill="#faf8ff" stroke="#ddd2fb" stroke-width="1.5" /><text x="280" y="187" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">演示视频流畅不等于能上岗，成功率与恢复才是指标</text><text x="280" y="204" font-size="10.5" fill="#4c5770" text-anchor="middle">推理慢半拍，端到端输出直接送电机很容易出事</text>
+  <text x="16" y="240" font-size="10.5" fill="#7c879d">关键步骤：多源数据 → 统一表示 → 迁移适配 → 部署兜底</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="长程任务规划与记忆示意图：长程任务规划与记忆四步：目标理解、任务分解、执行监控重规划、记忆维护" xmlns="http://www.w3.org/2000/svg" data-layout="flow">
+  <defs>
+    <marker id="arr8dbb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#6b4bd6" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">长程任务规划与记忆：大目标拆成一步步能干的事</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">规划、执行、检查、记忆，闭环缺一不可</text>
+  <rect x="16" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="74.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">理解目标</text><text x="74.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">解析复杂指令</text><text x="74.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">列子任务与依赖</text><line x1="135" y1="108" x2="150" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arr8dbb)" />
+  <rect x="153" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="211.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">分解规划</text><text x="211.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">调用技能与工具</text><text x="211.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">语言模型或任务规划</text><line x1="272" y1="108" x2="287" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arr8dbb)" />
+  <rect x="290" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="348.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">执行监控</text><text x="348.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">看结果是否完成</text><text x="348.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">失败重试或重规划</text><line x1="409" y1="108" x2="424" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arr8dbb)" />
+  <rect x="427" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="485.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">记忆维护</text><text x="485.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">存状态与偏好</text><text x="485.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">摘要压缩长期保存</text>
+  <rect x="16" y="168" width="528" height="44" rx="10" fill="#faf8ff" stroke="#ddd2fb" stroke-width="1.5" /><text x="280" y="187" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">一次生成全程计划照着做，环境一变步步全错</text><text x="280" y="204" font-size="10.5" fill="#4c5770" text-anchor="middle">不验证子任务结果，错误一路累积到最后才发现</text>
+  <text x="16" y="240" font-size="10.5" fill="#7c879d">关键步骤：理解目标 → 分解规划 → 执行监控 → 记忆维护</text>
+</svg>

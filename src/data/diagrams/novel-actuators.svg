@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="新型执行器示意图：新型执行器四步：特性对比、材料选择、放大机构配套、非线性建模保护" xmlns="http://www.w3.org/2000/svg" data-layout="flow">
+  <defs>
+    <marker id="arrad51" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#6b4bd6" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">新型执行器：不同原理，各补一块短板</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">压电快而短，记忆合金力大而慢，气动天然柔顺</text>
+  <rect x="16" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="74.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">看特性</text><text x="74.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">行程力与带宽</text><text x="74.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">对比传统电机</text><line x1="135" y1="108" x2="150" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arrad51)" />
+  <rect x="153" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="211.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">选材料</text><text x="211.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">压电记忆合金或气动</text><text x="211.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">匹配场景需求</text><line x1="272" y1="108" x2="287" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arrad51)" />
+  <rect x="290" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="348.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">配放大</text><text x="348.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">柔性放大或气阀</text><text x="348.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">兼顾行程与安全</text><line x1="409" y1="108" x2="424" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arrad51)" />
+  <rect x="427" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="485.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">做建模</text><text x="485.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">滞回与非线性</text><text x="485.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">限流限压保护</text>
+  <rect x="16" y="168" width="528" height="44" rx="10" fill="#faf8ff" stroke="#ddd2fb" stroke-width="1.5" /><text x="280" y="187" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">压电要放大、记忆合金怕热、气动怕漏，选型先看短板</text><text x="280" y="204" font-size="10.5" fill="#4c5770" text-anchor="middle">拿新奇参数当万能，寿命与带宽很快会在现场暴露</text>
+  <text x="16" y="240" font-size="10.5" fill="#7c879d">关键步骤：看特性 → 选材料 → 配放大 → 做建模</text>
+</svg>

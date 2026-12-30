@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="GPU 并行仿真示意图：GPU 并行仿真：批量状态、批量物理、批量推理与批量反馈" xmlns="http://www.w3.org/2000/svg" data-layout="flow">
+  <defs>
+    <marker id="arr39e8" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2f7f6f" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">GPU 并行仿真：一次调用，同时推进上千个环境</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">状态批量化是前提，显存决定实例上限</text>
+  <rect x="16" y="70" width="117" height="76" rx="12" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><text x="74.5" y="98" font-size="12.5" font-weight="700" fill="#20564b" text-anchor="middle">批量状态</text><text x="74.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">显存张量</text><text x="74.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">每行一个实例</text><line x1="135" y1="108" x2="150" y2="108" stroke="#2f7f6f" stroke-width="1.6" marker-end="url(#arr39e8)" />
+  <rect x="153" y="70" width="117" height="76" rx="12" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><text x="211.5" y="98" font-size="12.5" font-weight="700" fill="#20564b" text-anchor="middle">批量物理</text><text x="211.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">同时积分求解</text><text x="211.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">同步接触计算</text><line x1="272" y1="108" x2="287" y2="108" stroke="#2f7f6f" stroke-width="1.6" marker-end="url(#arr39e8)" />
+  <rect x="290" y="70" width="117" height="76" rx="12" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><text x="348.5" y="98" font-size="12.5" font-weight="700" fill="#20564b" text-anchor="middle">批量推理</text><text x="348.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">同一策略网络</text><text x="348.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">一次处理整批观测</text><line x1="409" y1="108" x2="424" y2="108" stroke="#2f7f6f" stroke-width="1.6" marker-end="url(#arr39e8)" />
+  <rect x="427" y="70" width="117" height="76" rx="12" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><text x="485.5" y="98" font-size="12.5" font-weight="700" fill="#20564b" text-anchor="middle">批量反馈</text><text x="485.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">并行输出样本</text><text x="485.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">供训练反复采样</text>
+  <rect x="16" y="168" width="528" height="44" rx="10" fill="#f7fbfa" stroke="#d1e7e0" stroke-width="1.5" /><text x="280" y="187" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">吞吐靠并行，利用率靠布局</text><text x="280" y="204" font-size="10.5" fill="#4c5770" text-anchor="middle">状态不批量化，GPU 只会更慢</text>
+  <text x="16" y="240" font-size="10.5" fill="#7c879d">关键步骤：批量状态 → 批量物理 → 批量推理 → 批量反馈</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="行为树与任务编排示意图：行为树任务编排：条件判断、选择分支、动作执行与结果反馈" xmlns="http://www.w3.org/2000/svg" data-layout="stack">
+  <defs>
+    <marker id="arrb7d1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#c26a2f" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">行为树与任务编排：条件在前，动作在后，失败自动换备选</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">从根节点每拍重新滴答，条件满足的分支才被唤醒执行</text>
+  <rect x="16" y="62" width="528" height="32" rx="9" fill="#fff5ec" stroke="#f6dcc4" stroke-width="1.5" /><rect x="16" y="62" width="6" height="32" rx="3" fill="#c26a2f" /><text x="34" y="83" font-size="12" font-weight="700" fill="#7a3d14">条件判断</text><text x="176" y="83" font-size="10.5" fill="#4c5770">电量与门状态，只读不动作</text>
+  <rect x="16" y="102" width="528" height="32" rx="9" fill="#fff5ec" stroke="#f6dcc4" stroke-width="1.5" /><rect x="16" y="102" width="6" height="32" rx="3" fill="#c26a2f" /><text x="34" y="123" font-size="12" font-weight="700" fill="#7a3d14">选择分支</text><text x="176" y="123" font-size="10.5" fill="#4c5770">按优先级挑选，失败则换备选</text>
+  <rect x="16" y="142" width="528" height="32" rx="9" fill="#fff5ec" stroke="#f6dcc4" stroke-width="1.5" /><rect x="16" y="142" width="6" height="32" rx="3" fill="#c26a2f" /><text x="34" y="163" font-size="12" font-weight="700" fill="#7a3d14">动作执行</text><text x="176" y="163" font-size="10.5" fill="#4c5770">导航或抓取，异步运行可中断</text>
+  <rect x="16" y="182" width="528" height="32" rx="9" fill="#fff5ec" stroke="#f6dcc4" stroke-width="1.5" /><rect x="16" y="182" width="6" height="32" rx="3" fill="#c26a2f" /><text x="34" y="203" font-size="12" font-weight="700" fill="#7a3d14">结果反馈</text><text x="176" y="203" font-size="10.5" fill="#4c5770">写回黑板状态，决定下一拍</text>
+  <text x="16" y="236" font-size="10.5" fill="#7c879d">逻辑局部化，改一个动作只动一根枝</text>
+  <text x="16" y="246" font-size="10.5" fill="#7c879d">动作节点只做一件事，判断交给条件节点</text>
+</svg>

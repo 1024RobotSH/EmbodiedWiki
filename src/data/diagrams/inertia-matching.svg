@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="惯量匹配与电机选型示意图：惯量匹配与电机选型四步：负载惯量折算、减速比选择、转矩核算、温升验证" xmlns="http://www.w3.org/2000/svg" data-layout="flow">
+  <defs>
+    <marker id="arr3038" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#6b4bd6" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">惯量匹配与电机选型：转矩够只是入门</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">惯量比、峰值转矩、温升要一起过</text>
+  <rect x="16" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="74.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">算负载</text><text x="74.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">质量与转动惯量</text><text x="74.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">折算到电机轴</text><line x1="135" y1="108" x2="150" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arr3038)" />
+  <rect x="153" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="211.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">选减速比</text><text x="211.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">按平方缩放惯量</text><text x="211.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">兼顾转速与背隙</text><line x1="272" y1="108" x2="287" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arr3038)" />
+  <rect x="290" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="348.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">核转矩</text><text x="348.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">加速与摩擦峰值</text><text x="348.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">连续与峰值都留余量</text><line x1="409" y1="108" x2="424" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arr3038)" />
+  <rect x="427" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="485.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">验温升</text><text x="485.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">按运动曲线仿真</text><text x="485.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">实测电流与温升</text>
+  <rect x="16" y="168" width="528" height="44" rx="10" fill="#faf8ff" stroke="#ddd2fb" stroke-width="1.5" /><text x="280" y="187" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">只算转矩不算惯量，电机一加速就啸叫甚至失步</text><text x="280" y="204" font-size="10.5" fill="#4c5770" text-anchor="middle">漏算工具与连杆惯量，理论够用实测却过热</text>
+  <text x="16" y="240" font-size="10.5" fill="#7c879d">关键步骤：算负载 → 选减速比 → 核转矩 → 验温升</text>
+</svg>

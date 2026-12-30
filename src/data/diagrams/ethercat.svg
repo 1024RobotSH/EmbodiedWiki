@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="EtherCAT 工业以太网示意图：EtherCAT 四步：拓扑布线、数据映射、分布式时钟同步、周期运行与监测" xmlns="http://www.w3.org/2000/svg" data-layout="flow">
+  <defs>
+    <marker id="arraa98" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#3f8a3f" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">EtherCAT 工业以太网：数据帧穿过所有从站</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">飞读飞写加分布式时钟，换来多轴同步</text>
+  <rect x="16" y="70" width="117" height="76" rx="12" fill="#f0f8ef" stroke="#d3e9d1" stroke-width="1.5" /><text x="74.5" y="98" font-size="12.5" font-weight="700" fill="#245a24" text-anchor="middle">拓扑布线</text><text x="74.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">主站串接各从站</text><text x="74.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">按顺序配置 ESI</text><line x1="135" y1="108" x2="150" y2="108" stroke="#3f8a3f" stroke-width="1.6" marker-end="url(#arraa98)" />
+  <rect x="153" y="70" width="117" height="76" rx="12" fill="#f0f8ef" stroke="#d3e9d1" stroke-width="1.5" /><text x="211.5" y="98" font-size="12.5" font-weight="700" fill="#245a24" text-anchor="middle">映射数据</text><text x="211.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">过程数据对象</text><text x="211.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">每周期收发指令</text><line x1="272" y1="108" x2="287" y2="108" stroke="#3f8a3f" stroke-width="1.6" marker-end="url(#arraa98)" />
+  <rect x="290" y="70" width="117" height="76" rx="12" fill="#f0f8ef" stroke="#d3e9d1" stroke-width="1.5" /><text x="348.5" y="98" font-size="12.5" font-weight="700" fill="#245a24" text-anchor="middle">同步时钟</text><text x="348.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">分布式时钟校准</text><text x="348.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">多轴同刻采样</text><line x1="409" y1="108" x2="424" y2="108" stroke="#3f8a3f" stroke-width="1.6" marker-end="url(#arraa98)" />
+  <rect x="427" y="70" width="117" height="76" rx="12" fill="#f0f8ef" stroke="#d3e9d1" stroke-width="1.5" /><text x="485.5" y="98" font-size="12.5" font-weight="700" fill="#245a24" text-anchor="middle">跑周期</text><text x="485.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">常见几百微秒</text><text x="485.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">监测丢帧与抖动</text>
+  <rect x="16" y="168" width="528" height="44" rx="10" fill="#f8fcf7" stroke="#d3e9d1" stroke-width="1.5" /><text x="280" y="187" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">从站顺序或 ESI 配错，总线直接起不来</text><text x="280" y="204" font-size="10.5" fill="#4c5770" text-anchor="middle">网线屏蔽与接地没做好，丢帧会以随机周期抖动出现</text>
+  <text x="16" y="240" font-size="10.5" fill="#7c879d">关键步骤：拓扑布线 → 映射数据 → 同步时钟 → 跑周期</text>
+</svg>

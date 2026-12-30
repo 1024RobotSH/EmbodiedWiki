@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="多目标跟踪示意图：多目标跟踪四步：逐帧检测、卡尔曼运动预测、数据关联、轨迹生命周期管理" xmlns="http://www.w3.org/2000/svg" data-layout="steps">
+  <defs>
+    <marker id="arrdf96" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2f5fd0" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">多目标跟踪：每一帧都要认得同一个人</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">预测、匹配、外观特征，一起防止 ID 乱跳</text>
+  <rect x="16" y="62" width="122" height="138" rx="12" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><circle cx="77" cy="86" r="14" fill="#f7f9ff" stroke="#2f5fd0" stroke-width="1.5" /><text x="77" y="90.5" font-size="12" font-weight="700" fill="#1e3a8a" text-anchor="middle">1</text><text x="77" y="118" font-size="12.5" font-weight="700" fill="#1e3a8a" text-anchor="middle">逐帧检测</text><text x="77" y="142" font-size="10.5" fill="#4c5770" text-anchor="middle">给出目标框与类别</text><text x="77" y="162" font-size="10.5" fill="#4c5770" text-anchor="middle">每帧独立结果</text>
+  <rect x="150" y="62" width="122" height="138" rx="12" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><circle cx="211" cy="86" r="14" fill="#f7f9ff" stroke="#2f5fd0" stroke-width="1.5" /><text x="211" y="90.5" font-size="12" font-weight="700" fill="#1e3a8a" text-anchor="middle">2</text><text x="211" y="118" font-size="12.5" font-weight="700" fill="#1e3a8a" text-anchor="middle">运动预测</text><text x="211" y="142" font-size="10.5" fill="#4c5770" text-anchor="middle">卡尔曼估下帧位置</text><text x="211" y="162" font-size="10.5" fill="#4c5770" text-anchor="middle">平滑并给速度</text>
+  <rect x="284" y="62" width="122" height="138" rx="12" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><circle cx="345" cy="86" r="14" fill="#f7f9ff" stroke="#2f5fd0" stroke-width="1.5" /><text x="345" y="90.5" font-size="12" font-weight="700" fill="#1e3a8a" text-anchor="middle">3</text><text x="345" y="118" font-size="12.5" font-weight="700" fill="#1e3a8a" text-anchor="middle">数据关联</text><text x="345" y="142" font-size="10.5" fill="#4c5770" text-anchor="middle">位置加外观匹配</text><text x="345" y="162" font-size="10.5" fill="#4c5770" text-anchor="middle">匈牙利最优分配</text>
+  <rect x="418" y="62" width="122" height="138" rx="12" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><circle cx="479" cy="86" r="14" fill="#f7f9ff" stroke="#2f5fd0" stroke-width="1.5" /><text x="479" y="90.5" font-size="12" font-weight="700" fill="#1e3a8a" text-anchor="middle">4</text><text x="479" y="118" font-size="12.5" font-weight="700" fill="#1e3a8a" text-anchor="middle">轨迹管理</text><text x="479" y="142" font-size="10.5" fill="#4c5770" text-anchor="middle">新生丢失与删除</text><text x="479" y="162" font-size="10.5" fill="#4c5770" text-anchor="middle">抑制身份跳变</text>
+  <rect x="16" y="208" width="528" height="24" rx="8" fill="#f7f9ff" stroke="#d3dfff" stroke-width="1.5" /><text x="280" y="224" font-size="11" font-weight="600" fill="#161d2e" text-anchor="middle">两人一交叉就换编号，后续跟随一定跟错人</text>
+  <text x="16" y="244" font-size="10.5" fill="#7c879d">轨迹删除太快，遮挡两帧回来就当成新目标</text>
+</svg>

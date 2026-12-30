@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="ROS 2 客户端库示意图：ROS 2 客户端库：节点声明、回调注册、执行器调度与数据互通" xmlns="http://www.w3.org/2000/svg" data-layout="stack">
+  <defs>
+    <marker id="arref81" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#c26a2f" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">ROS 2 客户端库：写节点只关心回调，调度交给执行器</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">C++ 负责实时与性能，Python 负责原型与工具链</text>
+  <rect x="16" y="62" width="528" height="32" rx="9" fill="#fff5ec" stroke="#f6dcc4" stroke-width="1.5" /><rect x="16" y="62" width="6" height="32" rx="3" fill="#c26a2f" /><text x="34" y="83" font-size="12" font-weight="700" fill="#7a3d14">节点声明</text><text x="176" y="83" font-size="10.5" fill="#4c5770">参数与接口，创建发布订阅</text>
+  <rect x="16" y="102" width="528" height="32" rx="9" fill="#fff5ec" stroke="#f6dcc4" stroke-width="1.5" /><rect x="16" y="102" width="6" height="32" rx="3" fill="#c26a2f" /><text x="34" y="123" font-size="12" font-weight="700" fill="#7a3d14">回调注册</text><text x="176" y="123" font-size="10.5" fill="#4c5770">话题服务定时，绑定执行函数</text>
+  <rect x="16" y="142" width="528" height="32" rx="9" fill="#fff5ec" stroke="#f6dcc4" stroke-width="1.5" /><rect x="16" y="142" width="6" height="32" rx="3" fill="#c26a2f" /><text x="34" y="163" font-size="12" font-weight="700" fill="#7a3d14">执行器调度</text><text x="176" y="163" font-size="10.5" fill="#4c5770">单线程或多线程，按回调组并发</text>
+  <rect x="16" y="182" width="528" height="32" rx="9" fill="#fff5ec" stroke="#f6dcc4" stroke-width="1.5" /><rect x="16" y="182" width="6" height="32" rx="3" fill="#c26a2f" /><text x="34" y="203" font-size="12" font-weight="700" fill="#7a3d14">数据互通</text><text x="176" y="203" font-size="10.5" fill="#4c5770">跨语言跨进程，DDS 统一传输</text>
+  <text x="16" y="236" font-size="10.5" fill="#7c879d">同一套语义，两种语言各取所长</text>
+  <text x="16" y="246" font-size="10.5" fill="#7c879d">共享状态必须避免被多线程回调同时改写</text>
+</svg>

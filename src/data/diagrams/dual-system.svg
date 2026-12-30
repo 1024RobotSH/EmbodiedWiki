@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="快慢双系统示意图：快慢双系统四步：慢系统规划、目标接口、快系统高频控制、状态监测与兜底" xmlns="http://www.w3.org/2000/svg" data-layout="flow">
+  <defs>
+    <marker id="arr619c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#6b4bd6" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">快慢双系统：一个想事，一个动手</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">大模型慢规划，小策略快执行，中间接口要平滑</text>
+  <rect x="16" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="74.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">慢系统</text><text x="74.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">理解指令与规划</text><text x="74.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">低频但语义强</text><line x1="135" y1="108" x2="150" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arr619c)" />
+  <rect x="153" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="211.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">传目标</text><text x="211.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">子任务或意图接口</text><text x="211.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">平滑可插拔</text><line x1="272" y1="108" x2="287" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arr619c)" />
+  <rect x="290" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="348.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">快系统</text><text x="348.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">高频视觉运动控制</text><text x="348.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">跟目标抗扰动</text><line x1="409" y1="108" x2="424" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arr619c)" />
+  <rect x="427" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="485.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">监测兜底</text><text x="485.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">状态同步与安全</text><text x="485.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">异常降级停机</text>
+  <rect x="16" y="168" width="528" height="44" rx="10" fill="#faf8ff" stroke="#ddd2fb" stroke-width="1.5" /><text x="280" y="187" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">大模型直接高频出动作，延迟让机器人一卡一顿</text><text x="280" y="204" font-size="10.5" fill="#4c5770" text-anchor="middle">慢系统换个目标，快系统猛跳直接抖出事故</text>
+  <text x="16" y="240" font-size="10.5" fill="#7c879d">关键步骤：慢系统 → 传目标 → 快系统 → 监测兜底</text>
+</svg>

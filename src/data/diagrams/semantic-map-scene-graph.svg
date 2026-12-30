@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="语义地图与场景图示意图：语义地图与场景图四步：几何建图、语义标注、关系构图、查询与增量更新" xmlns="http://www.w3.org/2000/svg" data-layout="flow">
+  <defs>
+    <marker id="arr38d0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2f7f6f" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">语义地图与场景图：地图不只回答能不能走</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">加语义会查询，加关系会推理</text>
+  <rect x="16" y="70" width="117" height="76" rx="12" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><text x="74.5" y="98" font-size="12.5" font-weight="700" fill="#20564b" text-anchor="middle">几何建图</text><text x="74.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">栅格与位姿</text><text x="74.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">空间骨架先搭好</text><line x1="135" y1="108" x2="150" y2="108" stroke="#2f7f6f" stroke-width="1.6" marker-end="url(#arr38d0)" />
+  <rect x="153" y="70" width="117" height="76" rx="12" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><text x="211.5" y="98" font-size="12.5" font-weight="700" fill="#20564b" text-anchor="middle">语义标注</text><text x="211.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">检测分割映射到地图</text><text x="211.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">给区域物体打标签</text><line x1="272" y1="108" x2="287" y2="108" stroke="#2f7f6f" stroke-width="1.6" marker-end="url(#arr38d0)" />
+  <rect x="290" y="70" width="117" height="76" rx="12" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><text x="348.5" y="98" font-size="12.5" font-weight="700" fill="#20564b" text-anchor="middle">建关系</text><text x="348.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">空间与功能关系</text><text x="348.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">连成场景图层级</text><line x1="409" y1="108" x2="424" y2="108" stroke="#2f7f6f" stroke-width="1.6" marker-end="url(#arr38d0)" />
+  <rect x="427" y="70" width="117" height="76" rx="12" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><text x="485.5" y="98" font-size="12.5" font-weight="700" fill="#20564b" text-anchor="middle">查询更新</text><text x="485.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">按指令检索目标</text><text x="485.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">增量维护置信度</text>
+  <rect x="16" y="168" width="528" height="44" rx="10" fill="#f7fbfa" stroke="#d1e7e0" stroke-width="1.5" /><text x="280" y="187" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">误检标签不设置信度，错误语义会一路传进规划</text><text x="280" y="204" font-size="10.5" fill="#4c5770" text-anchor="middle">场景图只建不更新，家具挪位后机器人还按老图找</text>
+  <text x="16" y="240" font-size="10.5" fill="#7c879d">关键步骤：几何建图 → 语义标注 → 建关系 → 查询更新</text>
+</svg>

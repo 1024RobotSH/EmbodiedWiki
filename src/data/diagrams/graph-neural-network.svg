@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="图神经网络示意图：图神经网络四步：构建图结构、邻居消息传递、多层更新与残差、下游图任务" xmlns="http://www.w3.org/2000/svg" data-layout="flow">
+  <defs>
+    <marker id="arr952e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#b0426f" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">图神经网络：让节点交换消息</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">图结构定义对了，消息传递才有意义</text>
+  <rect x="16" y="70" width="117" height="76" rx="12" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><text x="74.5" y="98" font-size="12.5" font-weight="700" fill="#7a2a4d" text-anchor="middle">建图</text><text x="74.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">定义节点与边</text><text x="74.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">物体或点或机器人</text><line x1="135" y1="108" x2="150" y2="108" stroke="#b0426f" stroke-width="1.6" marker-end="url(#arr952e)" />
+  <rect x="153" y="70" width="117" height="76" rx="12" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><text x="211.5" y="98" font-size="12.5" font-weight="700" fill="#7a2a4d" text-anchor="middle">传消息</text><text x="211.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">邻居特征聚合</text><text x="211.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">经可学习函数更新</text><line x1="272" y1="108" x2="287" y2="108" stroke="#b0426f" stroke-width="1.6" marker-end="url(#arr952e)" />
+  <rect x="290" y="70" width="117" height="76" rx="12" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><text x="348.5" y="98" font-size="12.5" font-weight="700" fill="#7a2a4d" text-anchor="middle">多层堆叠</text><text x="348.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">传播多跳关系</text><text x="348.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">加残差防过平滑</text><line x1="409" y1="108" x2="424" y2="108" stroke="#b0426f" stroke-width="1.6" marker-end="url(#arr952e)" />
+  <rect x="427" y="70" width="117" height="76" rx="12" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><text x="485.5" y="98" font-size="12.5" font-weight="700" fill="#7a2a4d" text-anchor="middle">图任务</text><text x="485.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">节点分类或图预测</text><text x="485.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">推理与决策使用</text>
+  <rect x="16" y="168" width="528" height="44" rx="10" fill="#fff8fb" stroke="#f3d2e1" stroke-width="1.5" /><text x="280" y="187" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">边定义错了，GNN 传得再深也是传噪声</text><text x="280" y="204" font-size="10.5" fill="#4c5770" text-anchor="middle">层数越堆越多，所有节点特征混成一个样</text>
+  <text x="16" y="240" font-size="10.5" fill="#7c879d">关键步骤：建图 → 传消息 → 多层堆叠 → 图任务</text>
+</svg>

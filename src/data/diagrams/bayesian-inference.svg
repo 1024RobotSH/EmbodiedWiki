@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="贝叶斯推断与采样示意图：贝叶斯推断四步：先验、似然、后验更新与采样近似" xmlns="http://www.w3.org/2000/svg" data-layout="stack">
+  <defs>
+    <marker id="arre8dc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2f5fd0" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">贝叶斯推断与采样：先猜，再让证据修正</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">先验与似然相乘，得到带不确定性的后验</text>
+  <rect x="16" y="62" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="62" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="83" font-size="12" font-weight="700" fill="#1e3a8a">设定先验</text><text x="176" y="83" font-size="10.5" fill="#4c5770">写下初始判断，带范围与不确定性</text>
+  <rect x="16" y="102" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="102" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="123" font-size="12" font-weight="700" fill="#1e3a8a">计算似然</text><text x="176" y="123" font-size="10.5" fill="#4c5770">当前观测出现的概率，由传感器模型给出</text>
+  <rect x="16" y="142" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="142" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="163" font-size="12" font-weight="700" fill="#1e3a8a">更新后验</text><text x="176" y="163" font-size="10.5" fill="#4c5770">先验乘似然归一化，不确定范围收窄</text>
+  <rect x="16" y="182" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="182" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="203" font-size="12" font-weight="700" fill="#1e3a8a">采样近似</text><text x="176" y="203" font-size="10.5" fill="#4c5770">无法解析就抽样，粒子或 MCMC 估计</text>
+  <text x="16" y="236" font-size="10.5" fill="#7c879d">后验不只是一个数，分布宽度决定你是否该继续观测</text>
+  <text x="16" y="246" font-size="10.5" fill="#7c879d">先验过窄会压住真值，观测模型错了后验再算也偏</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="动态环境导航示意图：动态环境导航四步：全局路径、动态感知预测、局部重规划、恢复机制" xmlns="http://www.w3.org/2000/svg" data-layout="steps">
+  <defs>
+    <marker id="arr7ba5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2f7f6f" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">动态环境导航：大方向不变，每一步都在躲</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">全局低频局部高频，预测与恢复不能少</text>
+  <rect x="16" y="62" width="122" height="138" rx="12" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><circle cx="77" cy="86" r="14" fill="#f7fbfa" stroke="#2f7f6f" stroke-width="1.5" /><text x="77" y="90.5" font-size="12" font-weight="700" fill="#20564b" text-anchor="middle">1</text><text x="77" y="118" font-size="12.5" font-weight="700" fill="#20564b" text-anchor="middle">全局定线</text><text x="77" y="142" font-size="10.5" fill="#4c5770" text-anchor="middle">静态地图算路径</text><text x="77" y="162" font-size="10.5" fill="#4c5770" text-anchor="middle">低频更新大方向</text>
+  <rect x="150" y="62" width="122" height="138" rx="12" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><circle cx="211" cy="86" r="14" fill="#f7fbfa" stroke="#2f7f6f" stroke-width="1.5" /><text x="211" y="90.5" font-size="12" font-weight="700" fill="#20564b" text-anchor="middle">2</text><text x="211" y="118" font-size="12.5" font-weight="700" fill="#20564b" text-anchor="middle">感知动态</text><text x="211" y="142" font-size="10.5" fill="#4c5770" text-anchor="middle">检测跟踪行人</text><text x="211" y="162" font-size="10.5" fill="#4c5770" text-anchor="middle">预测短期轨迹</text>
+  <rect x="284" y="62" width="122" height="138" rx="12" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><circle cx="345" cy="86" r="14" fill="#f7fbfa" stroke="#2f7f6f" stroke-width="1.5" /><text x="345" y="90.5" font-size="12" font-weight="700" fill="#20564b" text-anchor="middle">3</text><text x="345" y="118" font-size="12.5" font-weight="700" fill="#20564b" text-anchor="middle">局部重规划</text><text x="345" y="142" font-size="10.5" fill="#4c5770" text-anchor="middle">毫秒级速度优化</text><text x="345" y="162" font-size="10.5" fill="#4c5770" text-anchor="middle">留安全裕度绕行</text>
+  <rect x="418" y="62" width="122" height="138" rx="12" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><circle cx="479" cy="86" r="14" fill="#f7fbfa" stroke="#2f7f6f" stroke-width="1.5" /><text x="479" y="90.5" font-size="12" font-weight="700" fill="#20564b" text-anchor="middle">4</text><text x="479" y="118" font-size="12.5" font-weight="700" fill="#20564b" text-anchor="middle">恢复机制</text><text x="479" y="142" font-size="10.5" fill="#4c5770" text-anchor="middle">卡死清图或后退</text><text x="479" y="162" font-size="10.5" fill="#4c5770" text-anchor="middle">重规划继续走</text>
+  <rect x="16" y="208" width="528" height="24" rx="8" fill="#f7fbfa" stroke="#d1e7e0" stroke-width="1.5" /><text x="280" y="224" font-size="11" font-weight="600" fill="#161d2e" text-anchor="middle">只按当前障碍位置走，不预测就会贴脸急刹</text>
+  <text x="16" y="244" font-size="10.5" fill="#7c879d">局部卡住没有恢复行为，机器人原地抖到死机</text>
+</svg>

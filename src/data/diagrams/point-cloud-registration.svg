@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="点云配准与分割示意图：点云配准与分割四步：预处理、粗配准、ICP 精配准、分割输出" xmlns="http://www.w3.org/2000/svg" data-layout="stack">
+  <defs>
+    <marker id="arre534" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2f5fd0" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">点云配准与分割：先拼对齐，再切开看</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">粗配准加 ICP 精修，分割靠几何或学习</text>
+  <rect x="16" y="62" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="62" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="83" font-size="12" font-weight="700" fill="#1e3a8a">预处理</text><text x="176" y="83" font-size="10.5" fill="#4c5770">滤波降采样去噪，法向与特征估计</text>
+  <rect x="16" y="102" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="102" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="123" font-size="12" font-weight="700" fill="#1e3a8a">粗配准</text><text x="176" y="123" font-size="10.5" fill="#4c5770">特征匹配加 RANSAC，去掉错误对应</text>
+  <rect x="16" y="142" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="142" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="163" font-size="12" font-weight="700" fill="#1e3a8a">精配准</text><text x="176" y="163" font-size="10.5" fill="#4c5770">ICP 迭代优化，最小化点对距离</text>
+  <rect x="16" y="182" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="182" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="203" font-size="12" font-weight="700" fill="#1e3a8a">分割输出</text><text x="176" y="203" font-size="10.5" fill="#4c5770">平面聚类或语义，切出目标部件</text>
+  <text x="16" y="236" font-size="10.5" fill="#7c879d">不做粗配准直接 ICP，视角一差就越配越歪</text>
+  <text x="16" y="246" font-size="10.5" fill="#7c879d">点云密度随距离变化，固定距离阈值处处出错</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="Xacro 与 SDF 建模示意图：Xacro 与 SDF 建模：参数变量、宏模板、生成 URDF 与补齐 SDF" xmlns="http://www.w3.org/2000/svg" data-layout="stack">
+  <defs>
+    <marker id="arr8f9b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#c26a2f" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">Xacro 与 SDF 建模：模板写一次，仿真属性补全</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">Xacro 负责参数化生成，SDF 负责补足物理与世界描述</text>
+  <rect x="16" y="62" width="528" height="32" rx="9" fill="#fff5ec" stroke="#f6dcc4" stroke-width="1.5" /><rect x="16" y="62" width="6" height="32" rx="3" fill="#c26a2f" /><text x="34" y="83" font-size="12" font-weight="700" fill="#7a3d14">参数变量</text><text x="176" y="83" font-size="10.5" fill="#4c5770">尺寸质量限位，集中一处修改</text>
+  <rect x="16" y="102" width="528" height="32" rx="9" fill="#fff5ec" stroke="#f6dcc4" stroke-width="1.5" /><rect x="16" y="102" width="6" height="32" rx="3" fill="#c26a2f" /><text x="34" y="123" font-size="12" font-weight="700" fill="#7a3d14">宏模板</text><text x="176" y="123" font-size="10.5" fill="#4c5770">重复连杆复用，传入参数展开</text>
+  <rect x="16" y="142" width="528" height="32" rx="9" fill="#fff5ec" stroke="#f6dcc4" stroke-width="1.5" /><rect x="16" y="142" width="6" height="32" rx="3" fill="#c26a2f" /><text x="34" y="163" font-size="12" font-weight="700" fill="#7a3d14">生成 URDF</text><text x="176" y="163" font-size="10.5" fill="#4c5770">运动学与外观，供真机与运动学</text>
+  <rect x="16" y="182" width="528" height="32" rx="9" fill="#fff5ec" stroke="#f6dcc4" stroke-width="1.5" /><rect x="16" y="182" width="6" height="32" rx="3" fill="#c26a2f" /><text x="34" y="203" font-size="12" font-weight="700" fill="#7a3d14">补齐 SDF</text><text x="176" y="203" font-size="10.5" fill="#4c5770">摩擦惯量传感，交给仿真器</text>
+  <text x="16" y="236" font-size="10.5" fill="#7c879d">一套几何，两处使用，不许不一致</text>
+  <text x="16" y="246" font-size="10.5" fill="#7c879d">碰撞体要简化，惯量矩阵要自洽</text>
+</svg>

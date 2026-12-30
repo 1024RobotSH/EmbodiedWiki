@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="自监督学习示意图：自监督学习四步：预文本任务设计、大规模预训练、表示评估、下游迁移微调" xmlns="http://www.w3.org/2000/svg" data-layout="stack">
+  <defs>
+    <marker id="arr3204" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#b0426f" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">自监督学习：数据自己出题自己学</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">预文本任务要防捷径，评估看下游迁移</text>
+  <rect x="16" y="62" width="528" height="32" rx="9" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><rect x="16" y="62" width="6" height="32" rx="3" fill="#b0426f" /><text x="34" y="83" font-size="12" font-weight="700" fill="#7a2a4d">选预文本</text><text x="176" y="83" font-size="10.5" fill="#4c5770">掩码对比或预测，从数据造监督</text>
+  <rect x="16" y="102" width="528" height="32" rx="9" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><rect x="16" y="102" width="6" height="32" rx="3" fill="#b0426f" /><text x="34" y="123" font-size="12" font-weight="700" fill="#7a2a4d">大规模预训练</text><text x="176" y="123" font-size="10.5" fill="#4c5770">无标注图像视频，学通用表示</text>
+  <rect x="16" y="142" width="528" height="32" rx="9" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><rect x="16" y="142" width="6" height="32" rx="3" fill="#b0426f" /><text x="34" y="163" font-size="12" font-weight="700" fill="#7a2a4d">评估校验</text><text x="176" y="163" font-size="10.5" fill="#4c5770">线性探测与微调，防捷径与记忆</text>
+  <rect x="16" y="182" width="528" height="32" rx="9" fill="#fdf1f6" stroke="#f3d2e1" stroke-width="1.5" /><rect x="16" y="182" width="6" height="32" rx="3" fill="#b0426f" /><text x="34" y="203" font-size="12" font-weight="700" fill="#7a2a4d">下游迁移</text><text x="176" y="203" font-size="10.5" fill="#4c5770">少量标注适配，检测抓取策略</text>
+  <text x="16" y="236" font-size="10.5" fill="#7c879d">预文本任务离目标太远，预训练再久收益也有限</text>
+  <text x="16" y="246" font-size="10.5" fill="#7c879d">数据重复不清理，模型记住样本而非学规律</text>
+</svg>

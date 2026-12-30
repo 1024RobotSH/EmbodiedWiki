@@ -53,8 +53,8 @@ test('未知路由显示 404 页并更新标题', async ({ page }) => {
 test('领域页头部：难度统计、分布条与「从这里开始」链接可用', async ({ page }) => {
   await page.goto('/category/mathematics')
   await expect(page).toHaveTitle('数学基础 · 知识分类 · 具知 Embodied Wiki')
-  await expect(page.locator('.cat-facts-stats .cat-fact')).toHaveCount(3)
-  await expect(page.locator('.cat-facts-bar')).toHaveAttribute('aria-label', /难度分布：入门 9 篇，进阶 3 篇/)
+  await expect(page.locator('.cat-facts-stats .cat-fact')).toHaveCount(4)
+  await expect(page.locator('.cat-facts-bar')).toHaveAttribute('aria-label', /难度分布：入门 10 篇，进阶 7 篇/)
 
   const start = page.locator('a.cat-start')
   await expect(start).toContainText('从这里开始')

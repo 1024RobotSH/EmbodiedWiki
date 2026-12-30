@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="软体与柔性体仿真示意图：软体与柔性体仿真：离散建模、受力变形、碰撞自碰与回弹稳定" xmlns="http://www.w3.org/2000/svg" data-layout="stack">
+  <defs>
+    <marker id="arraa7e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2f7f6f" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">软体与柔性体仿真：会弯会皱，也要算得稳</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">离散建模加稳定求解，才能处理自碰撞与大变形</text>
+  <rect x="16" y="62" width="528" height="32" rx="9" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><rect x="16" y="62" width="6" height="32" rx="3" fill="#2f7f6f" /><text x="34" y="83" font-size="12" font-weight="700" fill="#20564b">离散建模</text><text x="176" y="83" font-size="10.5" fill="#4c5770">质点或体网格，弹簧或本构单元</text>
+  <rect x="16" y="102" width="528" height="32" rx="9" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><rect x="16" y="102" width="6" height="32" rx="3" fill="#2f7f6f" /><text x="34" y="123" font-size="12" font-weight="700" fill="#20564b">受力变形</text><text x="176" y="123" font-size="10.5" fill="#4c5770">应力应变计算，局部约束投影</text>
+  <rect x="16" y="142" width="528" height="32" rx="9" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><rect x="16" y="142" width="6" height="32" rx="3" fill="#2f7f6f" /><text x="34" y="163" font-size="12" font-weight="700" fill="#20564b">碰撞自碰</text><text x="176" y="163" font-size="10.5" fill="#4c5770">碰撞检测响应，处理打结与叠层</text>
+  <rect x="16" y="182" width="528" height="32" rx="9" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><rect x="16" y="182" width="6" height="32" rx="3" fill="#2f7f6f" /><text x="34" y="203" font-size="12" font-weight="700" fill="#20564b">回弹稳定</text><text x="176" y="203" font-size="10.5" fill="#4c5770">隐式或投影法，大步长不发散</text>
+  <text x="16" y="236" font-size="10.5" fill="#7c879d">越硬越难算，越软越难稳</text>
+  <text x="16" y="246" font-size="10.5" fill="#7c879d">要定量精度就得用本构模型，别只靠弹簧</text>
+</svg>

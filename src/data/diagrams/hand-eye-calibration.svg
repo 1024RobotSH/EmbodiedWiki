@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="手眼标定示意图：手眼标定四步：布置标定板、采集多姿态、求解变换方程、实测落点验证" xmlns="http://www.w3.org/2000/svg" data-layout="stack">
+  <defs>
+    <marker id="arraf87" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2f7f6f" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">手眼标定：看到的位置要对上手的坐标</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">旋转激励越充分，标定解越稳</text>
+  <rect x="16" y="62" width="528" height="32" rx="9" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><rect x="16" y="62" width="6" height="32" rx="3" fill="#2f7f6f" /><text x="34" y="83" font-size="12" font-weight="700" fill="#20564b">布标定板</text><text x="176" y="83" font-size="10.5" fill="#4c5770">固定在工位或末端，保证清晰与平整</text>
+  <rect x="16" y="102" width="528" height="32" rx="9" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><rect x="16" y="102" width="6" height="32" rx="3" fill="#2f7f6f" /><text x="34" y="123" font-size="12" font-weight="700" fill="#20564b">采多姿态</text><text x="176" y="123" font-size="10.5" fill="#4c5770">覆盖不同旋转，避免共轴运动</text>
+  <rect x="16" y="142" width="528" height="32" rx="9" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><rect x="16" y="142" width="6" height="32" rx="3" fill="#2f7f6f" /><text x="34" y="163" font-size="12" font-weight="700" fill="#20564b">解方程</text><text x="176" y="163" font-size="10.5" fill="#4c5770">AX 等于 XB，求旋转与平移</text>
+  <rect x="16" y="182" width="528" height="32" rx="9" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><rect x="16" y="182" width="6" height="32" rx="3" fill="#2f7f6f" /><text x="34" y="203" font-size="12" font-weight="700" fill="#20564b">验落点</text><text x="176" y="203" font-size="10.5" fill="#4c5770">实测抓取偏差，补偿并定期重标</text>
+  <text x="16" y="236" font-size="10.5" fill="#7c879d">只平移不旋转，解出来的姿态误差大得离谱</text>
+  <text x="16" y="246" font-size="10.5" fill="#7c879d">重投影误差好看不代表抓得准，最终要看落点偏差</text>
+</svg>

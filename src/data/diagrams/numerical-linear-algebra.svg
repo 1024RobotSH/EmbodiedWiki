@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="数值线性代数示意图：数值线性代数四步：识别矩阵结构、选择分解、评估条件数、选择稠密或稀疏求解器" xmlns="http://www.w3.org/2000/svg" data-layout="flow">
+  <defs>
+    <marker id="arrd69c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2f5fd0" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">数值线性代数：先看结构再选算法</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">不同矩阵结构对应不同分解，别一律求逆</text>
+  <rect x="16" y="70" width="117" height="76" rx="12" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><text x="74.5" y="98" font-size="12.5" font-weight="700" fill="#1e3a8a" text-anchor="middle">看结构</text><text x="74.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">对称正定还是稀疏</text><text x="74.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">选分解而不是求逆</text><line x1="135" y1="108" x2="150" y2="108" stroke="#2f5fd0" stroke-width="1.6" marker-end="url(#arrd69c)" />
+  <rect x="153" y="70" width="117" height="76" rx="12" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><text x="211.5" y="98" font-size="12.5" font-weight="700" fill="#1e3a8a" text-anchor="middle">做分解</text><text x="211.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">LU QR Cholesky</text><text x="211.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">保持数值稳定</text><line x1="272" y1="108" x2="287" y2="108" stroke="#2f5fd0" stroke-width="1.6" marker-end="url(#arrd69c)" />
+  <rect x="290" y="70" width="117" height="76" rx="12" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><text x="348.5" y="98" font-size="12.5" font-weight="700" fill="#1e3a8a" text-anchor="middle">判断误差</text><text x="348.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">估算条件数</text><text x="348.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">评估解可信度</text><line x1="409" y1="108" x2="424" y2="108" stroke="#2f5fd0" stroke-width="1.6" marker-end="url(#arrd69c)" />
+  <rect x="427" y="70" width="117" height="76" rx="12" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><text x="485.5" y="98" font-size="12.5" font-weight="700" fill="#1e3a8a" text-anchor="middle">选求解器</text><text x="485.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">稠密直接或稀疏迭代</text><text x="485.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">按规模与精度取舍</text>
+  <rect x="16" y="168" width="528" height="44" rx="10" fill="#f7f9ff" stroke="#d3dfff" stroke-width="1.5" /><text x="280" y="187" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">条件数大就先别信结果，换算法或加正则更稳妥</text><text x="280" y="204" font-size="10.5" fill="#4c5770" text-anchor="middle">大矩阵直接求逆既慢又易爆内存，优先分解与稀疏迭代</text>
+  <text x="16" y="240" font-size="10.5" fill="#7c879d">关键步骤：看结构 → 做分解 → 判断误差 → 选求解器</text>
+</svg>

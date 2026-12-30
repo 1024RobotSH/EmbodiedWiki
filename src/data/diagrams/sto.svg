@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="安全转矩关断 STO示意图：安全转矩关断 STO 四步：接入安全链、切断栅极驱动、机械抱闸防坠、功能验证" xmlns="http://www.w3.org/2000/svg" data-layout="flow">
+  <defs>
+    <marker id="arrbd8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#6b4bd6" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">安全转矩关断 STO：独立硬件切断转矩</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">不走软件，但也不是机械抱闸</text>
+  <rect x="16" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="74.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">接安全链</text><text x="74.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">急停与安全门</text><text x="74.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">经安全继电器双通道</text><line x1="135" y1="108" x2="150" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arrbd8c)" />
+  <rect x="153" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="211.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">切驱动</text><text x="211.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">关断栅极供电</text><text x="211.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">逆变桥无法输出</text><line x1="272" y1="108" x2="287" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arrbd8c)" />
+  <rect x="290" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="348.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">加抱闸</text><text x="348.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">垂直轴防坠落</text><text x="348.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">STO 不代替抱闸</text><line x1="409" y1="108" x2="424" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arrbd8c)" />
+  <rect x="427" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="485.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">做验证</text><text x="485.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">逐项功能测试</text><text x="485.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">查旁路与共因失效</text>
+  <rect x="16" y="168" width="528" height="44" rx="10" fill="#faf8ff" stroke="#ddd2fb" stroke-width="1.5" /><text x="280" y="187" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">STO 只管不出力，垂直轴还要机械抱闸兜底</text><text x="280" y="204" font-size="10.5" fill="#4c5770" text-anchor="middle">为省事短接安全端子，等于把保险丝换成铜线</text>
+  <text x="16" y="240" font-size="10.5" fill="#7c879d">关键步骤：接安全链 → 切驱动 → 加抱闸 → 做验证</text>
+</svg>

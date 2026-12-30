@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="全局重定位示意图：全局重定位四步：地图库索引、候选检索、几何求解、一致性确认" xmlns="http://www.w3.org/2000/svg" data-layout="flow">
+  <defs>
+    <marker id="arra103" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2f7f6f" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">全局重定位：没有上一刻位姿，也要找回自己</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">全局检索加几何验证，单帧结果不能轻信</text>
+  <rect x="16" y="70" width="117" height="76" rx="12" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><text x="74.5" y="98" font-size="12.5" font-weight="700" fill="#20564b" text-anchor="middle">建地图库</text><text x="74.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">关键帧与描述子</text><text x="74.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">离线保存并索引</text><line x1="135" y1="108" x2="150" y2="108" stroke="#2f7f6f" stroke-width="1.6" marker-end="url(#arra103)" />
+  <rect x="153" y="70" width="117" height="76" rx="12" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><text x="211.5" y="98" font-size="12.5" font-weight="700" fill="#20564b" text-anchor="middle">检索候选</text><text x="211.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">全局描述子匹配</text><text x="211.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">找最像的若干位置</text><line x1="272" y1="108" x2="287" y2="108" stroke="#2f7f6f" stroke-width="1.6" marker-end="url(#arra103)" />
+  <rect x="290" y="70" width="117" height="76" rx="12" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><text x="348.5" y="98" font-size="12.5" font-weight="700" fill="#20564b" text-anchor="middle">几何求解</text><text x="348.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">匹配加 PnP 或 ICP</text><text x="348.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">RANSAC 去掉外点</text><line x1="409" y1="108" x2="424" y2="108" stroke="#2f7f6f" stroke-width="1.6" marker-end="url(#arra103)" />
+  <rect x="427" y="70" width="117" height="76" rx="12" fill="#eef7f4" stroke="#d1e7e0" stroke-width="1.5" /><text x="485.5" y="98" font-size="12.5" font-weight="700" fill="#20564b" text-anchor="middle">一致性确认</text><text x="485.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">多帧与多传感器</text><text x="485.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">失败则安全降级</text>
+  <rect x="16" y="168" width="528" height="44" rx="10" fill="#f7fbfa" stroke="#d1e7e0" stroke-width="1.5" /><text x="280" y="187" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">单帧匹配就开跑，误重定位比跟丢更危险</text><text x="280" y="204" font-size="10.5" fill="#4c5770" text-anchor="middle">相似工位不做多帧确认，机器人以为自己瞬移了</text>
+  <text x="16" y="240" font-size="10.5" fill="#7c879d">关键步骤：建地图库 → 检索候选 → 几何求解 → 一致性确认</text>
+</svg>

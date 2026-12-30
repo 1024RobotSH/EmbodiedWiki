@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="NeRF 与三维高斯泼溅示意图：NeRF 与三维高斯泼溅四步：多视角采集、相机位姿估计、场景表示优化、新视角渲染应用" xmlns="http://www.w3.org/2000/svg" data-layout="stack">
+  <defs>
+    <marker id="arrddde" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2f5fd0" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">NeRF 与三维高斯泼溅：一圈照片变成三维场景</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">NeRF 慢而连续，3DGS 显式快渲染，都要准位姿</text>
+  <rect x="16" y="62" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="62" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="83" font-size="12" font-weight="700" fill="#1e3a8a">采多视角</text><text x="176" y="83" font-size="10.5" fill="#4c5770">环拍图像序列，覆盖场景各个角度</text>
+  <rect x="16" y="102" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="102" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="123" font-size="12" font-weight="700" fill="#1e3a8a">估相机位姿</text><text x="176" y="123" font-size="10.5" fill="#4c5770">运动恢复结构，或已知位姿输入</text>
+  <rect x="16" y="142" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="142" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="163" font-size="12" font-weight="700" fill="#1e3a8a">建场景表示</text><text x="176" y="163" font-size="10.5" fill="#4c5770">隐式辐射场或高斯，优化颜色密度几何</text>
+  <rect x="16" y="182" width="528" height="32" rx="9" fill="#eef3ff" stroke="#d3dfff" stroke-width="1.5" /><rect x="16" y="182" width="6" height="32" rx="3" fill="#2f5fd0" /><text x="34" y="203" font-size="12" font-weight="700" fill="#1e3a8a">渲染应用</text><text x="176" y="203" font-size="10.5" fill="#4c5770">新视角合成，资产与仿真数据</text>
+  <text x="16" y="236" font-size="10.5" fill="#7c879d">渲染好看不等于几何准，拿去做碰撞检测前先量尺寸</text>
+  <text x="16" y="246" font-size="10.5" fill="#7c879d">相机位姿估歪，多视角越优化越糊</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="数字控制与离散化示意图：数字控制与离散化四步：采样周期选择、控制器离散化、延迟核算、实测校验" xmlns="http://www.w3.org/2000/svg" data-layout="flow">
+  <defs>
+    <marker id="arrce2c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#6b4bd6" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">数字控制与离散化：连续公式要变成定时中断</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">采样周期、离散化方法、回路延迟三笔账</text>
+  <rect x="16" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="74.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">定周期</text><text x="74.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">按带宽选采样率</text><text x="74.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">远快于闭环响应</text><line x1="135" y1="108" x2="150" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arrce2c)" />
+  <rect x="153" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="211.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">离散化</text><text x="211.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">欧拉或双线性变换</text><text x="211.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">保持稳定与频率特性</text><line x1="272" y1="108" x2="287" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arrce2c)" />
+  <rect x="290" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="348.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">算延迟</text><text x="348.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">采样计算与 PWM</text><text x="348.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">总滞后要计入</text><line x1="409" y1="108" x2="424" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arrce2c)" />
+  <rect x="427" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="485.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">实测校</text><text x="485.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">阶跃响应验证</text><text x="485.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">防饱和与抖动</text>
+  <rect x="16" y="168" width="528" height="44" rx="10" fill="#faf8ff" stroke="#ddd2fb" stroke-width="1.5" /><text x="280" y="187" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">采样和延迟都吃相位裕度，连续参数不能硬搬</text><text x="280" y="204" font-size="10.5" fill="#4c5770" text-anchor="middle">控制周期一抖，滤波器和积分项行为全变</text>
+  <text x="16" y="240" font-size="10.5" fill="#7c879d">关键步骤：定周期 → 离散化 → 算延迟 → 实测校</text>
+</svg>

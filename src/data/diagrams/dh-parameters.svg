@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="DH 参数法示意图：DH 参数法四步：定关节轴线、填写四个参数、连乘变换矩阵、实测校验" xmlns="http://www.w3.org/2000/svg" data-layout="stack">
+  <defs>
+    <marker id="arra6c9" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#c26a2f" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">DH 参数法：四个数说清一段连杆</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">标准 DH 与改进 DH 别混用，参数和公式要配套</text>
+  <rect x="16" y="62" width="528" height="32" rx="9" fill="#fff5ec" stroke="#f6dcc4" stroke-width="1.5" /><rect x="16" y="62" width="6" height="32" rx="3" fill="#c26a2f" /><text x="34" y="83" font-size="12" font-weight="700" fill="#7a3d14">定轴线</text><text x="176" y="83" font-size="10.5" fill="#4c5770">z 轴沿关节轴，原点放公垂线处</text>
+  <rect x="16" y="102" width="528" height="32" rx="9" fill="#fff5ec" stroke="#f6dcc4" stroke-width="1.5" /><rect x="16" y="102" width="6" height="32" rx="3" fill="#c26a2f" /><text x="34" y="123" font-size="12" font-weight="700" fill="#7a3d14">填四数</text><text x="176" y="123" font-size="10.5" fill="#4c5770">杆长扭角偏置转角，逐关节列出参数表</text>
+  <rect x="16" y="142" width="528" height="32" rx="9" fill="#fff5ec" stroke="#f6dcc4" stroke-width="1.5" /><rect x="16" y="142" width="6" height="32" rx="3" fill="#c26a2f" /><text x="34" y="163" font-size="12" font-weight="700" fill="#7a3d14">乘矩阵</text><text x="176" y="163" font-size="10.5" fill="#4c5770">四个基本变换相乘，得到末端位姿</text>
+  <rect x="16" y="182" width="528" height="32" rx="9" fill="#fff5ec" stroke="#f6dcc4" stroke-width="1.5" /><rect x="16" y="182" width="6" height="32" rx="3" fill="#c26a2f" /><text x="34" y="203" font-size="12" font-weight="700" fill="#7a3d14">验参数</text><text x="176" y="203" font-size="10.5" fill="#4c5770">测几组关节角，比对实际末端位置</text>
+  <text x="16" y="236" font-size="10.5" fill="#7c879d">参数表不是唯一，先约定坐标系再填数</text>
+  <text x="16" y="246" font-size="10.5" fill="#7c879d">关节零位偏移漏写，正运动学从第一关节就偏</text>
+</svg>

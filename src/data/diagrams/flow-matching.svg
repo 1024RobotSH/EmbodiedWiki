@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="流匹配示意图：流匹配四步：定义概率路径、学习速度场、ODE 积分采样、条件生成动作" xmlns="http://www.w3.org/2000/svg" data-layout="flow">
+  <defs>
+    <marker id="arre625" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#6b4bd6" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">流匹配：学一股把噪声推向动作的水流</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">学速度场再积分，比一步步去噪更直接</text>
+  <rect x="16" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="74.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">定路径</text><text x="74.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">噪声到数据插值</text><text x="74.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">设计连续概率路径</text><line x1="135" y1="108" x2="150" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arre625)" />
+  <rect x="153" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="211.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">学速度</text><text x="211.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">网络预测瞬时方向</text><text x="211.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">回归条件速度场</text><line x1="272" y1="108" x2="287" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arre625)" />
+  <rect x="290" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="348.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">采样积分</text><text x="348.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">从噪声解 ODE</text><text x="348.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">几十步生成样本</text><line x1="409" y1="108" x2="424" y2="108" stroke="#6b4bd6" stroke-width="1.6" marker-end="url(#arre625)" />
+  <rect x="427" y="70" width="117" height="76" rx="12" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><text x="485.5" y="98" font-size="12.5" font-weight="700" fill="#3f2a8a" text-anchor="middle">用于动作</text><text x="485.5" y="120" font-size="10.5" fill="#4c5770" text-anchor="middle">条件注入观测</text><text x="485.5" y="134" font-size="10.5" fill="#4c5770" text-anchor="middle">输出动作序列</text>
+  <rect x="16" y="168" width="528" height="44" rx="10" fill="#faf8ff" stroke="#ddd2fb" stroke-width="1.5" /><text x="280" y="187" font-size="11.5" font-weight="600" fill="#161d2e" text-anchor="middle">输出是速度不是动作，不积分直接执行全错</text><text x="280" y="204" font-size="10.5" fill="#4c5770" text-anchor="middle">采样步数压得太狠，生成动作粗糙抖到不能控</text>
+  <text x="16" y="240" font-size="10.5" fill="#7c879d">关键步骤：定路径 → 学速度 → 采样积分 → 用于动作</text>
+</svg>

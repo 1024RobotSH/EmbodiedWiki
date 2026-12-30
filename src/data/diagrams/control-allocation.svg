@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 250" role="img" aria-label="多执行器控制分配示意图：多执行器控制分配四步：期望广义力、分配矩阵、约束优化求解、故障重构" xmlns="http://www.w3.org/2000/svg" data-layout="stack">
+  <defs>
+    <marker id="arrc6f6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#6b4bd6" />
+    </marker>
+  </defs>
+  <text x="16" y="26" font-size="13" font-weight="700" fill="#161d2e">多执行器控制分配：总目标摊到每个执行器</text>
+  <text x="16" y="45" font-size="10.5" fill="#7c879d">伪逆快但怕饱和，约束优化稳但要防无解</text>
+  <rect x="16" y="62" width="528" height="32" rx="9" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><rect x="16" y="62" width="6" height="32" rx="3" fill="#6b4bd6" /><text x="34" y="83" font-size="12" font-weight="700" fill="#3f2a8a">收期望</text><text x="176" y="83" font-size="10.5" fill="#4c5770">广义力与力矩，来自上层控制器</text>
+  <rect x="16" y="102" width="528" height="32" rx="9" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><rect x="16" y="102" width="6" height="32" rx="3" fill="#6b4bd6" /><text x="34" y="123" font-size="12" font-weight="700" fill="#3f2a8a">建分配矩阵</text><text x="176" y="123" font-size="10.5" fill="#4c5770">效率与几何关系，映射执行器出力</text>
+  <rect x="16" y="142" width="528" height="32" rx="9" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><rect x="16" y="142" width="6" height="32" rx="3" fill="#6b4bd6" /><text x="34" y="163" font-size="12" font-weight="700" fill="#3f2a8a">解约束优化</text><text x="176" y="163" font-size="10.5" fill="#4c5770">带上下限与权重，优先高效执行器</text>
+  <rect x="16" y="182" width="528" height="32" rx="9" fill="#f3efff" stroke="#ddd2fb" stroke-width="1.5" /><rect x="16" y="182" width="6" height="32" rx="3" fill="#6b4bd6" /><text x="34" y="203" font-size="12" font-weight="700" fill="#3f2a8a">故障重构</text><text x="176" y="203" font-size="10.5" fill="#4c5770">隔离坏通道，重算分配保安全</text>
+  <text x="16" y="236" font-size="10.5" fill="#7c879d">伪逆不设上下限，电机一饱和姿态就悄悄偏</text>
+  <text x="16" y="246" font-size="10.5" fill="#7c879d">分配求解无解没松驰，控制器直接卡死输出</text>
+</svg>
