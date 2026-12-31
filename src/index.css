@@ -143,10 +143,17 @@ main {
   max-width: 820px;
 }
 
+/* 「一句话认识」与「进阶」：首尾子元素去掉自带的外边距，保证卡片上下留白一致 */
 .callout-intro .markdown-content,
-.callout-intro .markdown-content > :first-child {
+.callout-intro .markdown-content > :first-child,
+.advanced-fold .markdown-content > :first-child {
   max-width: none;
   margin-top: 0;
+}
+
+/* Markdown 末元素不留外边距，避免把带内边距容器（卡片、折叠区）的底部顶大 */
+.markdown-content :last-child {
+  margin-bottom: 0;
 }
 
 .empty-actions,

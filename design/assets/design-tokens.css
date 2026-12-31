@@ -635,7 +635,7 @@ mark.hit { background: #ffe7a8; color: #7a4700; font-weight: 700; border-radius:
 
 .meta-row { display: flex; justify-content: space-between; gap: 10px; font-size: 12.5px; padding: 6px 0; border-bottom: 1px dashed var(--line); }
 
-.meta-row:last-child { border: none; }
+.meta-row:last-child { border: none; padding-bottom: 0; }
 
 .meta-row span { color: var(--ink-3); white-space: nowrap; }
 
