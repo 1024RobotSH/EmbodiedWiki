@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="机器学习闭环示意图：数据 → 模型 → 损失函数 → 优化器，回到模型参数，并标注「输入与标签成对」。" data-layout="loop">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="机器学习图解：闭环反馈图：数据进入比较点，经模型、损失函数后驱动模型参数，输出「优化器」再反馈回比较点（输入与标签成对）" data-layout="loop">
 <defs>
   <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#a63a6b"/></marker>
   <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>

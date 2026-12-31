@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="电子皮肤与柔性触觉分层示意图：自上而下为柔性基底、敏感单元、行列扫描、抑制串扰，旁注接触压力、触觉分布，并标注「压阻·电容·压电」。" data-layout="stack">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="电子皮肤与柔性触觉图解：分层架构图：柔性基底 → 敏感单元 → 行列扫描 → 抑制串扰，输入侧「接触压力」、输出侧「触觉分布」" data-layout="stack">
 <defs>
   <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#1f7a8c"/></marker>
   <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>

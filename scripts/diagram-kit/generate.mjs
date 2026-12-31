@@ -50,7 +50,7 @@ for (const id of ids) {
     svg = markBackgrounds(fs.readFileSync(path.join(samplesDir, `${id}.svg`), 'utf8'))
     sampleCount++
   } else {
-    const [template, labelsStr = '', valuesStr = '', highlightStr, extraStr = ''] = entry
+    const [template, labelsStr = '', valuesStr = '', highlightStr, extraStr = '', variantStr = ''] = entry
     const labels = labelsStr.split('|').filter(Boolean)
     const values = valuesStr.split('|').filter(Boolean)
     const highlight = highlightStr === undefined || highlightStr === '' ? undefined : Number(highlightStr)
@@ -62,7 +62,7 @@ for (const id of ids) {
     const color = CAT_COLOR[info.category] || '#2f5fd0'
     const accent = pickAccent(`${info.title} ${labelsStr} ${valuesStr}`, color)
     const d = {
-      id, template, color, accent, labels, values, highlight, extra: extraStr,
+      id, template, color, accent, labels, values, highlight, extra: extraStr, variant: variantStr,
       title: info.title,
       subtitle,
       footer,

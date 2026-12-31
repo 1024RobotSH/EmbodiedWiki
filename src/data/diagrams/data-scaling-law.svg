@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" data-layout="chart" aria-label="数据规模定律示意：损失随数据量或算力增加沿幂律下降，并列出三条实践结论">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" data-layout="chart" aria-label="幂律损失外推、参数数据同步增长与场景多样性对比">
   <text x="16" y="24" font-size="12.5" font-weight="700" fill="#161d2e">损失沿幂律规整下降，可以提前外推</text>
 
   <rect x="14" y="40" width="286" height="174" rx="12" fill="#faf7fc" stroke="#e2d5ef" data-bg="1"/>

@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="外骨骼与康复机器人控制闭环示意图：评估能力 → 定助力策略 → 测交互力 → 调整助力，回到患者 + 外骨骼，并标注「按需辅助」。" data-layout="loop">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="外骨骼与康复机器人控制图解：闭环反馈图：评估能力进入比较点，经定助力策略、测交互力后驱动患者 + 外骨骼，输出「调整助力」再反馈回比较点（按需辅助）" data-layout="loop">
 <defs>
   <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#2f3fc4"/></marker>
   <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>

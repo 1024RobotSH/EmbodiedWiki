@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="I2C 总线示意图：主控与多台从机共用 SDA 数据线与 SCL 时钟线，总线经上拉电阻接电源，主控广播 7 位地址选中其中一台从机应答" data-layout="flow">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="I2C 总线示意：主控通过 SDA 数据线与 SCL 时钟线广播 7 位地址，只有地址匹配的从机应答" data-layout="flow">
   <defs>
     <marker id="i2c-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#36307d"/></marker>
     <marker id="i2c-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#c13c4a"/></marker>

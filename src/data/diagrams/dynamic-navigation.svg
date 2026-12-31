@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="动态环境导航闭环示意图：全局定线 → 感知动态 → 局部避障 → 轨迹恢复，回到移动机器人，并标注「全局低频 · 局部高频」。" data-layout="loop">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="动态环境导航图解：闭环反馈图：全局定线进入比较点，经感知动态、局部避障后驱动移动机器人，输出「轨迹恢复」再反馈回比较点（全局低频 · 局部高频）" data-layout="loop">
 <defs>
   <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#20564b"/></marker>
   <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>

@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="任务与运动规划 TAMP 闭环示意图：任务搜索 → 几何验证 → 运动规划 → 反馈重规划，回到机器人，并标注「符号 + 几何」。" data-layout="loop">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="任务与运动规划 TAMP图解：闭环反馈图：任务搜索进入比较点，经几何验证、运动规划后驱动机器人，输出「反馈重规划」再反馈回比较点（符号 + 几何）" data-layout="loop">
 <defs>
   <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#6b4bd6"/></marker>
   <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>

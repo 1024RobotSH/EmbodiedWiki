@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="序列模型与注意力机制示意图：查询 Q 与键 K 计算相关分数得到注意力权重矩阵，再对值 V 加权求和，整句并行计算" data-layout="grid">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="序列模型与注意力机制示意：查询 Q 与键 K 计算相关分数得到注意力权重矩阵，再对值 V 加权求和，整句并行计算" data-layout="grid">
   <defs>
     <marker id="sa-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#c13c4a"/></marker>
   </defs>

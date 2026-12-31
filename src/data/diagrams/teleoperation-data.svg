@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="遥操作数据采集闭环示意图：主手输入 → 从端执行 → 安全限幅 → 力反馈，回到从端机器人，并标注「位姿 / 关节跟随」。" data-layout="loop">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="遥操作数据采集图解：闭环反馈图：主手输入进入比较点，经从端执行、安全限幅后驱动从端机器人，输出「力反馈」再反馈回比较点（位姿 / 关节跟随）" data-layout="loop">
 <defs>
   <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#1e3a8a"/></marker>
   <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>

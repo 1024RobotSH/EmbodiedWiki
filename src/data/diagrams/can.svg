@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="CAN 总线示意图：传感器、主控、执行器等节点挂接在 CAN_H 与 CAN_L 差分双绞线上，两端各接 120 欧终端电阻，按报文 ID 仲裁优先级" data-layout="flow">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="CAN 总线示意：各节点挂接在差分双绞线上，两端各接 120 欧姆终端电阻，靠报文 ID 仲裁决定谁先发" data-layout="flow">
   <defs>
     <marker id="can-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#c13c4a"/></marker>
   </defs>

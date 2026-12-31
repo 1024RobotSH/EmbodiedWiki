@@ -192,27 +192,84 @@ export function iconAxes(cx, cy, color) {
     line(cx - 14, cy + 10, cx - 14, cy - 12, { stroke: MUTED, sw: 1.6, arrow: 'am' }) +
     path(`M${cx - 11} ${cy + 6} Q${cx} ${cy - 8} ${cx + 12} ${cy - 4}`, { stroke: color, sw: 2 })
 }
+// 夹爪：两指夹住小方块
+export function iconGripper(cx, cy, color) {
+  return rect(cx - 6, cy + 1, 12, 12, { fill: tint(color, 0.8), stroke: color, sw: 1.6, rx: 2 }) +
+    line(cx - 10, cy - 12, cx - 10, cy + 4, { stroke: color, sw: 2 }) +
+    line(cx + 10, cy - 12, cx + 10, cy + 4, { stroke: color, sw: 2 }) +
+    line(cx - 10, cy - 12, cx - 4, cy - 12, { stroke: color, sw: 2 }) +
+    line(cx + 10, cy - 12, cx + 4, cy - 12, { stroke: color, sw: 2 })
+}
+// 电池：矩形电芯 + 正负极
+export function iconBattery(cx, cy, color) {
+  return rect(cx - 13, cy - 8, 24, 16, { fill: '#fff', stroke: color, sw: 1.6, rx: 3 }) +
+    rect(cx + 12, cy - 3, 3, 6, { fill: color, rx: 1 }) +
+    path(`M${cx - 2} ${cy - 5} L${cx - 6} ${cy + 1} H${cx - 1} L${cx - 4} ${cy + 6}`, { stroke: color, sw: 1.6 })
+}
+// 齿轮：圆 + 齿
+export function iconGear(cx, cy, color) {
+  let s = circle(cx, cy, 7, { fill: '#fff', stroke: color, sw: 1.6 }) + circle(cx, cy, 2.5, { fill: color })
+  for (let a = 0; a < 8; a++) {
+    const r = (a * Math.PI) / 4
+    s += line(cx + Math.cos(r) * 7, cy + Math.sin(r) * 7, cx + Math.cos(r) * 12, cy + Math.sin(r) * 12, { stroke: color, sw: 2 })
+  }
+  return s
+}
+// 卫星：主体 + 两翼太阳能板
+export function iconSatellite(cx, cy, color) {
+  return rect(cx - 5, cy - 5, 10, 10, { fill: tint(color, 0.8), stroke: color, sw: 1.6, rx: 2 }) +
+    rect(cx - 17, cy - 4, 9, 8, { fill: '#fff', stroke: color, sw: 1.6, rx: 1 }) +
+    rect(cx + 8, cy - 4, 9, 8, { fill: '#fff', stroke: color, sw: 1.6, rx: 1 }) +
+    line(cx, cy - 5, cx, cy - 12, { stroke: color, sw: 1.6 }) + circle(cx, cy - 13, 2, { fill: color })
+}
+// 麦克风：话筒 + 声波
+export function iconMic(cx, cy, color) {
+  return rect(cx - 4, cy - 12, 8, 14, { fill: '#fff', stroke: color, sw: 1.6, rx: 4 }) +
+    path(`M${cx - 9} ${cy - 2} Q${cx} ${cy + 8} ${cx + 9} ${cy - 2}`, { stroke: color, sw: 1.6 }) +
+    line(cx, cy + 4, cx, cy + 11, { stroke: color, sw: 1.6 })
+}
+// 屏幕：显示器 + 底座
+export function iconScreen(cx, cy, color) {
+  return rect(cx - 13, cy - 10, 26, 17, { fill: '#fff', stroke: color, sw: 1.6, rx: 2 }) +
+    line(cx - 5, cy + 11, cx + 5, cy + 11, { stroke: color, sw: 1.6 }) +
+    line(cx, cy + 7, cx, cy + 11, { stroke: color, sw: 1.6 }) +
+    line(cx - 8, cy - 4, cx + 6, cy - 4, { stroke: mid(color, 0.4), sw: 1.6 })
+}
+// 柔性皮肤：波浪层 + 触点
+export function iconSkin(cx, cy, color) {
+  return path(`M${cx - 14} ${cy + 4} Q${cx - 7} ${cy - 4} ${cx} ${cy + 4} T${cx + 14} ${cy + 4}`, { stroke: color, sw: 1.6 }) +
+    path(`M${cx - 14} ${cy + 10} Q${cx - 7} ${cy + 2} ${cx} ${cy + 10} T${cx + 14} ${cy + 10}`, { stroke: mid(color, 0.4), sw: 1.6 }) +
+    circle(cx - 5, cy - 8, 2.5, { fill: color }) + circle(cx + 5, cy - 8, 2.5, { fill: color })
+}
 export function iconByIndex(i, cx, cy, color) {
   return [iconCamera, iconLidar, iconGrid, iconRobot, iconArm, iconWave, iconChip, iconCloud, iconDoc, iconSpring, iconAxes][i % 11](cx, cy, color)
 }
 
-// 按标签语义选择图元，避免所有模块轮换同一套图标
+// 按标签语义选择图元，避免所有模块轮换同一套图标；无匹配时用中性文档图标，不再按序号硬套相机/机器人
 export function iconForText(text, i, cx, cy, color) {
   const t = String(text || '')
   let fn = null
-  if (/相机|图像|像素|视觉|特征|检测|分割|识别|画面|光学|照片/.test(t)) fn = iconCamera
-  else if (/激光|雷达|点云|测距|射线|超声|声呐|定位|gnss|gps/i.test(t)) fn = iconLidar
-  else if (/矩阵|网格|栅格|卷积|张量|特征图|表格|数据格式|批量/.test(t)) fn = iconGrid
-  else if (/机械臂|关节|连杆|电机|驱动|轴|执行器|夹爪|灵巧手|腿足/.test(t)) fn = iconArm
-  else if (/机器人|移动|导航|规划|控制|运动|姿态|位姿|避障|探索|仿生/.test(t)) fn = iconRobot
-  else if (/信号|波形|频率|采样|滤波|通信|总线|协议|噪声|振动|脉宽/.test(t)) fn = iconWave
-  else if (/芯片|处理器|算力|gpu|fpga|mcu|嵌入式|计算|内核|硬件/i.test(t)) fn = iconChip
-  else if (/云|网络|部署|仿真|训练|数据|蒸馏|预训练|模型/i.test(t)) fn = iconCloud
-  else if (/文档|文本|日志|配置|知识|检索|提示|词元|语言/.test(t)) fn = iconDoc
-  else if (/弹簧|刚度|阻尼|力|阻抗|柔顺|接触/.test(t)) fn = iconSpring
-  else if (/坐标|位姿|几何|标定|变换|三维|3d|投影/i.test(t)) fn = iconAxes
-  const fallback = [iconCamera, iconLidar, iconGrid, iconRobot, iconArm, iconWave, iconChip, iconCloud, iconDoc, iconSpring, iconAxes][i % 11]
-  return (fn || fallback)(cx, cy, color)
+  if (/麦克风|语音|声源|波束|播报|扬声器|唤醒|降噪/.test(t)) fn = iconMic
+  else if (/压电|记忆合金|气动|人工肌肉/.test(t)) fn = iconSpring
+  else if (/压阻|电容|滑移|触觉|皮肤|敏感单元|柔性|光学式|传感阵列/.test(t)) fn = iconSkin
+  else if (/屏幕|显示|灯带|指示灯|提示|界面|可视化/.test(t)) fn = iconScreen
+  else if (/验证|评测|测试|质检/.test(t)) fn = iconCheck
+  else if (/夹爪|吸盘|抓取|末端|工具|灵巧手|手指|腱绳/.test(t)) fn = iconGripper
+  else if (/电池|电芯|供电|电源|电压|电流发热|发热|功率|bms|余量|热|温升|铜损|损耗/i.test(t)) fn = iconBattery
+  else if (/齿轮|减速器|传动|换向|绕组|定子|转子|电机|步进|伺服|直驱|电流环|速度环|位置环|关节模组/.test(t)) fn = iconGear
+  else if (/卫星|定位|gnss|gps|rtk/i.test(t)) fn = iconSatellite
+  else if (/激光|雷达|点云|测距|射线|超声|声呐/.test(t)) fn = iconLidar
+  else if (/相机|图像|像素|视觉|特征|检测|分割|识别|画面|光学|照片|视角|视频|帧|投影|标定|棋盘|重投影|观测|光照|纹理|材质|渲染/.test(t)) fn = iconCamera
+  else if (/矩阵|网格|栅格|卷积|张量|特征图|表格|数据格式|批量|数组|向量|行列|切块|切片|词元|邻接|离散/.test(t)) fn = iconGrid
+  else if (/机械臂|连杆|关节|轴|骨骼|肌肉|肌腱|外骨骼|手臂|臂|腿足|机构/.test(t)) fn = iconArm
+  else if (/机器人|移动|底盘|轮|差速|阿克曼|全向|四足|足式|轮式|导航|规划|控制|运动|动作|姿态|位姿|避障|探索|仿生|患者|人员|人负责|人机|协作/.test(t)) fn = iconRobot
+  else if (/信号|波形|频率|采样|滤波|通信|总线|协议|噪声|振动|脉宽|电平|电角度|回波|扫频|阶跃|脉冲|编码/.test(t)) fn = iconWave
+  else if (/芯片|处理器|算力|gpu|fpga|mcu|嵌入式|计算|内核|硬件|控制器|板卡|设备|实例|执行器/i.test(t)) fn = iconChip
+  else if (/云|网络|部署|仿真|训练|数据|蒸馏|预训练|模型|策略|环境|平台|系统|地图|共享|缓存|缓冲|镜像|benchmark|基准|libero|calvin|simpler/i.test(t)) fn = iconCloud
+  else if (/文档|文本|日志|配置|知识|检索|提示|语言|指令|任务|参数|规格|需求|预算|提交|构建|记录|回放|话题|字段|元信息|标签|标注/.test(t)) fn = iconDoc
+  else if (/坐标|几何|变换|三维|3d|空间|轨迹|路径|标定|投影/i.test(t)) fn = iconAxes
+  else if (/弹簧|刚度|阻尼|力|阻抗|柔顺|接触|压力|形变|变形|应变|摩擦|力矩|转矩|质量|惯性/.test(t)) fn = iconSpring
+  return (fn || iconDoc)(cx, cy, color)
 }
 
 // 稳定哈希：用于在同一模板内分配几何变体，降低视觉同质化

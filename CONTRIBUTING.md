@@ -95,7 +95,7 @@ node scripts/diagram-kit/audit-v2.mjs        # 复审箭头连通、悬空端点
 node scripts/diagram-kit/probe-fallback.mjs  # 检测模板兜底文案是否被命中（应恒为 0）
 ```
 
-- `templates.mjs`：23 个在用图形化模板（共定义 25 个）与几何变体；`mapping.mjs`：249 张图的模板 / 标签 / 参数 / 补充语义；`common.mjs`：基础图元与图标库；`samples/`：手工精修样本；`inventory.json`：标题、分类、图注来源。
+- `templates.mjs`：24 个在用图形化模板（共定义 26 个，`matrix` / `network` 暂未使用）与按主题的几何变体；`mapping.mjs`：249 张图的模板 / 标签 / 参数 / 补充语义 / 变体；`common.mjs`：基础图元与图标库；`samples/`：手工精修样本；`inventory.json`：标题、分类、图注来源。
 - 注意：`generate.mjs` 会**覆盖** `src/data/diagrams/*.svg`，手改过某张图请同时落到 `samples/` 并在 `mapping.mjs` 标为 `__SAMPLE__`，否则会被覆盖。
 
 ### 审校认领（按领域）

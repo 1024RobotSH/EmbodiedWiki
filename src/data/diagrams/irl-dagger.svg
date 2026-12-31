@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="逆强化学习与 DAgger 闭环示意图：先模仿 → 自己跑 → 专家纠偏 → 反推奖励，回到机器人策略，并标注「DAgger」。" data-layout="loop">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="逆强化学习与 DAgger图解：闭环反馈图：先模仿进入比较点，经自己跑、专家纠偏后驱动机器人策略，输出「反推奖励」再反馈回比较点（DAgger）" data-layout="loop">
 <defs>
   <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#a63a6b"/></marker>
   <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>

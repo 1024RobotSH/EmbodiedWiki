@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SPI 总线示意图：主控通过 SCLK、MOSI、MISO 三条共用线与独立片选 CS0/CS1/CS2 选择从机，实现全双工通信" data-layout="flow">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SPI 总线示意：主控用 SCLK、MOSI、MISO 三条共用线加独立片选 CS0/CS1/CS2 选择从机，全双工通信" data-layout="flow">
   <defs>
     <marker id="spi-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#36307d"/></marker>
     <marker id="spi-l" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#1c7f5c"/></marker>
