@@ -239,7 +239,7 @@ function RelatedLinks({
               key={item.id}
               to={`/knowledge/${item.id}`}
             >
-              {item.title} →
+              {item.title}
             </Link>
           ) : (
             <span className="related-chip pending" key={item.id}>
