@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="信号处理基础示意图：连续信号经采样量化、滤波拆频到提取频率特征的流程图" data-layout="chart">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="信号处理基础量化示意图：连续信号、采样量化、滤波拆频，并标注「还原特征」。" data-layout="chart">
 <defs>
   <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#36307d"/></marker>
   <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>

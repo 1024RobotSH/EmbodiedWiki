@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="数字孪生流程：实机传感器数据实时同步给模型，推演状态并做预警与优化" data-layout="loop">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="数字孪生闭环示意图：实机传感器 → 实时同步 → 模型推演 → 状态与寿命，回到实物设备，并标注「应变·位移·温度」。" data-layout="loop">
 <defs>
   <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#2f7f6f"/></marker>
   <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>

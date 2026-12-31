@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="MuJoCo 流程：MJCF 模型描述质量与关节，约束求解算接触力，时间步进推进状态" data-layout="cutaway">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="MuJoCo 场景示意图：标出穿透深度 d、法向接触力 F、摩擦约束，并标注「参数不能随手抄」。" data-layout="cutaway">
 <defs>
   <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#2f7f6f"/></marker>
   <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>

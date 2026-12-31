@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="合成数据流程：生成场景、域随机化、自动标注真值、与真实数据混合训练" data-layout="steps">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="合成数据流程图：随机生成场景 → 域随机化 → 自动标注 → 训练数据，并标注「真值直接给」。" data-layout="steps">
 <defs>
   <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#2f7f6f"/></marker>
   <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>

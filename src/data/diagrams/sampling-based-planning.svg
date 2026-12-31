@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" data-layout="grid" aria-label="栅格穷举与 RRT 随机采样树对比及路径捷径化示意">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" data-layout="grid" aria-label="采样式路径规划对比图：高维空间里栅格穷举随维度爆炸，RRT 随机撒点长树，RRT* 重连选更近父节点，折线经捷径化与平滑变成可跟踪轨迹，并标注「概率完备 ≠ 单次最优」。">
   <text x="16" y="24" font-size="12.5" font-weight="700" fill="#161d2e">高维空间：不穷举格子，随机撒点找路</text>
 
   <rect x="14" y="40" width="126" height="140" rx="10" fill="#f7fbfa" stroke="#cfe2dc" data-bg="1"/>

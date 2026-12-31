@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="UART 串口示意：两端 TX 与 RX 交叉相连，无时钟线，靠约定相同波特率把起始位、数据位、停止位逐位发出" data-layout="flow">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="UART 串口示意图：两端 TX 与 RX 交叉相连，无时钟线，按约定波特率发送起始位、数据位与停止位" data-layout="flow">
   <defs>
     <marker id="uart-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#c13c4a"/></marker>
     <marker id="uart-l" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#36307d"/></marker>

@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="关节力矩传感器与力矩估计示意图：关节力矩传感器与力矩估计示意图：应变传感器、电流估计、标定补偿与控制应用" data-layout="columns">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="关节力矩传感器与力矩估计弹簧示意图：对比应变片式、电流估计式、形变测力，并标注「精度高、成本低带宽高、同样关节力矩」。" data-layout="columns">
 <defs>
   <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#1f7a8c"/></marker>
   <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>

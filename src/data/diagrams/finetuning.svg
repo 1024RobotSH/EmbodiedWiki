@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="全量微调与 LoRA 对比：全量更新全部参数，LoRA 冻结主干只训练低秩旁路" data-layout="stack">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="微调分层示意图：自上而下为冻结底座、LoRA 旁路、可训参数 &lt; 1%、输出头，旁注预训练权重、微调后模型，并标注「主干冻结、只训旁路」。" data-layout="stack">
 <defs>
   <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#6b4bd6"/></marker>
   <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>

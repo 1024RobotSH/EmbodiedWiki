@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="左侧机械臂被拉成一条直线，三个关节排在一条斜线上，末端画出两个方向箭头：沿臂方向的灰色虚线箭头标注几乎不动，垂直方向的实线箭头标注这个方向能走；右侧面板写着一毫米的末端位移对应每秒几百弧度的关节速度，以及跟随误差超限停机" data-layout="cutaway">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="奇异位形机构示意图：标出臂拉直、沿臂推几乎不动、秩 6 → 5，并标注「1 mm → 几百弧度」。" data-layout="cutaway">
 <defs>
   <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a4a10"/></marker>
   <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>

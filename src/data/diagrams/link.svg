@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="左侧一根斜放的连杆，关节在左端，质心画成实心圆点，标注距关节零点四米、两公斤；右侧是三乘三的惯性张量网格，只填了六个分量，另外三个格子画横线表示对称重复；下方与右侧面板给出零点三二与内收后零点一八的对比" data-layout="cutaway">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="连杆机构示意图：标出连杆质量、质心位置、惯性张量，并标注「2 kg · 填 6 个数」。" data-layout="cutaway">
 <defs>
   <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a4a10"/></marker>
   <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>

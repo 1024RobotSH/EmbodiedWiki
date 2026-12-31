@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="左侧是一根从底座伸到末端的机械臂关节链，六个关节各画一条表示独立转动的弧形箭头，并标注 J1 到 J6；下方三个小方块对比六轴臂六个自由度、四足十二个关节、灵巧手二十多个关节；右侧面板用数字说明球铰一个顶三个自由度，按电机个数数会数错" data-layout="cutaway">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="自由度机构示意图：标出J1、J2、J3、末端 J6，并标注「六轴臂 6 · 灵巧手 20+」。" data-layout="cutaway">
 <defs>
   <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a4a10"/></marker>
   <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>

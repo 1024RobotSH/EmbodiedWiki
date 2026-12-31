@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="软体与柔性体仿真示意图：软体与柔性体仿真示意图：先把物体离散为质点或体网格，受力变形后处理碰撞与回弹稳定" data-layout="grid">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="软体与柔性体仿真卡片图：离散建模、受力变形、碰撞自碰、回弹稳定并列展示，并标注「柔性体」。" data-layout="grid">
 <defs>
   <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#2f7f6f"/></marker>
   <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>

@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="遥操作链路示意：主手经网络把动作传给从手，标出主从 1:1 与 30 毫秒延迟；下方三行列出延迟变大后的现象，并注明 ALOHA 系统两万美元、八百余条示范" data-layout="timeline">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="遥操作时间线：依次标出主手发力、网络传输、从手复现，并标注「延迟 30 ms → 150 ms」。" data-layout="timeline">
 <defs>
   <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a4a10"/></marker>
   <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>

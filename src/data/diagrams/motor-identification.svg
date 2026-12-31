@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="电机参数辨识与自整定示意图：电机参数辨识与自整定示意图：电阻电感辨识、旋转反电动势、惯量估计与增益自动设置" data-layout="steps">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="电机参数辨识与自整定流程图：静止注信号 → 测 R 与 L → 转起来测反电动势 → 辨识摩擦，并标注「电阻·电感·Ke」。" data-layout="steps">
 <defs>
   <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#b8551f"/></marker>
   <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>

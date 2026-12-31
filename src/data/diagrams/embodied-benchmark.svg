@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="具身评测基准对比表：LIBERO 看知识迁移，CALVIN 看语言指令长程完成，SIMPLER 对齐真机，真机评测做最终验证" data-layout="grid">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="具身评测基准卡片图：LIBERO、CALVIN、SIMPLER、真机验证并列展示，并标注「真机 ≥20 次」。" data-layout="grid">
 <defs>
   <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#1e3a8a"/></marker>
   <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>

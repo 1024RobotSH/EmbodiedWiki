@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="左侧是转动关节的剖面：外壳里装两套轴承托住转轴，轴端伸出输出臂，外壳上方两个棕色限位挡块把转角卡住，下方弧形箭头标注正负一百七十度；右侧面板给出回差一弧分在一米臂长上放大成零点二九毫米的换算" data-layout="cutaway">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="关节机构示意图：标出外壳 / 定子、轴承 ×2、输出臂、限位 ±170°，并标注「回差被臂长放大」。" data-layout="cutaway">
 <defs>
   <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a4a10"/></marker>
   <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>

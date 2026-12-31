@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="卷积神经网络示意：3×3 卷积核在 6×6 特征图上滑动，同一组 9 个权重处处共享，生成 4×4 输出特征图" data-layout="grid">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="卷积神经网络示意图：3×3 卷积核在 6×6 特征图上滑动，同一组 9 个权重处处共享，生成 4×4 输出特征图" data-layout="grid">
   <defs>
     <marker id="cnn-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#c13c4a"/></marker>
   </defs>

@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="三种末端执行器并排：两指夹爪标出开合 80 毫米与夹持力 20~40 牛，真空吸盘标出直径 40 毫米与真空度负 60 千帕，五指灵巧手标出 24 关节与 20 个驱动自由度，下方注明各自适用工件" data-layout="cutaway">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="末端执行器机构示意图：标出平行夹爪、真空吸盘、开合 80 mm，并标注「开合 80 mm、吸盘 40 mm」。" data-layout="cutaway">
 <defs>
   <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a4a10"/></marker>
   <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>

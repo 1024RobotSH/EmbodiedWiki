@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ROS 2 示意：节点通过话题异步发布订阅，服务与动作提供请求响应和持续反馈" data-layout="flow">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ROS 2 示意图：节点通过话题异步发布订阅，服务与动作提供请求响应和持续反馈" data-layout="flow">
   <defs>
     <marker id="ros-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#c13c4a"/></marker>
     <marker id="ros-l" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#1c7f5c"/></marker>

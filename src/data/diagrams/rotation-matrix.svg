@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="旋转矩阵示意：坐标系转过 theta 后，把三根新坐标轴的方向按列排成 3×3 矩阵 R" data-layout="cutaway">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="旋转矩阵示意：坐标系绕垂直纸面的 z′ 轴转过 θ，新 x′、y′ 轴的方向按列排成 3×3 矩阵，满足 RᵀR=I 且 det=1" data-layout="cutaway">
   <defs>
     <marker id="rm-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#c13c4a"/></marker>
     <marker id="rm-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#36307d"/></marker>

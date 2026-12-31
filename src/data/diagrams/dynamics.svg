@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="上方写出 M(q) 乘角加速度、科氏离心项、重力项相加等于关节力矩的方程；下方三个方块依次是惯性、科氏离心、重力，用加号和总线汇入写着关节力矩与一千赫兹的方块；右侧面板列出五公斤、三十厘米、零点五秒和一毫秒算一次等数字" data-layout="flow">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="动力学信号流图：M(q) 惯性 → C 科氏 → g(q) 重力 → τ 关节力矩，并标注「1 kHz 算一次」。" data-layout="flow">
 <defs>
   <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a4a10"/></marker>
   <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>

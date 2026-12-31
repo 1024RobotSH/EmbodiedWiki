@@ -73,7 +73,7 @@ npm run smoke
 
 ## 内容质量与技术审校
 
-当前 121 篇文章已完成 AI 自检与构建期校验，但**人工技术终审尚未完成**，站点页脚与每篇文章末尾已作公开披露。若你不具备领域背景，也可以通过以下可机械核对的方式参与降风险：
+当前 249 篇文章已完成 AI 自检与构建期校验，但**人工技术终审尚未完成**，站点页脚与每篇文章末尾已作公开披露。若你不具备领域背景，也可以通过以下可机械核对的方式参与降风险：
 
 ```bash
 npm run content:check        # 结构 / 元数据 / KaTeX 公式 / 站内链接 / 图片路径（error），加粗与套话（warn）
@@ -95,7 +95,7 @@ node scripts/diagram-kit/audit-v2.mjs        # 复审箭头连通、悬空端点
 node scripts/diagram-kit/probe-fallback.mjs  # 检测模板兜底文案是否被命中（应恒为 0）
 ```
 
-- `templates.mjs`：25 个图形化模板与几何变体；`mapping.mjs`：249 张图的模板 / 标签 / 参数 / 补充语义；`common.mjs`：基础图元与图标库；`samples/`：手工精修样本；`inventory.json`：标题、分类、图注来源。
+- `templates.mjs`：23 个在用图形化模板（共定义 25 个）与几何变体；`mapping.mjs`：249 张图的模板 / 标签 / 参数 / 补充语义；`common.mjs`：基础图元与图标库；`samples/`：手工精修样本；`inventory.json`：标题、分类、图注来源。
 - 注意：`generate.mjs` 会**覆盖** `src/data/diagrams/*.svg`，手改过某张图请同时落到 `samples/` 并在 `mapping.mjs` 标为 `__SAMPLE__`，否则会被覆盖。
 
 ### 审校认领（按领域）

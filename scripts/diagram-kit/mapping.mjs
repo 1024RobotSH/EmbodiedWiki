@@ -231,7 +231,6 @@ export const MAPPING = {
   'sensor-fault-tolerance': ['loop', '模型预测|比对观测|残差判故|隔离切换', '阈值统计', 2, '冗余传感器组'],
   'sensor-fusion': ['signalflow', '传感器 1|传感器 2|加权融合', '按噪声方差配权', 2],
   'sensor-selection': ['quadrant', '便宜低精度|高精度高成本|精度|成本', '选型权衡', 2],
-  'sensor-simulation': ['pipeline', '物理渲染|生成图像深度|射线测距|加噪声', '光照·材质·噪声', 3],
   'tactile-sensor': ['gridcards','压阻式|电容式|光学式|滑移检测','接触·位置·滑移',1],
   'time-synchronization': ['timeline', '统一时钟|打时间戳|对齐插值', '在线校验', 1],
   'ultrasonic-sensor': ['waveform', '时间 t|幅值|发射脉冲|回波', '便宜但粗', 1],

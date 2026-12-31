@@ -1,4 +1,4 @@
-<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="减速器剖面示意：电机标 3000 转输出高速小扭矩，经 50 比 1 的大小齿轮啮合后到关节只剩 3 转、扭矩放大，右侧面板列出减速比 50:1、背隙 3 弧分、效率 85% 与编码器读不出空程" data-layout="cutaway">
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="减速器机构示意图：标出电机 3000 rpm、减速器 50:1、关节低速大扭矩，并标注「转速 ÷50 · 扭矩 ×50」。" data-layout="cutaway">
 <defs>
   <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a4a10"/></marker>
   <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#7c879d"/></marker>
