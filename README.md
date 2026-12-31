@@ -10,10 +10,10 @@
 
 | 模块 | 说明 |
 |---|---|
-| 内容 | 249 篇 Markdown 文章，Frontmatter 含中英文名、缩写、领域、难度、关联与参考资料；正文 ≤ 450 字且不写公式 |
-| 图解 | 249 张内联 SVG（230 张模板生成 + 19 张手工精修），「图形讲因果、文字退到图注」，按文章 id 动态加载 |
+| 内容 | 249 篇 Markdown 文章，Frontmatter 含中英文名、缩写、领域、难度、关联与参考资料；正文 ≤ 450 字且不写公式；每篇 2 道自测题（全站 498 道） |
+| 图解 | 249 张内联 SVG（230 张模板生成 + 19 张手工精修；模板在用 24 个 / 定义 26 个，按主题变体绘制），「图形讲因果、文字退到图注」，按文章 id 动态加载 |
 | 检索 | Fuse.js 模糊搜索（标题 / 英文 / 缩写 / 关键词 / 摘要），导航下拉建议 + `/search` 页，按需加载 |
-| 阅读 | KaTeX 0.16.47 公式、GFM、延伸阅读、参考资料、自测题（问题一行、答案另起一行加粗） |
+| 阅读 | KaTeX 0.16.47 公式、GFM、延伸阅读（标签仅显示标题）、参考资料、自测题（问题一行、答案另起一行加粗） |
 | 个性化 | 收藏与最近浏览，仅存 `localStorage`，无需登录 |
 | SEO | 249 篇文章页、首页、`/categories`、`/all` 与 14 个领域页预渲染为静态 HTML（title / description / canonical / OG / JSON-LD），其余路由由 `404.html` 回跳 |
 | 质量保障 | 内容与图解双校验、TypeScript、oxlint、Playwright 冒烟 5 条，GitHub Actions CI + Pages 部署 |
@@ -63,6 +63,14 @@ tests/              Playwright 冒烟测试
 - **图解**：遮住文字仍应看出机制；图内只留 ≤9 字结构标签与真实参数，解释写进 `registry.json` 的 `caption`；单一版面占比 ≤ 35%、图内总字数 ≤ 195。
 - **改图**：跑 `node scripts/diagram-kit/generate.mjs`；手工样本放 `samples/` 并在 `mapping.mjs` 标 `__SAMPLE__`，直接手改 `src/data/diagrams/*.svg` 会被覆盖。
 - **贡献流程**：见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
+## 近期更新
+
+- **2026-12-31 图解语义重画**：`waveform` / `scene` / `mechanism` / `compare` / `distribution` / `curve` / `map` / `quadrant` / `timeline` / `quantize` / `trajectory` 等模板按主题变体绘制，新增 `vector` 模板；修正事件相机事件点画反、代价地图缺膨胀梯度、卡尔曼先验 / 观测 / 后验错位等语义错配；`iconForText` 改为按语义选图元并新增 7 个图标。
+- **2026-12-31 图注与可访问性**：230 条模板图 `alt` 按新映射重新生成并同步 SVG `aria-label`，`caption` 逐条核对。
+- **2026-12-31 排版与交互**：统一卡片 / 折叠区 / 侧栏 / 知识卡上下留白，删除 `app.css` 重复导航样式块；「延伸阅读」已发布标签去掉「→」，仅保留标题。
+- **2026-12-31 内容与仓库**：`vector` 重写「一句话认识」「通俗解释」；清理构建产物与测试残留（约 13 MB），工作区约 5.5 MB，均可由 `npm run dev/build/clean` 重建。
+- **2026-12-30 体系扩充**：知识体系扩至 14 个领域 249 个知识点，全站 249 张图解、498 道自测题，公式统一 KaTeX 0.16.47。
 
 ## 审校与许可
 
